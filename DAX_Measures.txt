@@ -1,0 +1,89 @@
+// PAGE 1 - FRAUD OVERVIEW
+
+// 1. Total Transactions
+
+Total Transactions =
+COUNTROWS('fraud_risk_analytics transactions')
+
+
+// 2. Total Fraud Alerts
+
+Total Fraud Alerts =
+COUNTROWS('fraud_risk_analytics fraud_alerts')
+
+
+// 3. Confirmed Fraud Cases
+
+Confirmed Fraud Cases =
+CALCULATE(
+    COUNTROWS('fraud_risk_analytics investigations'),
+    'fraud_risk_analytics investigations'[outcome] = "Confirmed Fraud"
+)
+
+
+// 4. Total Fraud Amount
+
+Total Fraud Amount =
+CALCULATE(
+    SUM('fraud_risk_analytics investigations'[fraud_amount]),
+    'fraud_risk_analytics investigations'[outcome] = "Confirmed Fraud"
+)
+
+
+// 5. Total Recovered Amount
+
+Total Recovered =
+CALCULATE(
+    SUM('fraud_risk_analytics investigations'[recovered_amount]),
+    'fraud_risk_analytics investigations'[outcome] = "Confirmed Fraud"
+)
+
+
+// 6. Net Fraud Loss
+
+Net Fraud Loss =
+[Total Fraud Amount] - [Total Recovered]
+
+
+// 7. Recovery Rate
+
+Recovery Rate =
+DIVIDE([Total Recovered], [Total Fraud Amount], 0)
+
+
+// PAGE 2 - INVESTIGATION ANALYSIS
+
+// 8. Total Investigation Cases
+
+Total Investigation Cases =
+COUNTROWS('fraud_risk_analytics investigations')
+
+
+// 9. Closed Cases
+
+Closed Cases =
+CALCULATE(
+    COUNTROWS('fraud_risk_analytics investigations'),
+    'fraud_risk_analytics investigations'[investigation_status] = "Closed"
+)
+
+
+// 10. Open Investigations
+
+Open Investigations =
+CALCULATE(
+    COUNTROWS('fraud_risk_analytics investigations'),
+    'fraud_risk_analytics investigations'[investigation_status] <> "Closed"
+)
+
+
+// 11. Uninvestigated Alerts
+
+Uninvestigated Alerts =
+[Total Fraud Alerts] - [Total Investigation Cases]
+
+
+// 12. Investigation Coverage Rate
+
+Investigation Coverage Rate =
+DIVIDE([Total Investigation Cases], [Total Fraud Alerts], 0)
