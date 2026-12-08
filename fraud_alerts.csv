@@ -1,0 +1,1251 @@
+alert_id,transaction_id,risk_score,risk_category,alert_reason,alert_date
+800001,500048,51.89,Low,Velocity rule triggered,2025-08-24 06:31:24
+800002,500075,71.7,Medium,Merchant risk indicator,2025-04-19 00:57:14
+800003,500086,63.41,Medium,Multiple rapid transactions,2025-03-11 12:11:57
+800004,500095,74.07,Medium,Unusual transaction amount,2025-03-29 17:57:12
+800005,500107,80.05,High,Merchant risk indicator,2025-07-23 17:49:07
+800006,500142,77.37,Medium,Unusual transaction amount,2025-01-15 18:27:23
+800007,500160,53.26,Low,Unusual location,2025-01-23 23:08:29
+800008,500164,85.59,High,Unusual transaction amount,2025-09-13 17:02:27
+800009,500189,53.59,Low,Unusual transaction amount,2025-06-27 15:06:23
+800010,500220,69.16,Medium,Multiple rapid transactions,2025-11-26 01:28:50
+800011,500223,48.38,Low,Unusual location,2025-03-03 17:52:01
+800012,500228,37.23,Low,New device or channel,2025-12-05 02:52:33
+800013,500232,58.2,Low,Unusual transaction amount,2025-05-31 09:58:48
+800014,500272,36.16,Low,Merchant risk indicator,2025-09-17 08:32:05
+800015,500294,89.29,High,Velocity rule triggered,2025-02-03 07:25:57
+800016,500295,77.89,Medium,Velocity rule triggered,2025-01-06 01:13:49
+800017,500309,88.56,High,Unusual location,2025-08-06 06:49:39
+800018,500337,86.32,High,Unusual location,2025-07-11 10:39:15
+800019,500362,44.62,Low,Unusual transaction amount,2025-12-03 19:31:23
+800020,500378,85.04,High,New device or channel,2025-12-13 04:33:35
+800021,500381,41.1,Low,New device or channel,2025-02-26 19:48:54
+800022,500418,41.72,Low,Unusual transaction amount,2025-08-20 20:57:49
+800023,500428,36.34,Low,Velocity rule triggered,2025-01-01 13:13:56
+800024,500429,56.83,Low,Unusual location,2025-07-02 18:20:12
+800025,500538,82.13,High,Unusual transaction amount,2025-10-26 08:54:46
+800026,500547,77.93,Medium,New device or channel,2025-06-13 09:58:36
+800027,500568,77.13,Medium,Unusual transaction amount,2025-06-21 20:47:31
+800028,500634,61.38,Medium,Unusual transaction amount,2025-09-14 14:28:27
+800029,500707,90.42,High,Unusual transaction amount,2025-01-19 19:28:05
+800030,500733,93.22,High,New device or channel,2025-12-30 09:26:52
+800031,500757,64.47,Medium,Unusual transaction amount,2025-05-08 14:10:50
+800032,500761,74.24,Medium,Merchant risk indicator,2025-04-21 02:36:15
+800033,500783,37.55,Low,Multiple rapid transactions,2025-01-15 12:27:44
+800034,500788,46.87,Low,Unusual transaction amount,2025-12-25 07:55:20
+800035,500794,90.64,High,New device or channel,2025-06-02 02:23:26
+800036,500807,43.75,Low,Merchant risk indicator,2025-02-16 18:48:34
+800037,500819,32.84,Low,Unusual transaction amount,2025-02-19 19:17:16
+800038,500824,36.93,Low,Velocity rule triggered,2025-10-05 08:24:04
+800039,500843,59.85,Low,New device or channel,2025-09-25 18:53:14
+800040,500879,40.9,Low,Multiple rapid transactions,2025-07-31 18:04:17
+800041,500919,92.29,High,Multiple rapid transactions,2025-10-06 03:50:48
+800042,500924,92.38,High,Unusual transaction amount,2025-11-24 06:07:21
+800043,500927,39.09,Low,Unusual location,2025-02-17 22:17:01
+800044,500934,42.35,Low,Velocity rule triggered,2025-09-11 09:11:23
+800045,500935,95.62,High,Unusual location,2025-10-07 01:02:54
+800046,500936,70.02,Medium,Unusual transaction amount,2025-12-27 06:36:14
+800047,500943,51.3,Low,Velocity rule triggered,2025-12-08 06:50:09
+800048,500946,56.82,Low,Merchant risk indicator,2025-03-20 05:16:03
+800049,500974,74.3,Medium,Unusual transaction amount,2025-08-15 05:37:40
+800050,500992,81.38,High,Unusual transaction amount,2025-04-04 07:02:04
+800051,501014,92.56,High,Multiple rapid transactions,2025-04-14 03:16:03
+800052,501019,49.82,Low,New device or channel,2025-08-07 05:28:09
+800053,501022,47.07,Low,New device or channel,2025-04-12 17:50:34
+800054,501034,36.7,Low,Merchant risk indicator,2025-08-02 10:33:02
+800055,501037,35.88,Low,Velocity rule triggered,2025-02-01 03:25:48
+800056,501047,85.78,High,Unusual transaction amount,2025-12-16 18:06:08
+800057,501060,64.72,Medium,Unusual location,2025-01-14 14:10:10
+800058,501061,66.41,Medium,Merchant risk indicator,2025-10-21 17:46:41
+800059,501094,43.8,Low,Multiple rapid transactions,2025-04-22 22:50:07
+800060,501098,81.68,High,Unusual transaction amount,2025-03-22 00:54:35
+800061,501143,59.14,Low,Unusual location,2025-08-06 22:34:25
+800062,501180,97.12,High,Multiple rapid transactions,2025-07-04 10:55:37
+800063,501216,89.2,High,Unusual transaction amount,2025-04-12 21:13:24
+800064,501222,74.52,Medium,Merchant risk indicator,2025-05-15 04:03:55
+800065,501252,95.5,High,Unusual transaction amount,2025-09-13 00:04:05
+800066,501275,81.7,High,Unusual transaction amount,2025-08-05 06:32:17
+800067,501304,58.15,Low,Merchant risk indicator,2025-10-14 09:52:17
+800068,501310,75.46,Medium,Unusual location,2025-02-02 00:39:59
+800069,501314,46.94,Low,Unusual location,2025-05-29 17:30:33
+800070,501358,67.17,Medium,Merchant risk indicator,2025-11-20 11:12:10
+800071,501376,48.5,Low,Unusual location,2025-04-09 15:54:29
+800072,501404,45.25,Low,Multiple rapid transactions,2025-01-29 18:32:02
+800073,501414,93.06,High,Unusual transaction amount,2025-05-04 00:32:05
+800074,501415,59.46,Low,New device or channel,2025-12-14 11:18:41
+800075,501438,62.41,Medium,Unusual location,2025-08-18 14:19:02
+800076,501479,35.84,Low,Unusual location,2025-11-15 16:43:31
+800077,501482,71.41,Medium,Merchant risk indicator,2025-09-22 20:32:19
+800078,501492,95.2,High,Unusual location,2025-08-01 15:15:22
+800079,501497,59.16,Low,Velocity rule triggered,2025-09-10 21:11:37
+800080,501511,49.9,Low,Multiple rapid transactions,2025-03-30 01:18:44
+800081,501563,40.38,Low,Unusual location,2025-02-03 08:22:37
+800082,501579,71.7,Medium,Velocity rule triggered,2025-03-29 12:50:30
+800083,501602,88.46,High,Unusual location,2025-06-15 00:12:08
+800084,501613,39.54,Low,New device or channel,2025-04-19 00:28:21
+800085,501616,86.73,High,Velocity rule triggered,2025-01-18 20:22:11
+800086,501629,75.75,Medium,Velocity rule triggered,2025-05-15 13:31:05
+800087,501639,44.54,Low,Velocity rule triggered,2025-07-01 06:16:49
+800088,501645,84.86,High,Multiple rapid transactions,2025-12-07 23:32:19
+800089,501703,72.09,Medium,Velocity rule triggered,2025-08-14 18:26:47
+800090,501731,66.43,Medium,Multiple rapid transactions,2025-12-20 08:37:04
+800091,501738,46.02,Low,Unusual transaction amount,2025-01-22 09:11:15
+800092,501739,71.18,Medium,Velocity rule triggered,2025-08-11 16:00:47
+800093,501754,79.98,Medium,Unusual location,2025-09-02 13:36:26
+800094,501758,65.46,Medium,Unusual transaction amount,2025-04-23 03:20:01
+800095,501766,33.21,Low,Unusual transaction amount,2025-08-14 13:16:26
+800096,501794,91.0,High,New device or channel,2025-10-17 16:10:37
+800097,501798,42.84,Low,Velocity rule triggered,2025-12-08 03:07:58
+800098,501812,71.58,Medium,New device or channel,2025-03-14 14:43:34
+800099,501823,79.81,Medium,Merchant risk indicator,2025-07-20 19:38:06
+800100,501858,50.97,Low,Unusual location,2025-02-22 23:04:57
+800101,501861,55.87,Low,Unusual location,2025-10-14 07:21:03
+800102,501869,72.06,Medium,Merchant risk indicator,2025-01-13 10:00:00
+800103,501872,81.3,High,Unusual location,2025-08-06 10:37:03
+800104,501873,75.45,Medium,Multiple rapid transactions,2025-11-30 04:24:43
+800105,501877,92.13,High,Merchant risk indicator,2025-10-20 21:31:53
+800106,501886,76.31,Medium,Unusual transaction amount,2025-03-23 08:53:21
+800107,501898,99.04,High,Velocity rule triggered,2025-03-25 03:34:14
+800108,501902,69.62,Medium,Multiple rapid transactions,2025-11-15 22:08:13
+800109,501912,52.85,Low,New device or channel,2025-02-21 22:23:17
+800110,501957,97.28,High,Merchant risk indicator,2025-01-20 10:19:23
+800111,501969,98.82,High,Unusual transaction amount,2025-06-06 09:23:59
+800112,501986,93.09,High,Multiple rapid transactions,2025-08-31 23:20:58
+800113,501990,76.58,Medium,Velocity rule triggered,2025-04-09 16:57:14
+800114,502010,55.55,Low,Velocity rule triggered,2025-07-05 10:10:29
+800115,502071,55.26,Low,Merchant risk indicator,2025-06-15 11:08:59
+800116,502077,47.57,Low,Velocity rule triggered,2025-09-04 19:39:45
+800117,502092,75.52,Medium,New device or channel,2025-12-30 01:40:06
+800118,502094,45.63,Low,Multiple rapid transactions,2025-02-04 14:25:56
+800119,502096,91.32,High,Merchant risk indicator,2025-11-12 11:35:58
+800120,502099,80.6,High,Merchant risk indicator,2025-12-13 05:47:29
+800121,502107,63.83,Medium,Unusual transaction amount,2025-02-23 07:20:51
+800122,502137,59.39,Low,Velocity rule triggered,2025-09-04 01:47:35
+800123,502147,58.97,Low,New device or channel,2025-05-31 17:04:52
+800124,502163,90.99,High,Unusual transaction amount,2025-05-10 10:26:18
+800125,502171,38.06,Low,Velocity rule triggered,2025-07-14 07:42:22
+800126,502220,55.95,Low,Velocity rule triggered,2025-08-02 05:34:50
+800127,502259,76.3,Medium,Velocity rule triggered,2025-07-27 18:18:02
+800128,502330,73.67,Medium,Unusual location,2025-09-19 23:26:10
+800129,502336,32.28,Low,Multiple rapid transactions,2025-03-25 23:24:11
+800130,502355,79.89,Medium,Merchant risk indicator,2025-06-24 08:52:14
+800131,502361,45.11,Low,Multiple rapid transactions,2025-10-05 03:33:19
+800132,502392,76.99,Medium,Merchant risk indicator,2025-11-13 17:36:49
+800133,502430,70.52,Medium,Velocity rule triggered,2025-03-15 03:09:00
+800134,502445,83.6,High,Unusual transaction amount,2025-05-28 21:20:50
+800135,502465,41.43,Low,Multiple rapid transactions,2025-04-04 13:18:57
+800136,502504,80.14,High,Velocity rule triggered,2025-01-03 07:57:59
+800137,502520,32.41,Low,New device or channel,2025-08-14 16:12:09
+800138,502574,56.46,Low,Unusual transaction amount,2025-08-20 20:29:13
+800139,502596,59.19,Low,Unusual transaction amount,2025-04-05 04:36:23
+800140,502614,53.39,Low,Velocity rule triggered,2025-06-03 21:44:50
+800141,502662,97.11,High,New device or channel,2025-04-28 17:27:22
+800142,502665,89.69,High,New device or channel,2025-05-07 22:34:35
+800143,502675,37.14,Low,Velocity rule triggered,2025-06-23 09:06:03
+800144,502689,53.38,Low,Multiple rapid transactions,2025-11-14 10:00:47
+800145,502784,67.99,Medium,Velocity rule triggered,2025-07-26 05:06:02
+800146,502796,98.5,High,Unusual location,2025-10-20 16:53:48
+800147,502808,62.8,Medium,Velocity rule triggered,2025-04-16 03:45:34
+800148,502815,87.25,High,Multiple rapid transactions,2025-08-26 10:32:01
+800149,502857,67.9,Medium,Unusual transaction amount,2025-09-21 16:01:45
+800150,502885,78.23,Medium,Velocity rule triggered,2025-11-17 19:03:21
+800151,502907,79.12,Medium,New device or channel,2025-07-25 14:57:04
+800152,502910,43.18,Low,Velocity rule triggered,2025-12-03 07:38:08
+800153,502920,72.08,Medium,Unusual transaction amount,2025-10-23 03:45:01
+800154,502932,86.35,High,Multiple rapid transactions,2025-02-22 05:34:59
+800155,502994,59.65,Low,Unusual transaction amount,2025-04-05 00:32:36
+800156,503009,91.04,High,Velocity rule triggered,2025-08-24 21:56:28
+800157,503023,48.26,Low,Unusual transaction amount,2025-08-04 04:42:52
+800158,503031,48.99,Low,Unusual transaction amount,2025-07-27 16:07:17
+800159,503033,70.19,Medium,Multiple rapid transactions,2025-01-03 23:49:00
+800160,503067,88.52,High,Unusual transaction amount,2025-02-23 09:10:19
+800161,503142,77.71,Medium,Multiple rapid transactions,2025-07-02 17:40:02
+800162,503175,95.14,High,Unusual transaction amount,2025-07-26 12:00:13
+800163,503224,42.2,Low,Multiple rapid transactions,2025-05-19 08:54:36
+800164,503260,98.05,High,Unusual location,2025-11-12 02:20:12
+800165,503279,74.59,Medium,Multiple rapid transactions,2025-10-01 06:25:35
+800166,503283,68.84,Medium,Unusual transaction amount,2025-07-03 17:49:00
+800167,503300,47.83,Low,Unusual transaction amount,2025-10-04 05:50:02
+800168,503311,57.22,Low,Unusual transaction amount,2025-08-05 00:51:48
+800169,503357,47.43,Low,Unusual transaction amount,2025-07-05 17:00:08
+800170,503381,90.32,High,Unusual transaction amount,2025-01-08 02:28:30
+800171,503449,95.83,High,Merchant risk indicator,2025-09-11 02:57:31
+800172,503476,87.8,High,Unusual transaction amount,2025-03-15 01:27:38
+800173,503504,70.28,Medium,New device or channel,2025-02-25 04:39:39
+800174,503534,48.49,Low,Unusual location,2025-12-18 20:12:13
+800175,503554,44.41,Low,Unusual transaction amount,2025-03-11 01:11:13
+800176,503571,35.71,Low,New device or channel,2025-05-23 20:10:28
+800177,503575,55.83,Low,Unusual transaction amount,2025-11-01 07:03:54
+800178,503590,85.33,High,Multiple rapid transactions,2025-03-22 09:04:57
+800179,503611,89.99,High,Unusual transaction amount,2025-03-05 09:08:50
+800180,503663,93.12,High,New device or channel,2025-07-09 13:56:50
+800181,503690,71.54,Medium,Unusual location,2025-02-25 13:15:57
+800182,503715,52.8,Low,Multiple rapid transactions,2025-01-31 09:56:45
+800183,503720,88.74,High,Unusual transaction amount,2025-09-16 17:25:02
+800184,503735,76.03,Medium,Unusual location,2025-09-08 00:08:24
+800185,503747,57.87,Low,Unusual location,2025-02-07 01:18:28
+800186,503783,88.32,High,Merchant risk indicator,2025-12-18 12:24:07
+800187,503796,76.34,Medium,Unusual transaction amount,2025-03-07 08:16:47
+800188,503826,57.82,Low,New device or channel,2025-01-28 22:13:07
+800189,503845,77.07,Medium,Multiple rapid transactions,2025-07-01 03:06:34
+800190,503871,38.95,Low,Unusual transaction amount,2025-02-11 19:59:09
+800191,503874,87.67,High,Multiple rapid transactions,2025-08-16 13:17:20
+800192,503881,98.91,High,Unusual transaction amount,2025-02-17 06:14:19
+800193,503886,84.27,High,Unusual transaction amount,2025-03-24 12:33:09
+800194,503898,82.69,High,New device or channel,2025-07-19 02:01:27
+800195,503910,56.09,Low,Multiple rapid transactions,2025-04-19 20:03:37
+800196,503934,50.27,Low,New device or channel,2025-04-15 01:17:12
+800197,503938,95.77,High,Unusual location,2025-03-20 12:49:35
+800198,503972,97.16,High,Unusual transaction amount,2025-11-09 13:37:10
+800199,503978,67.5,Medium,Unusual transaction amount,2025-11-13 18:33:53
+800200,503991,39.83,Low,New device or channel,2025-08-21 19:49:11
+800201,504093,41.44,Low,Multiple rapid transactions,2025-07-15 06:40:46
+800202,504107,32.6,Low,Unusual location,2025-02-13 06:21:27
+800203,504130,45.56,Low,New device or channel,2025-04-04 10:01:29
+800204,504131,35.44,Low,Multiple rapid transactions,2025-03-06 19:05:02
+800205,504141,69.55,Medium,Unusual transaction amount,2025-12-16 16:31:36
+800206,504179,43.78,Low,New device or channel,2025-10-03 07:58:39
+800207,504223,64.94,Medium,Velocity rule triggered,2025-09-06 03:44:04
+800208,504238,68.9,Medium,Multiple rapid transactions,2025-09-18 21:04:04
+800209,504252,90.59,High,Velocity rule triggered,2025-03-21 18:16:37
+800210,504253,37.22,Low,Unusual location,2025-04-05 16:56:16
+800211,504257,96.17,High,New device or channel,2025-07-16 01:12:06
+800212,504270,44.42,Low,Velocity rule triggered,2025-05-13 04:40:25
+800213,504317,79.66,Medium,Unusual transaction amount,2025-05-27 05:01:12
+800214,504318,39.07,Low,New device or channel,2025-09-28 06:54:43
+800215,504324,82.03,High,Unusual transaction amount,2025-08-19 07:58:03
+800216,504340,68.62,Medium,Unusual transaction amount,2025-05-08 00:35:34
+800217,504341,74.33,Medium,Unusual location,2025-10-02 06:54:58
+800218,504342,93.41,High,Merchant risk indicator,2025-08-09 04:49:31
+800219,504367,96.85,High,Unusual location,2025-08-21 07:42:20
+800220,504397,88.7,High,Unusual transaction amount,2025-02-07 10:36:59
+800221,504486,72.64,Medium,Multiple rapid transactions,2025-08-22 05:11:42
+800222,504542,62.55,Medium,Unusual transaction amount,2025-02-24 16:02:09
+800223,504569,94.43,High,Merchant risk indicator,2025-06-18 12:31:34
+800224,504588,60.27,Medium,Multiple rapid transactions,2025-10-26 07:52:59
+800225,504660,46.27,Low,Velocity rule triggered,2025-12-19 13:30:42
+800226,504700,56.87,Low,New device or channel,2025-06-18 11:09:47
+800227,504704,76.41,Medium,New device or channel,2025-08-31 14:00:56
+800228,504728,47.01,Low,New device or channel,2025-03-17 10:21:53
+800229,504736,36.43,Low,Multiple rapid transactions,2025-05-26 09:44:21
+800230,504737,66.49,Medium,Multiple rapid transactions,2025-05-07 21:29:08
+800231,504766,67.71,Medium,Unusual transaction amount,2025-05-31 02:19:18
+800232,504829,83.15,High,Unusual transaction amount,2025-07-02 12:02:56
+800233,504840,85.05,High,Unusual transaction amount,2025-04-12 06:25:52
+800234,504851,47.04,Low,Multiple rapid transactions,2025-12-09 00:49:24
+800235,504889,54.85,Low,Merchant risk indicator,2025-01-23 04:10:34
+800236,504953,71.86,Medium,Velocity rule triggered,2025-07-27 06:59:24
+800237,504963,50.12,Low,Multiple rapid transactions,2025-06-14 06:33:05
+800238,505011,86.79,High,Multiple rapid transactions,2025-10-02 10:49:45
+800239,505039,68.23,Medium,Multiple rapid transactions,2025-05-26 03:25:52
+800240,505053,97.98,High,Velocity rule triggered,2025-04-17 22:36:43
+800241,505092,55.43,Low,New device or channel,2025-10-19 00:42:14
+800242,505154,36.0,Low,Unusual transaction amount,2025-08-09 01:24:34
+800243,505174,77.46,Medium,Multiple rapid transactions,2025-08-15 15:41:26
+800244,505180,62.71,Medium,Merchant risk indicator,2025-05-02 06:36:17
+800245,505234,62.9,Medium,Multiple rapid transactions,2025-12-21 14:29:11
+800246,505250,38.87,Low,Velocity rule triggered,2025-06-21 11:03:05
+800247,505253,94.06,High,Velocity rule triggered,2025-03-23 14:39:40
+800248,505264,37.76,Low,New device or channel,2025-02-19 01:10:30
+800249,505296,72.48,Medium,Merchant risk indicator,2025-01-13 08:48:21
+800250,505316,35.56,Low,Unusual transaction amount,2025-03-28 00:30:22
+800251,505341,45.41,Low,Unusual location,2025-08-31 16:47:59
+800252,505347,44.7,Low,Multiple rapid transactions,2025-12-17 23:49:16
+800253,505361,81.81,High,Multiple rapid transactions,2025-09-02 09:30:06
+800254,505387,40.51,Low,Multiple rapid transactions,2025-06-27 19:47:13
+800255,505409,66.0,Medium,Multiple rapid transactions,2025-06-06 12:13:01
+800256,505438,92.72,High,Velocity rule triggered,2025-03-23 19:14:29
+800257,505493,52.23,Low,New device or channel,2025-05-07 12:58:12
+800258,505501,49.45,Low,Unusual location,2025-11-05 23:47:17
+800259,505506,85.18,High,Multiple rapid transactions,2025-12-03 10:14:53
+800260,505521,49.09,Low,New device or channel,2025-01-07 09:07:27
+800261,505522,67.49,Medium,New device or channel,2025-06-17 17:27:14
+800262,505561,32.49,Low,Velocity rule triggered,2025-12-15 20:01:44
+800263,505562,70.02,Medium,Merchant risk indicator,2025-07-22 20:31:06
+800264,505575,44.33,Low,Unusual location,2025-12-25 00:23:43
+800265,505585,34.87,Low,New device or channel,2025-12-29 17:22:48
+800266,505591,77.22,Medium,Unusual transaction amount,2025-03-07 18:57:58
+800267,505598,48.96,Low,Merchant risk indicator,2025-01-10 13:31:31
+800268,505601,40.72,Low,Unusual transaction amount,2025-01-22 17:06:25
+800269,505610,71.79,Medium,Unusual transaction amount,2025-11-30 01:13:20
+800270,505612,60.69,Medium,Unusual location,2025-04-02 12:14:03
+800271,505618,63.82,Medium,Unusual transaction amount,2025-06-22 20:01:10
+800272,505640,65.65,Medium,Unusual transaction amount,2025-05-04 09:07:30
+800273,505643,89.69,High,Velocity rule triggered,2025-11-03 18:00:38
+800274,505653,63.81,Medium,Unusual transaction amount,2025-05-28 00:59:24
+800275,505660,61.84,Medium,New device or channel,2025-08-24 14:51:28
+800276,505663,63.0,Medium,New device or channel,2025-10-21 17:48:04
+800277,505674,56.27,Low,Merchant risk indicator,2025-05-03 08:40:34
+800278,505722,63.86,Medium,Multiple rapid transactions,2025-03-29 13:52:38
+800279,505724,37.27,Low,Unusual transaction amount,2025-12-30 07:24:29
+800280,505740,83.83,High,Velocity rule triggered,2025-05-31 16:18:54
+800281,505766,30.73,Low,Unusual location,2025-10-07 03:58:05
+800282,505790,31.83,Low,New device or channel,2025-04-22 12:03:10
+800283,505793,56.55,Low,Unusual transaction amount,2025-11-25 03:40:35
+800284,505814,75.4,Medium,Unusual transaction amount,2025-05-15 22:45:28
+800285,505831,40.9,Low,Unusual location,2025-05-14 01:32:15
+800286,505877,33.14,Low,Unusual transaction amount,2025-12-30 14:39:37
+800287,505893,54.58,Low,Merchant risk indicator,2025-03-19 21:49:36
+800288,505920,49.66,Low,Velocity rule triggered,2025-01-19 05:48:41
+800289,505921,91.76,High,Unusual transaction amount,2025-02-27 08:16:22
+800290,505960,48.06,Low,Multiple rapid transactions,2025-06-24 00:23:21
+800291,505986,40.01,Low,Merchant risk indicator,2025-12-24 01:32:52
+800292,505991,58.2,Low,Multiple rapid transactions,2025-06-23 06:08:30
+800293,506001,70.74,Medium,Multiple rapid transactions,2025-12-25 14:05:30
+800294,506028,39.34,Low,New device or channel,2025-06-30 04:01:20
+800295,506029,82.33,High,Unusual transaction amount,2025-07-30 02:12:04
+800296,506057,95.0,High,Merchant risk indicator,2025-05-20 08:15:19
+800297,506141,88.92,High,Multiple rapid transactions,2025-01-16 18:50:13
+800298,506188,32.67,Low,Unusual transaction amount,2025-06-27 09:54:34
+800299,506193,31.9,Low,Unusual transaction amount,2025-11-21 03:35:25
+800300,506242,81.9,High,Multiple rapid transactions,2025-12-26 01:21:37
+800301,506289,49.78,Low,Multiple rapid transactions,2025-04-03 11:13:15
+800302,506379,31.24,Low,New device or channel,2025-12-25 07:19:06
+800303,506386,67.19,Medium,Multiple rapid transactions,2025-12-10 04:32:27
+800304,506392,75.16,Medium,Unusual transaction amount,2025-08-11 01:20:44
+800305,506396,43.47,Low,Unusual location,2025-05-17 09:03:07
+800306,506450,59.24,Low,Multiple rapid transactions,2025-01-18 15:51:33
+800307,506452,83.28,High,Multiple rapid transactions,2025-05-10 05:50:15
+800308,506600,72.94,Medium,Unusual transaction amount,2025-11-29 10:01:01
+800309,506605,65.25,Medium,Unusual transaction amount,2025-09-11 22:58:07
+800310,506613,55.78,Low,Unusual transaction amount,2025-03-28 17:40:20
+800311,506670,76.35,Medium,Multiple rapid transactions,2025-10-17 18:29:49
+800312,506671,75.67,Medium,New device or channel,2025-12-09 05:28:58
+800313,506686,45.85,Low,Velocity rule triggered,2025-08-25 07:44:12
+800314,506690,81.85,High,New device or channel,2025-10-14 10:46:30
+800315,506704,53.54,Low,Multiple rapid transactions,2025-03-14 22:52:31
+800316,506725,59.94,Low,Multiple rapid transactions,2025-03-21 17:23:25
+800317,506769,82.64,High,Unusual location,2025-09-27 12:11:31
+800318,506826,36.17,Low,Unusual transaction amount,2025-04-05 02:24:41
+800319,506869,90.85,High,Multiple rapid transactions,2025-07-28 18:55:55
+800320,506911,59.73,Low,Multiple rapid transactions,2025-07-11 17:36:09
+800321,506919,79.41,Medium,Multiple rapid transactions,2025-10-31 13:29:31
+800322,506933,53.65,Low,Merchant risk indicator,2025-02-28 06:07:26
+800323,506934,42.44,Low,Unusual location,2025-09-06 14:57:27
+800324,506956,65.27,Medium,New device or channel,2025-06-23 05:24:49
+800325,506975,83.79,High,Velocity rule triggered,2025-06-14 08:07:03
+800326,507000,51.16,Low,Merchant risk indicator,2025-01-27 13:25:48
+800327,507007,89.58,High,New device or channel,2025-01-23 04:47:48
+800328,507052,96.38,High,Unusual location,2025-09-16 08:14:14
+800329,507054,61.64,Medium,Velocity rule triggered,2025-08-16 03:14:52
+800330,507055,38.92,Low,Merchant risk indicator,2025-02-16 14:53:44
+800331,507082,72.97,Medium,Unusual transaction amount,2025-09-26 22:33:27
+800332,507132,42.85,Low,New device or channel,2025-03-04 18:54:30
+800333,507133,85.25,High,Velocity rule triggered,2025-01-08 07:43:13
+800334,507198,47.42,Low,Unusual transaction amount,2025-06-04 10:08:07
+800335,507208,83.47,High,Merchant risk indicator,2025-07-26 22:11:52
+800336,507262,99.22,High,Multiple rapid transactions,2025-06-21 20:08:50
+800337,507265,80.22,High,New device or channel,2025-05-25 18:27:57
+800338,507306,40.48,Low,Unusual location,2025-07-04 17:53:46
+800339,507317,37.6,Low,Unusual transaction amount,2025-02-04 16:46:13
+800340,507319,63.13,Medium,Multiple rapid transactions,2025-09-21 20:45:31
+800341,507345,94.29,High,Unusual location,2025-11-10 16:10:40
+800342,507383,75.24,Medium,New device or channel,2025-04-25 19:07:14
+800343,507406,61.86,Medium,Velocity rule triggered,2025-05-24 06:16:14
+800344,507410,40.45,Low,Unusual transaction amount,2025-09-18 10:05:56
+800345,507423,52.3,Low,New device or channel,2025-04-07 04:24:59
+800346,507428,45.93,Low,Multiple rapid transactions,2025-04-05 07:12:51
+800347,507432,56.73,Low,Multiple rapid transactions,2025-11-30 14:39:04
+800348,507443,38.41,Low,Velocity rule triggered,2025-06-29 08:08:32
+800349,507459,31.19,Low,Unusual location,2025-01-08 20:52:08
+800350,507495,35.86,Low,Unusual location,2025-11-18 09:40:05
+800351,507515,41.28,Low,Unusual transaction amount,2025-05-09 13:06:04
+800352,507535,82.36,High,Multiple rapid transactions,2025-03-23 11:57:08
+800353,507549,50.64,Low,Unusual transaction amount,2025-04-21 10:15:43
+800354,507595,50.7,Low,Multiple rapid transactions,2025-03-28 17:35:28
+800355,507614,68.27,Medium,Unusual transaction amount,2025-01-15 23:59:44
+800356,507634,96.15,High,Velocity rule triggered,2025-11-12 13:13:59
+800357,507649,77.17,Medium,Velocity rule triggered,2025-12-24 04:46:34
+800358,507668,83.91,High,Unusual transaction amount,2025-11-10 20:27:46
+800359,507719,82.85,High,New device or channel,2025-07-05 05:27:07
+800360,507720,33.04,Low,Velocity rule triggered,2025-08-29 10:35:52
+800361,507722,71.31,Medium,New device or channel,2025-08-05 19:04:24
+800362,507726,33.55,Low,Multiple rapid transactions,2025-10-22 23:02:22
+800363,507728,72.13,Medium,New device or channel,2025-11-15 10:29:17
+800364,507733,37.54,Low,Velocity rule triggered,2025-12-03 05:26:45
+800365,507750,46.82,Low,Merchant risk indicator,2025-04-19 17:04:20
+800366,507756,93.11,High,Merchant risk indicator,2025-10-05 16:47:28
+800367,507758,70.46,Medium,Unusual location,2025-09-30 15:42:35
+800368,507774,42.09,Low,Velocity rule triggered,2025-03-04 19:39:33
+800369,507867,89.31,High,Multiple rapid transactions,2025-12-25 10:00:02
+800370,507887,93.87,High,Multiple rapid transactions,2025-08-27 08:48:35
+800371,507889,52.24,Low,Multiple rapid transactions,2025-09-03 13:11:44
+800372,507928,37.55,Low,Velocity rule triggered,2025-09-28 15:59:49
+800373,507990,40.86,Low,Multiple rapid transactions,2025-10-29 23:44:47
+800374,507997,50.47,Low,Velocity rule triggered,2025-09-28 09:10:08
+800375,508002,44.48,Low,Velocity rule triggered,2025-01-10 08:50:47
+800376,508028,74.59,Medium,Velocity rule triggered,2025-10-26 23:09:51
+800377,508041,81.85,High,Unusual transaction amount,2025-03-30 01:05:08
+800378,508056,60.74,Medium,Unusual transaction amount,2025-11-09 10:12:20
+800379,508061,53.81,Low,Unusual location,2025-10-01 21:38:35
+800380,508072,72.33,Medium,Unusual location,2025-12-20 00:35:17
+800381,508082,39.33,Low,Multiple rapid transactions,2025-12-29 17:11:21
+800382,508088,95.39,High,Unusual location,2025-09-25 01:59:49
+800383,508113,71.21,Medium,New device or channel,2025-09-01 14:54:26
+800384,508120,62.09,Medium,New device or channel,2025-09-19 12:19:53
+800385,508130,48.39,Low,Unusual transaction amount,2025-07-03 17:30:42
+800386,508139,56.65,Low,Multiple rapid transactions,2025-12-29 07:23:16
+800387,508179,56.91,Low,Unusual transaction amount,2025-09-30 20:43:32
+800388,508188,30.16,Low,Merchant risk indicator,2025-02-28 16:10:37
+800389,508254,65.41,Medium,Unusual location,2025-07-23 12:21:53
+800390,508266,90.97,High,Unusual transaction amount,2025-01-08 19:07:33
+800391,508286,92.76,High,New device or channel,2025-11-05 16:45:49
+800392,508307,62.56,Medium,Unusual location,2025-10-30 17:11:35
+800393,508315,39.54,Low,Unusual transaction amount,2025-11-13 15:15:14
+800394,508317,38.65,Low,Unusual transaction amount,2025-05-16 03:13:39
+800395,508391,80.12,High,Merchant risk indicator,2025-01-26 02:24:35
+800396,508424,99.19,High,Merchant risk indicator,2025-02-13 21:20:33
+800397,508440,41.44,Low,Unusual transaction amount,2025-10-15 14:20:07
+800398,508449,95.77,High,Unusual transaction amount,2025-10-12 09:47:48
+800399,508461,85.33,High,New device or channel,2025-08-24 19:00:59
+800400,508478,60.22,Medium,Velocity rule triggered,2025-09-18 23:31:57
+800401,508493,70.49,Medium,Unusual location,2025-01-23 22:16:24
+800402,508514,82.31,High,Unusual location,2025-05-18 01:56:07
+800403,508529,98.34,High,Unusual location,2025-01-28 19:56:42
+800404,508564,67.45,Medium,Unusual location,2025-05-06 18:12:56
+800405,508567,69.45,Medium,Unusual transaction amount,2025-05-02 22:24:49
+800406,508598,86.89,High,Unusual transaction amount,2025-07-03 19:36:22
+800407,508606,83.44,High,New device or channel,2025-08-16 17:42:51
+800408,508644,94.79,High,New device or channel,2025-12-03 10:43:45
+800409,508694,57.59,Low,New device or channel,2025-02-23 07:31:28
+800410,508698,91.18,High,Unusual location,2025-11-13 00:28:19
+800411,508704,98.34,High,New device or channel,2025-01-21 23:14:39
+800412,508706,30.82,Low,Velocity rule triggered,2025-11-21 02:13:43
+800413,508724,48.05,Low,Velocity rule triggered,2025-06-21 19:03:24
+800414,508725,99.45,High,Unusual transaction amount,2025-04-14 16:02:45
+800415,508733,64.31,Medium,Unusual transaction amount,2025-12-19 13:57:21
+800416,508763,62.67,Medium,Unusual location,2025-11-08 05:08:17
+800417,508768,53.54,Low,Multiple rapid transactions,2025-04-02 20:02:21
+800418,508869,37.64,Low,Unusual transaction amount,2025-11-11 20:18:34
+800419,508875,91.61,High,Merchant risk indicator,2025-01-09 06:14:28
+800420,508887,43.84,Low,Velocity rule triggered,2025-05-31 10:00:19
+800421,508889,72.28,Medium,Multiple rapid transactions,2025-03-01 13:35:30
+800422,508935,61.81,Medium,Unusual location,2025-01-20 04:00:00
+800423,508936,89.05,High,New device or channel,2025-07-20 07:26:39
+800424,508937,51.62,Low,Unusual transaction amount,2025-09-26 15:00:03
+800425,508950,32.97,Low,Unusual location,2025-01-08 02:55:30
+800426,508984,77.37,Medium,Unusual transaction amount,2025-11-02 09:27:16
+800427,509029,33.9,Low,Unusual transaction amount,2025-02-25 07:48:14
+800428,509041,38.21,Low,Multiple rapid transactions,2025-06-18 00:35:08
+800429,509044,90.67,High,New device or channel,2025-10-27 06:58:31
+800430,509058,41.83,Low,Unusual location,2025-04-06 06:31:23
+800431,509112,57.05,Low,Unusual location,2025-08-28 03:09:33
+800432,509120,93.2,High,Unusual location,2025-07-17 08:16:59
+800433,509146,52.45,Low,Velocity rule triggered,2025-06-29 10:26:07
+800434,509154,63.46,Medium,Unusual location,2025-10-08 00:50:31
+800435,509187,53.04,Low,Unusual location,2025-06-30 19:25:50
+800436,509197,84.27,High,Merchant risk indicator,2025-06-07 04:24:59
+800437,509201,50.54,Low,Unusual location,2025-12-31 16:05:18
+800438,509215,84.2,High,Unusual transaction amount,2025-09-14 10:15:46
+800439,509229,97.25,High,Velocity rule triggered,2025-03-20 00:53:53
+800440,509244,86.75,High,Multiple rapid transactions,2025-07-15 11:51:21
+800441,509248,78.17,Medium,Unusual transaction amount,2025-01-28 18:10:02
+800442,509252,46.14,Low,Velocity rule triggered,2025-09-30 09:01:15
+800443,509261,93.27,High,New device or channel,2025-02-13 03:02:46
+800444,509311,92.05,High,New device or channel,2025-12-02 01:44:52
+800445,509314,35.61,Low,Unusual transaction amount,2025-09-05 02:53:57
+800446,509315,84.85,High,Unusual location,2025-10-22 20:06:45
+800447,509318,90.97,High,Velocity rule triggered,2025-04-29 20:11:35
+800448,509347,75.15,Medium,Multiple rapid transactions,2025-06-05 15:44:45
+800449,509370,30.32,Low,Unusual transaction amount,2025-04-29 01:22:22
+800450,509371,96.54,High,New device or channel,2025-02-21 21:14:25
+800451,509374,96.61,High,Unusual location,2025-07-09 18:11:25
+800452,509378,32.85,Low,Velocity rule triggered,2025-03-01 09:52:53
+800453,509392,38.24,Low,Multiple rapid transactions,2025-12-08 05:55:20
+800454,509405,95.2,High,Unusual location,2025-03-09 20:26:34
+800455,509452,52.9,Low,Unusual transaction amount,2025-12-26 17:56:53
+800456,509461,58.01,Low,New device or channel,2025-11-03 04:57:12
+800457,509484,30.14,Low,Unusual location,2025-02-21 21:39:37
+800458,509491,62.47,Medium,Multiple rapid transactions,2025-01-09 21:39:35
+800459,509496,90.29,High,Unusual transaction amount,2025-07-12 09:03:24
+800460,509500,41.34,Low,Unusual location,2025-01-15 04:50:30
+800461,509501,61.02,Medium,Velocity rule triggered,2025-03-29 04:04:06
+800462,509512,75.65,Medium,Merchant risk indicator,2025-03-31 21:56:26
+800463,509532,87.61,High,Merchant risk indicator,2025-02-01 09:51:17
+800464,509565,32.47,Low,Unusual transaction amount,2025-02-15 11:51:12
+800465,509566,94.99,High,Multiple rapid transactions,2025-07-06 02:46:25
+800466,509595,45.69,Low,Multiple rapid transactions,2025-03-29 21:05:44
+800467,509600,87.43,High,Unusual transaction amount,2025-12-06 05:14:01
+800468,509611,83.0,High,Velocity rule triggered,2025-04-27 01:38:25
+800469,509706,50.5,Low,Merchant risk indicator,2025-07-03 16:03:00
+800470,509731,73.72,Medium,Unusual location,2025-02-11 07:06:21
+800471,509742,37.09,Low,Merchant risk indicator,2025-03-25 17:16:03
+800472,509778,34.58,Low,Unusual location,2025-03-31 02:13:18
+800473,509815,68.7,Medium,New device or channel,2025-03-11 22:14:12
+800474,509820,78.18,Medium,Unusual transaction amount,2025-06-19 15:49:37
+800475,509827,52.64,Low,Merchant risk indicator,2025-09-08 17:04:35
+800476,509859,91.14,High,Unusual transaction amount,2025-05-30 10:57:54
+800477,509869,95.56,High,Merchant risk indicator,2025-12-08 19:05:21
+800478,509880,89.65,High,Merchant risk indicator,2025-12-13 15:09:09
+800479,509896,96.7,High,New device or channel,2025-12-26 01:13:53
+800480,509898,74.45,Medium,Unusual transaction amount,2025-12-01 10:44:54
+800481,509899,43.52,Low,New device or channel,2025-09-17 16:19:20
+800482,509924,57.28,Low,New device or channel,2025-09-24 21:20:08
+800483,509940,97.3,High,Unusual location,2025-07-01 00:16:26
+800484,509964,68.38,Medium,Multiple rapid transactions,2025-05-17 08:43:05
+800485,509989,32.84,Low,Multiple rapid transactions,2025-06-12 10:18:51
+800486,510029,99.54,High,Velocity rule triggered,2025-11-07 16:48:21
+800487,510030,53.0,Low,Unusual location,2025-11-11 08:04:34
+800488,510060,79.4,Medium,Multiple rapid transactions,2025-01-01 06:27:34
+800489,510074,37.83,Low,Velocity rule triggered,2025-07-15 15:28:53
+800490,510077,47.45,Low,New device or channel,2025-05-31 19:13:03
+800491,510088,75.18,Medium,Unusual transaction amount,2025-02-16 03:47:40
+800492,510141,94.5,High,New device or channel,2025-10-27 02:56:19
+800493,510142,37.28,Low,Multiple rapid transactions,2025-01-08 07:37:36
+800494,510150,54.61,Low,Unusual transaction amount,2025-04-08 09:17:48
+800495,510181,83.01,High,Multiple rapid transactions,2025-09-24 10:45:39
+800496,510183,34.6,Low,Merchant risk indicator,2025-07-28 20:52:54
+800497,510213,71.0,Medium,New device or channel,2025-04-20 06:59:49
+800498,510220,52.78,Low,Velocity rule triggered,2025-03-29 13:50:15
+800499,510236,33.43,Low,New device or channel,2025-04-02 05:09:13
+800500,510254,73.19,Medium,New device or channel,2025-05-12 12:09:06
+800501,510271,54.8,Low,Velocity rule triggered,2025-02-11 04:33:41
+800502,510281,77.11,Medium,New device or channel,2025-05-29 06:54:04
+800503,510297,73.0,Medium,Unusual location,2025-12-23 02:39:59
+800504,510313,60.07,Medium,Multiple rapid transactions,2025-03-30 12:50:03
+800505,510332,91.69,High,Unusual transaction amount,2025-03-22 13:08:34
+800506,510366,44.79,Low,Multiple rapid transactions,2025-06-09 03:44:35
+800507,510373,98.54,High,Unusual transaction amount,2025-10-04 15:33:21
+800508,510391,39.99,Low,Multiple rapid transactions,2025-08-11 14:52:35
+800509,510406,96.69,High,Velocity rule triggered,2025-01-31 23:50:04
+800510,510407,90.19,High,Unusual transaction amount,2025-03-20 08:35:01
+800511,510412,65.64,Medium,Unusual transaction amount,2025-09-10 07:35:43
+800512,510485,92.46,High,New device or channel,2025-10-05 07:55:49
+800513,510503,69.47,Medium,Multiple rapid transactions,2025-07-23 07:07:30
+800514,510533,50.93,Low,Merchant risk indicator,2025-04-14 05:25:07
+800515,510538,99.17,High,Unusual transaction amount,2025-11-20 23:35:13
+800516,510539,38.66,Low,Velocity rule triggered,2025-11-03 18:38:02
+800517,510551,54.53,Low,Multiple rapid transactions,2025-07-14 00:25:52
+800518,510553,82.71,High,New device or channel,2025-10-30 13:12:01
+800519,510612,42.85,Low,Merchant risk indicator,2025-05-10 06:31:16
+800520,510634,69.77,Medium,Multiple rapid transactions,2025-12-12 08:40:51
+800521,510647,35.03,Low,Merchant risk indicator,2025-08-10 09:43:32
+800522,510653,31.89,Low,New device or channel,2025-05-19 18:03:22
+800523,510661,73.56,Medium,Unusual location,2025-12-13 03:45:14
+800524,510679,35.17,Low,Multiple rapid transactions,2025-11-17 20:58:46
+800525,510694,96.69,High,Unusual location,2025-04-12 22:21:58
+800526,510738,50.4,Low,Multiple rapid transactions,2025-08-21 10:42:41
+800527,510744,81.59,High,Unusual location,2025-06-25 00:40:44
+800528,510749,30.48,Low,Unusual location,2025-02-26 09:09:13
+800529,510782,74.42,Medium,Unusual transaction amount,2025-05-09 12:44:10
+800530,510784,44.86,Low,Velocity rule triggered,2025-07-09 04:09:22
+800531,510785,58.42,Low,Unusual location,2025-03-10 01:11:13
+800532,510841,70.27,Medium,Unusual transaction amount,2025-10-10 20:08:29
+800533,510867,67.75,Medium,Multiple rapid transactions,2025-06-30 02:27:27
+800534,510873,45.56,Low,Multiple rapid transactions,2025-06-20 14:13:47
+800535,510898,31.27,Low,New device or channel,2025-11-03 04:27:17
+800536,510950,91.7,High,Unusual location,2025-06-07 17:19:27
+800537,510952,42.31,Low,Unusual transaction amount,2025-08-30 05:11:45
+800538,510968,92.08,High,Unusual transaction amount,2025-02-28 03:27:08
+800539,510993,89.42,High,Unusual location,2025-07-10 16:15:42
+800540,511000,31.41,Low,Unusual location,2025-06-18 08:04:40
+800541,511031,89.42,High,New device or channel,2025-04-15 03:36:15
+800542,511059,35.69,Low,New device or channel,2025-08-23 05:45:56
+800543,511077,73.83,Medium,Unusual location,2025-04-24 11:33:31
+800544,511111,57.0,Low,Multiple rapid transactions,2025-09-02 17:26:16
+800545,511113,66.68,Medium,Multiple rapid transactions,2025-08-14 19:26:21
+800546,511133,31.45,Low,Velocity rule triggered,2025-11-16 02:36:41
+800547,511175,67.54,Medium,Velocity rule triggered,2025-06-01 21:10:21
+800548,511213,91.03,High,Velocity rule triggered,2025-06-24 20:16:16
+800549,511214,81.73,High,Velocity rule triggered,2025-04-19 17:05:32
+800550,511218,87.28,High,Multiple rapid transactions,2025-04-22 06:08:24
+800551,511230,90.45,High,Unusual transaction amount,2025-03-02 18:35:43
+800552,511241,62.83,Medium,Multiple rapid transactions,2025-12-08 05:12:40
+800553,511247,67.42,Medium,Multiple rapid transactions,2025-06-03 06:36:11
+800554,511278,94.48,High,New device or channel,2025-05-03 20:34:05
+800555,511309,94.05,High,Unusual location,2025-06-17 12:55:10
+800556,511353,39.21,Low,New device or channel,2025-06-29 22:15:09
+800557,511354,98.38,High,Multiple rapid transactions,2025-09-06 18:05:58
+800558,511389,76.42,Medium,Unusual transaction amount,2025-03-26 03:35:31
+800559,511390,60.83,Medium,Multiple rapid transactions,2025-06-15 07:12:00
+800560,511396,32.72,Low,Multiple rapid transactions,2025-02-06 02:34:15
+800561,511405,95.49,High,Unusual transaction amount,2025-03-30 00:23:30
+800562,511448,51.51,Low,Multiple rapid transactions,2025-04-03 23:36:13
+800563,511455,88.8,High,Velocity rule triggered,2025-07-18 11:17:27
+800564,511470,69.36,Medium,New device or channel,2025-10-01 12:26:43
+800565,511483,73.74,Medium,Multiple rapid transactions,2025-06-25 22:37:47
+800566,511498,66.12,Medium,Unusual transaction amount,2025-11-23 16:12:45
+800567,511499,41.42,Low,Unusual location,2025-11-22 17:19:18
+800568,511515,36.95,Low,Velocity rule triggered,2025-05-03 06:44:20
+800569,511556,43.6,Low,Multiple rapid transactions,2025-01-12 13:24:18
+800570,511566,92.29,High,Unusual transaction amount,2025-11-07 17:17:24
+800571,511568,77.49,Medium,Multiple rapid transactions,2025-08-26 23:43:21
+800572,511569,73.34,Medium,New device or channel,2025-06-17 02:43:02
+800573,511597,37.84,Low,Unusual location,2025-09-24 23:38:17
+800574,511616,52.89,Low,Unusual location,2025-11-01 14:10:45
+800575,511622,59.13,Low,Unusual transaction amount,2025-06-22 21:10:11
+800576,511627,56.35,Low,Velocity rule triggered,2025-03-15 19:40:43
+800577,511629,64.6,Medium,New device or channel,2025-10-20 06:46:49
+800578,511642,52.27,Low,New device or channel,2025-12-14 10:07:01
+800579,511658,96.98,High,Unusual location,2025-08-25 07:02:48
+800580,511669,57.49,Low,Merchant risk indicator,2025-11-09 23:15:51
+800581,511693,80.18,High,New device or channel,2025-04-10 02:17:29
+800582,511711,42.62,Low,Unusual location,2025-06-02 01:09:35
+800583,511746,58.58,Low,New device or channel,2025-09-08 11:32:59
+800584,511760,62.3,Medium,Velocity rule triggered,2025-10-29 16:45:12
+800585,511791,83.14,High,Velocity rule triggered,2025-12-27 11:01:39
+800586,511799,50.97,Low,Merchant risk indicator,2025-01-13 15:22:58
+800587,511815,72.68,Medium,Unusual location,2025-08-22 12:12:33
+800588,511867,58.69,Low,Multiple rapid transactions,2025-02-24 23:13:33
+800589,511885,88.05,High,New device or channel,2025-12-24 23:34:16
+800590,511888,85.17,High,Velocity rule triggered,2025-02-26 04:40:13
+800591,511890,67.44,Medium,New device or channel,2025-02-28 06:46:48
+800592,511912,41.9,Low,Unusual location,2025-11-28 19:41:41
+800593,511915,99.74,High,Merchant risk indicator,2025-12-13 01:22:41
+800594,511984,71.49,Medium,Merchant risk indicator,2025-11-04 23:54:10
+800595,511995,48.76,Low,Unusual transaction amount,2025-05-05 00:04:07
+800596,512005,42.03,Low,Unusual location,2025-09-02 02:51:58
+800597,512030,76.29,Medium,Velocity rule triggered,2025-06-06 06:57:35
+800598,512046,73.95,Medium,New device or channel,2025-10-07 00:01:19
+800599,512107,81.18,High,Velocity rule triggered,2025-10-24 23:38:00
+800600,512115,60.96,Medium,Multiple rapid transactions,2025-04-18 23:57:56
+800601,512118,75.3,Medium,Velocity rule triggered,2025-06-27 22:11:38
+800602,512119,85.46,High,Unusual transaction amount,2025-03-08 06:55:55
+800603,512122,35.13,Low,Merchant risk indicator,2025-02-09 03:09:31
+800604,512188,50.78,Low,Velocity rule triggered,2025-02-01 14:01:33
+800605,512200,47.7,Low,Unusual transaction amount,2025-12-30 09:09:46
+800606,512216,49.99,Low,Velocity rule triggered,2025-02-06 13:31:35
+800607,512217,83.12,High,Unusual location,2025-01-15 15:41:57
+800608,512250,32.82,Low,Multiple rapid transactions,2025-12-29 00:22:46
+800609,512260,72.86,Medium,Unusual transaction amount,2025-12-11 22:02:00
+800610,512304,31.77,Low,Merchant risk indicator,2025-04-08 06:24:48
+800611,512314,58.35,Low,Velocity rule triggered,2025-05-01 13:49:57
+800612,512329,72.95,Medium,Unusual location,2025-12-28 22:25:29
+800613,512388,64.36,Medium,Unusual transaction amount,2025-04-20 09:19:06
+800614,512417,57.31,Low,Velocity rule triggered,2025-03-09 20:07:12
+800615,512444,63.97,Medium,Unusual transaction amount,2025-01-20 12:29:44
+800616,512477,54.28,Low,Unusual transaction amount,2025-02-26 18:12:36
+800617,512512,54.72,Low,Unusual transaction amount,2025-03-15 17:36:11
+800618,512520,91.04,High,Velocity rule triggered,2025-04-08 21:05:33
+800619,512542,67.41,Medium,Velocity rule triggered,2025-11-14 01:25:41
+800620,512545,37.3,Low,Unusual location,2025-05-06 06:46:31
+800621,512547,33.92,Low,Unusual location,2025-10-30 01:02:45
+800622,512550,50.07,Low,Multiple rapid transactions,2025-03-17 12:42:48
+800623,512570,86.47,High,Velocity rule triggered,2025-07-30 05:29:30
+800624,512573,45.01,Low,Velocity rule triggered,2025-02-10 03:40:00
+800625,512574,70.35,Medium,New device or channel,2025-11-07 17:19:00
+800626,512611,56.9,Low,New device or channel,2025-03-25 14:18:21
+800627,512614,34.33,Low,Unusual transaction amount,2025-12-07 19:10:15
+800628,512677,74.78,Medium,Velocity rule triggered,2025-11-02 15:47:15
+800629,512702,89.37,High,Unusual location,2025-09-26 14:53:44
+800630,512703,37.33,Low,New device or channel,2025-09-03 04:05:17
+800631,512707,53.98,Low,Multiple rapid transactions,2025-09-05 12:56:54
+800632,512714,71.84,Medium,Unusual location,2025-04-12 05:42:04
+800633,512716,62.83,Medium,Unusual transaction amount,2025-10-25 03:13:17
+800634,512723,31.26,Low,Merchant risk indicator,2025-06-03 21:58:01
+800635,512726,80.46,High,Unusual location,2025-09-09 08:07:19
+800636,512730,78.8,Medium,Unusual transaction amount,2025-05-12 16:26:56
+800637,512741,92.92,High,Velocity rule triggered,2025-08-22 02:45:00
+800638,512782,45.62,Low,Velocity rule triggered,2025-08-06 21:30:23
+800639,512794,97.78,High,Multiple rapid transactions,2025-08-09 14:53:14
+800640,512807,70.56,Medium,Multiple rapid transactions,2025-04-10 08:04:30
+800641,512833,40.24,Low,Unusual location,2025-06-03 21:38:06
+800642,512842,97.89,High,Velocity rule triggered,2025-10-28 15:02:04
+800643,512859,72.33,Medium,Unusual location,2025-06-07 07:57:55
+800644,512894,84.66,High,Unusual transaction amount,2025-05-15 14:56:56
+800645,512913,94.94,High,Multiple rapid transactions,2025-08-23 21:43:57
+800646,512943,59.74,Low,New device or channel,2025-08-22 12:47:30
+800647,512954,99.61,High,Unusual location,2025-10-05 00:47:40
+800648,512969,81.87,High,Unusual location,2025-10-08 14:08:13
+800649,513057,99.08,High,Multiple rapid transactions,2025-01-06 13:16:51
+800650,513093,62.49,Medium,Unusual transaction amount,2025-08-09 04:14:23
+800651,513096,86.16,High,Merchant risk indicator,2025-09-11 04:39:48
+800652,513109,85.74,High,Unusual location,2025-12-22 23:32:53
+800653,513110,86.04,High,Unusual transaction amount,2025-09-16 12:18:33
+800654,513114,48.63,Low,Unusual transaction amount,2025-03-08 08:31:31
+800655,513132,54.1,Low,Merchant risk indicator,2025-12-04 09:14:31
+800656,513169,71.35,Medium,Multiple rapid transactions,2025-06-21 19:17:30
+800657,513173,84.14,High,New device or channel,2025-07-01 03:42:26
+800658,513190,85.65,High,Velocity rule triggered,2025-10-01 00:39:54
+800659,513227,68.22,Medium,Unusual location,2025-01-05 03:04:20
+800660,513253,68.67,Medium,Merchant risk indicator,2025-10-25 03:28:07
+800661,513254,41.63,Low,Unusual location,2025-04-06 19:22:32
+800662,513268,91.72,High,Unusual transaction amount,2025-04-10 15:29:28
+800663,513286,79.73,Medium,Multiple rapid transactions,2025-04-10 10:12:11
+800664,513294,62.05,Medium,Unusual location,2025-04-08 00:29:52
+800665,513327,90.28,High,New device or channel,2025-05-24 02:38:08
+800666,513333,97.11,High,Multiple rapid transactions,2025-05-30 11:52:35
+800667,513351,48.46,Low,Unusual location,2025-09-04 15:02:23
+800668,513365,47.87,Low,Multiple rapid transactions,2025-12-09 08:59:55
+800669,513392,83.44,High,Unusual location,2025-01-31 20:28:15
+800670,513442,74.65,Medium,Merchant risk indicator,2025-07-03 17:04:44
+800671,513450,50.42,Low,Velocity rule triggered,2025-11-26 14:02:18
+800672,513453,55.01,Low,New device or channel,2025-11-08 00:18:17
+800673,513455,50.75,Low,Unusual transaction amount,2025-03-07 21:50:00
+800674,513477,65.17,Medium,Unusual location,2025-10-06 21:27:51
+800675,513482,30.28,Low,New device or channel,2025-05-21 11:26:01
+800676,513490,68.33,Medium,Unusual location,2025-06-22 08:36:23
+800677,513492,86.51,High,New device or channel,2025-04-16 23:38:59
+800678,513550,30.12,Low,Unusual transaction amount,2025-02-25 14:49:46
+800679,513580,93.25,High,Unusual transaction amount,2025-02-12 00:49:11
+800680,513603,45.3,Low,New device or channel,2025-12-07 02:41:40
+800681,513616,33.75,Low,Unusual transaction amount,2025-08-23 22:13:37
+800682,513634,72.6,Medium,Multiple rapid transactions,2025-02-18 04:25:47
+800683,513708,62.4,Medium,Merchant risk indicator,2025-08-21 09:27:14
+800684,513734,45.18,Low,Unusual location,2025-03-07 19:30:44
+800685,513767,38.62,Low,Multiple rapid transactions,2025-10-24 18:29:17
+800686,513781,61.18,Medium,Multiple rapid transactions,2025-05-04 04:20:26
+800687,513794,78.98,Medium,Velocity rule triggered,2025-11-13 20:05:30
+800688,513840,35.29,Low,Velocity rule triggered,2025-03-30 12:53:27
+800689,513875,52.26,Low,Unusual transaction amount,2025-03-16 06:11:59
+800690,513876,61.09,Medium,Multiple rapid transactions,2025-06-05 21:22:26
+800691,513928,78.58,Medium,Velocity rule triggered,2025-09-22 04:53:28
+800692,513935,74.94,Medium,Unusual location,2025-08-25 03:43:08
+800693,513945,46.4,Low,Unusual transaction amount,2025-05-24 20:12:28
+800694,513951,73.87,Medium,Merchant risk indicator,2025-12-01 06:56:46
+800695,513978,91.43,High,Multiple rapid transactions,2025-08-10 13:55:56
+800696,514022,40.55,Low,Multiple rapid transactions,2025-02-28 13:24:02
+800697,514025,91.97,High,Unusual transaction amount,2025-01-11 22:25:40
+800698,514032,61.98,Medium,Velocity rule triggered,2025-06-22 20:42:13
+800699,514044,45.02,Low,Multiple rapid transactions,2025-09-30 06:28:10
+800700,514060,75.91,Medium,Multiple rapid transactions,2025-02-07 08:50:41
+800701,514061,52.68,Low,Multiple rapid transactions,2025-08-16 20:19:19
+800702,514066,53.28,Low,Multiple rapid transactions,2025-01-25 03:41:04
+800703,514076,53.48,Low,New device or channel,2025-10-31 14:32:02
+800704,514117,85.51,High,Unusual transaction amount,2025-03-18 16:17:03
+800705,514223,86.65,High,Merchant risk indicator,2025-10-12 17:48:22
+800706,514279,59.65,Low,New device or channel,2025-03-31 09:43:06
+800707,514326,95.61,High,Unusual location,2025-01-01 01:29:58
+800708,514329,71.4,Medium,Unusual transaction amount,2025-03-05 07:32:39
+800709,514335,85.23,High,Unusual transaction amount,2025-08-19 12:55:30
+800710,514337,51.78,Low,Unusual transaction amount,2025-01-03 05:27:14
+800711,514357,66.79,Medium,Unusual location,2025-10-04 01:20:56
+800712,514365,95.84,High,Unusual location,2025-07-19 23:05:39
+800713,514374,79.77,Medium,Multiple rapid transactions,2025-04-17 03:01:25
+800714,514394,99.54,High,Multiple rapid transactions,2025-02-24 11:13:38
+800715,514442,51.35,Low,Unusual location,2025-04-05 22:57:37
+800716,514491,38.49,Low,New device or channel,2025-12-24 16:41:37
+800717,514508,72.34,Medium,Unusual transaction amount,2025-05-15 08:28:01
+800718,514518,92.93,High,Merchant risk indicator,2025-03-18 18:16:16
+800719,514547,78.6,Medium,Multiple rapid transactions,2025-01-05 03:12:11
+800720,514551,91.21,High,Unusual transaction amount,2025-10-13 01:50:17
+800721,514568,67.9,Medium,Velocity rule triggered,2025-01-27 11:15:45
+800722,514578,50.18,Low,Unusual location,2025-01-31 14:18:21
+800723,514601,72.75,Medium,Unusual location,2025-01-18 18:03:21
+800724,514602,35.62,Low,Velocity rule triggered,2025-07-16 05:29:26
+800725,514615,79.34,Medium,Unusual location,2025-12-16 08:39:01
+800726,514636,63.69,Medium,Multiple rapid transactions,2025-08-02 13:50:05
+800727,514675,42.32,Low,Unusual transaction amount,2025-04-23 17:08:04
+800728,514684,46.41,Low,Unusual transaction amount,2025-12-17 16:27:05
+800729,514692,46.02,Low,Multiple rapid transactions,2025-02-20 02:14:01
+800730,514702,34.56,Low,Unusual location,2025-08-19 21:20:21
+800731,514735,31.72,Low,Velocity rule triggered,2025-06-13 11:23:52
+800732,514757,86.03,High,Unusual transaction amount,2025-06-28 22:57:25
+800733,514775,66.41,Medium,Multiple rapid transactions,2025-10-11 00:39:03
+800734,514787,96.6,High,Velocity rule triggered,2025-08-18 18:34:16
+800735,514807,74.65,Medium,Multiple rapid transactions,2025-11-26 19:48:16
+800736,514845,31.12,Low,Merchant risk indicator,2025-06-12 03:36:23
+800737,514849,66.17,Medium,Unusual transaction amount,2025-10-11 02:38:10
+800738,514880,93.54,High,Multiple rapid transactions,2025-06-17 12:05:39
+800739,514918,74.87,Medium,Multiple rapid transactions,2025-10-24 19:22:21
+800740,514928,77.38,Medium,Unusual location,2025-03-18 12:25:21
+800741,514938,77.38,Medium,Multiple rapid transactions,2025-11-01 10:51:37
+800742,514953,47.19,Low,Unusual transaction amount,2025-12-21 18:06:27
+800743,514955,66.05,Medium,Multiple rapid transactions,2025-04-13 20:02:34
+800744,514962,44.51,Low,Unusual location,2025-01-22 16:40:43
+800745,514969,80.79,High,Merchant risk indicator,2025-11-24 00:48:17
+800746,515014,60.06,Medium,Velocity rule triggered,2025-07-16 03:04:40
+800747,515019,32.91,Low,Velocity rule triggered,2025-01-01 02:33:57
+800748,515071,56.92,Low,Merchant risk indicator,2025-04-17 18:08:44
+800749,515085,36.66,Low,Unusual transaction amount,2025-08-09 15:16:37
+800750,515121,34.79,Low,New device or channel,2025-01-02 02:21:44
+800751,515124,73.12,Medium,Unusual location,2025-09-24 18:41:49
+800752,515138,92.59,High,Merchant risk indicator,2025-09-27 15:22:46
+800753,515142,64.61,Medium,Merchant risk indicator,2025-06-04 06:33:23
+800754,515152,80.41,High,Unusual location,2025-05-18 23:45:46
+800755,515194,75.45,Medium,Velocity rule triggered,2025-07-24 12:17:24
+800756,515236,98.3,High,Unusual location,2025-07-12 09:14:25
+800757,515253,34.51,Low,Velocity rule triggered,2025-12-29 14:20:25
+800758,515257,50.54,Low,Merchant risk indicator,2025-04-08 01:56:15
+800759,515289,80.61,High,Unusual location,2025-01-04 00:01:59
+800760,515304,60.37,Medium,Velocity rule triggered,2025-09-30 09:26:06
+800761,515351,96.48,High,New device or channel,2025-01-06 16:28:52
+800762,515353,36.57,Low,New device or channel,2025-07-17 12:38:17
+800763,515394,39.19,Low,New device or channel,2025-12-23 03:27:53
+800764,515432,74.4,Medium,Velocity rule triggered,2025-03-01 19:09:53
+800765,515433,48.06,Low,Multiple rapid transactions,2025-04-21 00:57:21
+800766,515438,68.66,Medium,Unusual location,2025-05-22 20:34:05
+800767,515444,61.91,Medium,Multiple rapid transactions,2025-12-30 14:20:25
+800768,515469,79.29,Medium,Velocity rule triggered,2025-11-09 21:12:12
+800769,515501,57.49,Low,Velocity rule triggered,2025-07-23 11:21:11
+800770,515586,73.85,Medium,Multiple rapid transactions,2025-07-30 04:15:33
+800771,515589,52.97,Low,Unusual location,2025-09-17 03:51:17
+800772,515605,75.71,Medium,Unusual transaction amount,2025-01-30 03:34:15
+800773,515617,95.07,High,Unusual transaction amount,2025-07-08 00:58:53
+800774,515629,30.51,Low,Unusual location,2025-08-04 18:09:24
+800775,515631,62.06,Medium,Merchant risk indicator,2025-06-16 07:10:19
+800776,515652,35.69,Low,Multiple rapid transactions,2025-11-30 13:34:27
+800777,515661,43.31,Low,New device or channel,2025-06-03 19:13:38
+800778,515698,88.64,High,Multiple rapid transactions,2025-05-27 04:18:50
+800779,515733,45.43,Low,Unusual transaction amount,2025-12-29 16:26:27
+800780,515738,49.66,Low,Unusual transaction amount,2025-05-18 11:39:52
+800781,515835,55.17,Low,Unusual transaction amount,2025-06-03 02:50:25
+800782,515871,84.31,High,Unusual transaction amount,2025-11-02 17:34:29
+800783,515879,84.7,High,Velocity rule triggered,2025-02-08 17:27:26
+800784,515891,70.38,Medium,Unusual transaction amount,2025-02-12 07:29:29
+800785,515928,57.87,Low,Unusual transaction amount,2025-06-23 17:08:38
+800786,515952,57.9,Low,Multiple rapid transactions,2025-08-06 21:08:26
+800787,515961,95.96,High,Merchant risk indicator,2025-10-24 21:44:26
+800788,515969,96.15,High,Unusual transaction amount,2025-09-14 15:40:05
+800789,515972,92.48,High,Unusual transaction amount,2025-06-23 00:50:24
+800790,515999,80.21,High,Unusual transaction amount,2025-04-21 14:23:24
+800791,516090,81.17,High,Unusual transaction amount,2025-05-23 21:56:10
+800792,516097,94.04,High,Velocity rule triggered,2025-12-25 12:46:19
+800793,516106,47.05,Low,Velocity rule triggered,2025-04-11 00:55:44
+800794,516129,67.18,Medium,New device or channel,2025-08-07 20:37:22
+800795,516143,97.33,High,Velocity rule triggered,2025-03-23 11:44:01
+800796,516145,30.7,Low,Unusual transaction amount,2025-06-26 09:55:33
+800797,516153,47.34,Low,Merchant risk indicator,2025-07-19 10:35:46
+800798,516172,68.75,Medium,Unusual transaction amount,2025-09-29 04:48:02
+800799,516180,66.01,Medium,Multiple rapid transactions,2025-09-23 03:12:17
+800800,516195,90.26,High,Merchant risk indicator,2025-05-30 01:17:28
+800801,516198,88.94,High,Merchant risk indicator,2025-04-18 15:57:36
+800802,516222,68.24,Medium,Velocity rule triggered,2025-12-13 19:31:52
+800803,516270,35.38,Low,Velocity rule triggered,2025-07-29 03:23:42
+800804,516281,38.05,Low,Unusual location,2025-04-26 08:43:44
+800805,516321,42.1,Low,Unusual transaction amount,2025-12-14 21:00:18
+800806,516324,55.49,Low,Multiple rapid transactions,2025-06-13 12:50:46
+800807,516351,34.29,Low,Multiple rapid transactions,2025-10-25 06:16:22
+800808,516371,50.97,Low,New device or channel,2025-07-07 21:28:40
+800809,516447,88.43,High,New device or channel,2025-06-07 03:18:27
+800810,516479,35.59,Low,Multiple rapid transactions,2025-03-13 12:52:56
+800811,516482,97.99,High,Unusual location,2025-10-24 02:39:23
+800812,516490,86.0,High,Multiple rapid transactions,2025-09-26 10:53:16
+800813,516497,44.39,Low,Velocity rule triggered,2025-08-04 06:04:33
+800814,516506,54.17,Low,Unusual transaction amount,2025-01-12 23:36:33
+800815,516524,98.34,High,Unusual transaction amount,2025-05-26 10:21:07
+800816,516532,75.91,Medium,Multiple rapid transactions,2025-08-11 19:54:29
+800817,516582,83.0,High,Velocity rule triggered,2025-05-23 20:29:51
+800818,516653,53.63,Low,Merchant risk indicator,2025-03-11 09:05:22
+800819,516657,95.31,High,Merchant risk indicator,2025-10-17 11:42:23
+800820,516783,50.1,Low,Merchant risk indicator,2025-10-02 00:20:37
+800821,516838,81.33,High,Unusual transaction amount,2025-08-20 19:04:50
+800822,516898,30.18,Low,Multiple rapid transactions,2025-02-09 09:16:07
+800823,516905,86.83,High,New device or channel,2025-09-16 02:46:32
+800824,516920,74.2,Medium,Unusual transaction amount,2025-10-21 14:47:09
+800825,516942,32.48,Low,Unusual transaction amount,2025-09-25 23:48:51
+800826,516946,50.95,Low,New device or channel,2025-07-15 13:23:09
+800827,516950,61.28,Medium,Velocity rule triggered,2025-06-26 07:58:36
+800828,517000,33.2,Low,Unusual transaction amount,2025-06-26 12:24:51
+800829,517023,44.14,Low,Unusual location,2025-10-10 09:32:18
+800830,517025,86.5,High,Merchant risk indicator,2025-11-10 11:47:59
+800831,517117,91.35,High,Merchant risk indicator,2025-11-01 15:38:04
+800832,517134,57.59,Low,Merchant risk indicator,2025-03-26 19:38:22
+800833,517148,90.17,High,Velocity rule triggered,2025-02-18 13:32:39
+800834,517166,43.22,Low,Velocity rule triggered,2025-07-01 17:45:40
+800835,517185,70.17,Medium,Unusual transaction amount,2025-01-06 04:26:34
+800836,517200,90.46,High,New device or channel,2025-04-04 07:05:29
+800837,517238,94.5,High,Merchant risk indicator,2025-07-29 06:07:32
+800838,517255,87.53,High,Velocity rule triggered,2025-06-23 18:13:46
+800839,517266,43.63,Low,Unusual transaction amount,2025-04-26 00:16:59
+800840,517296,75.9,Medium,Unusual transaction amount,2025-08-22 01:06:48
+800841,517302,90.78,High,Multiple rapid transactions,2025-04-25 05:32:01
+800842,517328,69.97,Medium,Velocity rule triggered,2025-11-07 00:30:01
+800843,517377,59.94,Low,New device or channel,2025-11-20 21:45:37
+800844,517398,56.04,Low,Unusual transaction amount,2025-04-09 13:32:01
+800845,517408,50.62,Low,Multiple rapid transactions,2025-12-07 21:39:49
+800846,517441,43.27,Low,Multiple rapid transactions,2025-11-02 19:10:36
+800847,517455,70.55,Medium,Unusual transaction amount,2025-05-02 20:55:02
+800848,517463,73.21,Medium,Velocity rule triggered,2025-09-28 21:18:04
+800849,517475,80.69,High,Merchant risk indicator,2025-01-26 21:45:18
+800850,517484,52.28,Low,Unusual transaction amount,2025-01-15 11:17:25
+800851,517487,69.41,Medium,Unusual transaction amount,2025-10-13 14:12:41
+800852,517510,80.65,High,New device or channel,2025-01-09 09:33:32
+800853,517512,31.06,Low,Unusual transaction amount,2025-11-06 22:29:17
+800854,517519,67.54,Medium,Multiple rapid transactions,2025-03-26 01:49:08
+800855,517538,83.17,High,Unusual location,2025-03-07 07:53:24
+800856,517546,73.81,Medium,Unusual transaction amount,2025-08-03 01:20:36
+800857,517549,99.76,High,Velocity rule triggered,2025-08-24 10:54:47
+800858,517559,98.39,High,Velocity rule triggered,2025-03-05 16:02:45
+800859,517579,67.2,Medium,Multiple rapid transactions,2025-05-01 05:35:16
+800860,517598,51.62,Low,Multiple rapid transactions,2025-08-04 03:10:49
+800861,517601,62.47,Medium,Unusual transaction amount,2025-10-30 08:54:02
+800862,517606,96.6,High,Unusual transaction amount,2025-11-27 21:20:57
+800863,517609,41.09,Low,Unusual location,2025-03-10 12:15:48
+800864,517652,43.25,Low,Merchant risk indicator,2025-03-19 20:08:59
+800865,517672,40.65,Low,Velocity rule triggered,2025-07-28 15:36:08
+800866,517674,93.85,High,Merchant risk indicator,2025-10-09 15:56:07
+800867,517702,76.26,Medium,New device or channel,2025-08-03 21:48:26
+800868,517704,91.69,High,Velocity rule triggered,2025-03-26 17:23:18
+800869,517735,66.04,Medium,Unusual location,2025-09-25 17:06:47
+800870,517774,88.15,High,Unusual transaction amount,2025-04-26 16:30:30
+800871,517779,74.44,Medium,Velocity rule triggered,2025-12-24 09:50:26
+800872,517792,41.16,Low,Unusual location,2025-10-25 08:25:29
+800873,517816,36.88,Low,New device or channel,2025-07-25 18:56:07
+800874,517820,42.85,Low,Multiple rapid transactions,2025-02-02 16:24:48
+800875,517888,47.16,Low,Velocity rule triggered,2025-10-30 23:29:04
+800876,517904,67.34,Medium,Multiple rapid transactions,2025-01-10 18:29:21
+800877,517908,51.41,Low,Unusual location,2025-05-22 01:41:33
+800878,517923,69.02,Medium,Unusual transaction amount,2025-07-20 11:13:21
+800879,517924,41.39,Low,Multiple rapid transactions,2025-04-09 22:33:30
+800880,517930,65.66,Medium,Multiple rapid transactions,2025-11-27 22:11:06
+800881,517953,50.08,Low,New device or channel,2025-10-21 00:35:20
+800882,517964,40.04,Low,Unusual location,2025-01-17 00:39:15
+800883,517977,33.1,Low,Merchant risk indicator,2025-10-31 23:22:08
+800884,518043,67.35,Medium,Velocity rule triggered,2025-03-12 10:41:20
+800885,518080,71.17,Medium,Unusual location,2025-05-10 14:51:14
+800886,518083,87.89,High,Merchant risk indicator,2025-06-01 11:39:47
+800887,518092,73.96,Medium,Velocity rule triggered,2025-01-03 23:02:33
+800888,518112,56.41,Low,Unusual transaction amount,2025-03-03 04:29:59
+800889,518129,80.62,High,Unusual transaction amount,2025-05-25 01:13:37
+800890,518130,67.41,Medium,Velocity rule triggered,2025-02-20 13:59:19
+800891,518140,82.08,High,Unusual location,2025-02-12 11:52:12
+800892,518147,84.42,High,Multiple rapid transactions,2025-10-29 15:45:49
+800893,518226,85.31,High,Unusual location,2025-02-24 13:41:30
+800894,518252,30.98,Low,Multiple rapid transactions,2025-07-30 21:36:22
+800895,518297,54.73,Low,Unusual location,2025-01-26 13:24:51
+800896,518309,71.53,Medium,Multiple rapid transactions,2025-04-25 11:44:26
+800897,518311,81.48,High,Unusual location,2025-08-19 08:29:51
+800898,518320,37.04,Low,Multiple rapid transactions,2025-08-13 18:02:01
+800899,518360,92.28,High,Multiple rapid transactions,2025-09-09 13:11:09
+800900,518381,94.36,High,Unusual transaction amount,2025-03-13 04:20:00
+800901,518395,36.15,Low,Unusual transaction amount,2025-02-22 08:52:23
+800902,518547,88.11,High,Velocity rule triggered,2025-12-09 14:58:18
+800903,518555,72.63,Medium,Unusual transaction amount,2025-08-01 12:14:04
+800904,518556,79.85,Medium,Unusual location,2025-01-21 05:18:22
+800905,518599,49.56,Low,Velocity rule triggered,2025-09-14 08:05:37
+800906,518610,77.84,Medium,Unusual location,2025-11-11 17:18:03
+800907,518649,98.71,High,Unusual transaction amount,2025-12-14 12:26:52
+800908,518654,32.24,Low,Unusual transaction amount,2025-10-18 05:03:22
+800909,518677,93.0,High,Velocity rule triggered,2025-02-28 09:39:14
+800910,518686,73.42,Medium,Multiple rapid transactions,2025-10-24 04:12:33
+800911,518696,67.11,Medium,Unusual location,2025-10-12 04:23:09
+800912,518719,91.29,High,Multiple rapid transactions,2025-10-07 05:58:27
+800913,518761,69.6,Medium,Merchant risk indicator,2025-09-06 16:55:12
+800914,518780,66.23,Medium,Unusual location,2025-10-29 18:03:38
+800915,518801,31.72,Low,Unusual location,2025-10-05 13:50:33
+800916,518822,97.18,High,Unusual transaction amount,2025-01-12 20:20:22
+800917,518845,99.9,High,Unusual location,2025-05-02 04:25:45
+800918,518971,62.24,Medium,Velocity rule triggered,2025-03-27 11:26:48
+800919,518972,67.61,Medium,Unusual transaction amount,2025-01-01 01:12:54
+800920,518974,63.9,Medium,Multiple rapid transactions,2025-01-14 22:48:03
+800921,519031,52.06,Low,Unusual transaction amount,2025-05-06 03:53:31
+800922,519038,74.63,Medium,Multiple rapid transactions,2025-07-30 12:09:42
+800923,519059,56.63,Low,Velocity rule triggered,2025-09-02 13:33:31
+800924,519071,38.86,Low,Unusual transaction amount,2025-06-12 06:18:56
+800925,519101,62.4,Medium,Unusual transaction amount,2025-08-16 13:06:20
+800926,519112,50.95,Low,Velocity rule triggered,2025-05-25 23:16:38
+800927,519137,46.18,Low,Unusual location,2025-07-23 15:33:40
+800928,519139,81.03,High,Unusual location,2025-04-06 10:42:55
+800929,519141,58.39,Low,Multiple rapid transactions,2025-10-28 05:50:27
+800930,519157,58.76,Low,New device or channel,2025-10-08 14:40:16
+800931,519160,97.27,High,New device or channel,2025-07-16 20:25:34
+800932,519180,99.43,High,Unusual location,2025-09-11 11:27:29
+800933,519213,33.09,Low,Unusual location,2025-04-04 17:15:38
+800934,519224,70.14,Medium,Velocity rule triggered,2025-01-02 03:15:38
+800935,519233,31.39,Low,New device or channel,2025-04-10 10:09:38
+800936,519251,95.81,High,Unusual transaction amount,2025-02-22 05:24:36
+800937,519336,73.76,Medium,Unusual location,2025-12-13 23:47:40
+800938,519391,82.0,High,Merchant risk indicator,2025-08-05 21:17:46
+800939,519392,79.06,Medium,Unusual transaction amount,2025-02-18 07:52:12
+800940,519401,75.15,Medium,Unusual transaction amount,2025-10-10 06:21:28
+800941,519421,62.29,Medium,Velocity rule triggered,2025-08-14 18:55:00
+800942,519438,34.26,Low,Unusual transaction amount,2025-07-10 10:25:12
+800943,519443,58.4,Low,Multiple rapid transactions,2025-10-09 07:30:56
+800944,519468,66.04,Medium,New device or channel,2025-02-14 09:48:13
+800945,519480,66.3,Medium,Unusual transaction amount,2025-03-13 13:30:23
+800946,519482,40.51,Low,Multiple rapid transactions,2025-07-03 12:58:50
+800947,519485,55.77,Low,Merchant risk indicator,2025-07-01 01:46:38
+800948,519503,79.56,Medium,Multiple rapid transactions,2025-03-01 09:23:41
+800949,519517,57.95,Low,Unusual transaction amount,2025-01-23 09:38:09
+800950,519549,52.06,Low,Unusual transaction amount,2025-08-20 20:39:40
+800951,519569,69.12,Medium,Multiple rapid transactions,2025-03-27 01:42:04
+800952,519589,36.6,Low,Unusual transaction amount,2025-02-12 01:21:20
+800953,519595,38.69,Low,Unusual location,2025-06-07 09:21:08
+800954,519598,46.02,Low,New device or channel,2025-07-03 04:32:05
+800955,519618,84.14,High,Merchant risk indicator,2025-10-08 10:30:50
+800956,519619,93.35,High,Unusual location,2025-11-11 15:47:12
+800957,519627,51.74,Low,Velocity rule triggered,2025-06-12 02:49:31
+800958,519668,56.91,Low,Unusual location,2025-10-24 21:26:02
+800959,519672,41.73,Low,Velocity rule triggered,2025-11-10 01:45:06
+800960,519673,30.07,Low,Merchant risk indicator,2025-03-03 00:37:22
+800961,519676,56.81,Low,New device or channel,2025-04-22 06:43:59
+800962,519695,60.52,Medium,Multiple rapid transactions,2025-12-23 02:43:41
+800963,519702,43.3,Low,Merchant risk indicator,2025-08-28 18:05:37
+800964,519730,59.84,Low,Multiple rapid transactions,2025-12-01 14:14:19
+800965,519741,53.73,Low,Merchant risk indicator,2025-05-12 02:34:06
+800966,519753,84.66,High,Multiple rapid transactions,2025-01-18 10:49:32
+800967,519759,53.84,Low,New device or channel,2025-06-17 10:36:31
+800968,519760,94.1,High,New device or channel,2025-02-11 15:53:55
+800969,519801,92.64,High,Multiple rapid transactions,2025-01-28 23:08:25
+800970,519836,93.3,High,Unusual location,2025-08-30 10:08:19
+800971,519845,86.89,High,New device or channel,2025-05-16 08:27:56
+800972,519858,43.28,Low,Merchant risk indicator,2025-09-16 05:53:02
+800973,519881,97.7,High,Velocity rule triggered,2025-01-26 05:54:00
+800974,519883,53.13,Low,Merchant risk indicator,2025-03-23 03:37:20
+800975,519918,33.33,Low,New device or channel,2025-06-17 11:09:05
+800976,519974,35.02,Low,Velocity rule triggered,2025-01-05 16:03:00
+800977,520048,37.83,Low,Multiple rapid transactions,2025-09-18 05:44:44
+800978,520049,73.51,Medium,New device or channel,2025-04-23 03:56:07
+800979,520068,94.51,High,New device or channel,2025-10-31 19:48:52
+800980,520074,83.59,High,Multiple rapid transactions,2025-07-17 02:49:37
+800981,520080,53.05,Low,Unusual transaction amount,2025-08-06 00:20:55
+800982,520112,63.58,Medium,Multiple rapid transactions,2025-05-12 08:56:22
+800983,520165,44.64,Low,Multiple rapid transactions,2025-04-06 21:08:41
+800984,520176,36.22,Low,Multiple rapid transactions,2025-11-05 14:05:21
+800985,520205,68.04,Medium,Velocity rule triggered,2025-05-03 13:07:27
+800986,520218,84.47,High,Merchant risk indicator,2025-04-11 10:17:26
+800987,520229,37.95,Low,Unusual location,2025-08-07 01:20:49
+800988,520324,87.51,High,New device or channel,2025-05-12 14:03:05
+800989,520334,82.62,High,Merchant risk indicator,2025-03-22 23:35:39
+800990,520357,66.94,Medium,Merchant risk indicator,2025-05-29 17:24:51
+800991,520360,86.16,High,Multiple rapid transactions,2025-05-07 00:05:57
+800992,520374,89.97,High,Multiple rapid transactions,2025-05-10 00:11:58
+800993,520375,99.53,High,Unusual transaction amount,2025-12-09 15:16:27
+800994,520395,42.05,Low,Unusual location,2025-03-17 07:48:53
+800995,520399,87.68,High,Merchant risk indicator,2025-10-02 14:04:22
+800996,520403,54.51,Low,Unusual location,2025-11-30 04:40:53
+800997,520405,67.19,Medium,Unusual transaction amount,2025-03-27 07:24:33
+800998,520409,92.19,High,Unusual transaction amount,2025-11-07 00:30:44
+800999,520423,62.87,Medium,Merchant risk indicator,2025-08-30 12:07:41
+801000,520431,57.35,Low,Unusual location,2025-01-05 14:57:19
+801001,520448,44.84,Low,Unusual location,2025-07-20 01:09:32
+801002,520480,90.25,High,Velocity rule triggered,2025-03-12 01:08:30
+801003,520481,42.36,Low,Unusual location,2025-12-11 20:55:23
+801004,520482,88.87,High,Multiple rapid transactions,2025-02-18 08:03:31
+801005,520485,79.24,Medium,Unusual transaction amount,2025-10-02 14:07:21
+801006,520508,91.14,High,Unusual location,2025-06-23 10:32:27
+801007,520513,63.13,Medium,New device or channel,2025-09-19 04:02:47
+801008,520540,90.03,High,Unusual transaction amount,2025-10-04 05:40:40
+801009,520548,41.72,Low,Multiple rapid transactions,2025-10-26 15:32:24
+801010,520584,84.22,High,New device or channel,2025-06-30 17:34:59
+801011,520594,54.98,Low,Unusual location,2025-11-24 02:55:53
+801012,520600,87.97,High,Merchant risk indicator,2025-02-10 15:01:03
+801013,520613,87.54,High,Velocity rule triggered,2025-09-28 05:07:32
+801014,520657,61.54,Medium,New device or channel,2025-07-04 15:15:58
+801015,520678,51.18,Low,Unusual location,2025-10-09 07:42:30
+801016,520710,46.31,Low,Multiple rapid transactions,2025-03-20 18:46:34
+801017,520724,95.56,High,Velocity rule triggered,2025-04-22 00:31:16
+801018,520730,30.98,Low,Unusual location,2025-03-13 15:13:19
+801019,520747,42.31,Low,Unusual transaction amount,2025-05-13 04:48:01
+801020,520783,83.57,High,Unusual location,2025-10-18 15:28:53
+801021,520794,35.07,Low,Velocity rule triggered,2025-11-02 10:39:32
+801022,520805,70.15,Medium,Merchant risk indicator,2025-04-17 19:58:44
+801023,520812,71.55,Medium,Unusual transaction amount,2025-10-29 04:17:41
+801024,520847,68.43,Medium,Merchant risk indicator,2025-05-24 04:20:20
+801025,520859,61.81,Medium,Merchant risk indicator,2025-11-26 19:57:11
+801026,520862,65.01,Medium,Multiple rapid transactions,2025-11-04 02:25:31
+801027,520871,53.22,Low,Velocity rule triggered,2025-05-13 18:20:36
+801028,520887,66.16,Medium,Unusual transaction amount,2025-03-29 03:57:40
+801029,520888,48.03,Low,Velocity rule triggered,2025-03-16 13:31:15
+801030,520922,45.86,Low,Velocity rule triggered,2025-08-08 00:13:31
+801031,520925,82.92,High,Merchant risk indicator,2025-12-17 22:26:00
+801032,520951,95.07,High,New device or channel,2025-03-31 18:15:38
+801033,520991,39.16,Low,Multiple rapid transactions,2025-08-23 16:30:29
+801034,521012,75.77,Medium,Unusual transaction amount,2025-06-16 02:57:51
+801035,521049,32.67,Low,New device or channel,2025-05-26 13:56:00
+801036,521055,50.08,Low,Velocity rule triggered,2025-11-27 20:38:07
+801037,521126,92.25,High,New device or channel,2025-09-20 07:37:46
+801038,521163,57.59,Low,Velocity rule triggered,2025-07-09 19:27:56
+801039,521169,51.65,Low,Velocity rule triggered,2025-09-21 01:34:11
+801040,521212,71.27,Medium,New device or channel,2025-11-02 10:42:08
+801041,521239,35.03,Low,New device or channel,2025-01-30 19:40:54
+801042,521265,57.03,Low,Velocity rule triggered,2025-10-12 19:17:00
+801043,521267,78.84,Medium,Unusual location,2025-02-11 02:51:56
+801044,521283,95.72,High,Unusual transaction amount,2025-05-06 13:27:54
+801045,521286,78.46,Medium,New device or channel,2025-07-09 03:35:35
+801046,521335,46.23,Low,Velocity rule triggered,2025-02-18 06:34:27
+801047,521354,93.55,High,Merchant risk indicator,2025-10-18 12:35:14
+801048,521384,89.76,High,Velocity rule triggered,2025-09-14 04:06:20
+801049,521394,79.04,Medium,New device or channel,2025-10-09 05:50:02
+801050,521403,64.55,Medium,Unusual transaction amount,2025-02-14 16:51:01
+801051,521413,48.45,Low,Unusual location,2025-03-01 13:50:05
+801052,521421,79.1,Medium,Velocity rule triggered,2025-03-16 16:16:46
+801053,521437,70.61,Medium,Velocity rule triggered,2025-02-10 03:54:52
+801054,521439,69.25,Medium,Velocity rule triggered,2025-07-09 16:15:52
+801055,521440,39.17,Low,New device or channel,2025-04-12 09:17:53
+801056,521474,92.44,High,Merchant risk indicator,2025-05-27 07:11:14
+801057,521482,97.25,High,Merchant risk indicator,2025-10-26 14:17:18
+801058,521489,63.56,Medium,Velocity rule triggered,2025-11-15 10:41:46
+801059,521506,66.79,Medium,Unusual transaction amount,2025-11-17 21:30:47
+801060,521517,92.79,High,Unusual transaction amount,2025-05-26 07:44:32
+801061,521556,61.97,Medium,Unusual transaction amount,2025-06-09 08:30:59
+801062,521569,40.09,Low,Unusual transaction amount,2025-04-07 12:41:27
+801063,521573,32.78,Low,Unusual location,2025-03-14 08:58:50
+801064,521581,64.96,Medium,Merchant risk indicator,2025-11-27 17:36:40
+801065,521585,62.15,Medium,New device or channel,2025-01-02 09:43:07
+801066,521630,40.82,Low,Unusual transaction amount,2025-04-03 16:44:01
+801067,521647,88.88,High,Merchant risk indicator,2025-03-27 05:34:36
+801068,521690,69.02,Medium,Multiple rapid transactions,2025-03-29 18:39:02
+801069,521708,66.37,Medium,Velocity rule triggered,2025-07-05 19:42:54
+801070,521715,41.21,Low,New device or channel,2025-07-16 13:30:31
+801071,521716,51.04,Low,Merchant risk indicator,2025-06-13 20:43:35
+801072,521724,30.39,Low,New device or channel,2025-07-09 13:03:59
+801073,521733,97.24,High,Velocity rule triggered,2025-07-03 21:43:07
+801074,521788,33.78,Low,Merchant risk indicator,2025-01-21 14:44:23
+801075,521808,40.33,Low,Unusual transaction amount,2025-12-15 05:21:08
+801076,521809,86.69,High,Multiple rapid transactions,2025-08-15 12:13:26
+801077,521814,74.79,Medium,Unusual transaction amount,2025-03-15 00:47:10
+801078,521827,85.68,High,Unusual transaction amount,2025-06-04 13:37:31
+801079,521844,78.61,Medium,Velocity rule triggered,2025-11-06 18:42:58
+801080,521846,93.99,High,Velocity rule triggered,2025-02-12 14:20:08
+801081,521891,57.04,Low,New device or channel,2025-10-14 14:21:35
+801082,521893,96.15,High,Unusual location,2025-04-11 02:34:36
+801083,521969,54.93,Low,Unusual transaction amount,2025-10-12 15:20:54
+801084,521982,95.28,High,Merchant risk indicator,2025-05-13 04:03:29
+801085,522013,33.56,Low,Velocity rule triggered,2025-06-02 18:31:06
+801086,522025,61.12,Medium,Multiple rapid transactions,2025-05-15 08:09:56
+801087,522043,88.12,High,Multiple rapid transactions,2025-02-24 02:39:58
+801088,522072,99.26,High,New device or channel,2025-06-05 03:47:10
+801089,522088,94.01,High,New device or channel,2025-05-10 13:11:32
+801090,522099,78.99,Medium,New device or channel,2025-05-02 20:18:49
+801091,522127,32.73,Low,Velocity rule triggered,2025-07-12 01:55:01
+801092,522141,60.41,Medium,Unusual transaction amount,2025-09-19 04:53:57
+801093,522165,67.26,Medium,Unusual location,2025-08-27 02:32:39
+801094,522196,79.9,Medium,Merchant risk indicator,2025-11-06 19:34:50
+801095,522209,84.46,High,New device or channel,2025-05-25 23:02:15
+801096,522213,85.33,High,Unusual transaction amount,2025-03-01 22:24:57
+801097,522216,56.59,Low,Unusual transaction amount,2025-09-05 10:41:35
+801098,522223,69.28,Medium,Merchant risk indicator,2025-11-16 03:07:00
+801099,522233,95.95,High,Unusual location,2025-11-27 21:01:51
+801100,522261,56.6,Low,Velocity rule triggered,2025-03-21 02:36:17
+801101,522263,60.7,Medium,Multiple rapid transactions,2025-09-27 17:30:58
+801102,522269,45.31,Low,Velocity rule triggered,2025-04-15 21:21:28
+801103,522336,61.76,Medium,New device or channel,2025-09-27 17:37:39
+801104,522337,91.35,High,Unusual transaction amount,2025-02-12 10:44:08
+801105,522341,93.33,High,New device or channel,2025-02-06 17:25:50
+801106,522342,63.41,Medium,Velocity rule triggered,2025-08-23 23:18:47
+801107,522355,46.35,Low,Multiple rapid transactions,2025-10-31 08:19:19
+801108,522365,72.42,Medium,New device or channel,2025-04-04 07:39:23
+801109,522382,41.29,Low,New device or channel,2025-10-10 12:22:14
+801110,522384,69.77,Medium,Unusual location,2025-04-27 14:17:29
+801111,522473,82.16,High,Velocity rule triggered,2025-04-19 13:27:10
+801112,522502,90.35,High,Velocity rule triggered,2025-05-01 11:52:30
+801113,522511,33.73,Low,Velocity rule triggered,2025-03-22 15:10:07
+801114,522556,34.52,Low,Multiple rapid transactions,2025-10-24 14:11:49
+801115,522563,50.53,Low,New device or channel,2025-04-01 02:12:23
+801116,522585,65.8,Medium,Unusual transaction amount,2025-03-01 21:17:20
+801117,522599,99.19,High,Multiple rapid transactions,2025-04-25 04:26:22
+801118,522608,79.8,Medium,New device or channel,2025-12-23 02:04:18
+801119,522610,67.73,Medium,Unusual transaction amount,2025-03-24 16:52:47
+801120,522624,93.84,High,New device or channel,2025-09-24 10:39:51
+801121,522637,73.44,Medium,Merchant risk indicator,2025-11-08 00:39:00
+801122,522651,51.28,Low,New device or channel,2025-04-16 07:03:32
+801123,522670,87.71,High,New device or channel,2025-10-24 17:06:57
+801124,522694,31.16,Low,Velocity rule triggered,2025-10-08 23:20:47
+801125,522716,39.25,Low,Multiple rapid transactions,2025-07-23 07:05:41
+801126,522753,57.36,Low,New device or channel,2025-01-14 05:09:14
+801127,522766,70.3,Medium,Merchant risk indicator,2025-12-29 19:47:37
+801128,522792,36.64,Low,Unusual location,2025-05-15 18:22:31
+801129,522808,90.81,High,Multiple rapid transactions,2025-12-10 07:17:49
+801130,522819,95.67,High,New device or channel,2025-08-13 22:52:23
+801131,522823,84.49,High,Merchant risk indicator,2025-02-08 08:42:38
+801132,522824,46.61,Low,Unusual transaction amount,2025-05-16 19:42:48
+801133,522840,72.53,Medium,Unusual transaction amount,2025-05-27 19:27:01
+801134,522843,89.61,High,Merchant risk indicator,2025-12-20 08:29:36
+801135,522862,79.02,Medium,Unusual transaction amount,2025-07-29 18:03:54
+801136,522863,38.79,Low,Unusual transaction amount,2025-05-05 09:27:59
+801137,522889,56.07,Low,New device or channel,2025-07-01 01:26:49
+801138,522915,78.54,Medium,Unusual transaction amount,2025-10-16 06:57:33
+801139,522925,43.1,Low,Unusual transaction amount,2025-05-10 11:18:44
+801140,522939,46.73,Low,Velocity rule triggered,2025-10-01 01:51:45
+801141,522961,53.48,Low,Multiple rapid transactions,2025-06-05 00:38:16
+801142,522986,72.7,Medium,Velocity rule triggered,2025-10-20 03:29:18
+801143,522988,90.27,High,Multiple rapid transactions,2025-08-04 21:23:11
+801144,523002,66.57,Medium,Velocity rule triggered,2025-08-29 14:33:39
+801145,523031,95.47,High,Unusual location,2025-04-20 01:15:05
+801146,523032,75.41,Medium,New device or channel,2025-07-11 12:48:05
+801147,523051,60.28,Medium,Unusual location,2025-09-30 13:09:59
+801148,523095,82.08,High,Velocity rule triggered,2025-12-12 08:41:40
+801149,523101,46.38,Low,Unusual transaction amount,2025-04-23 18:57:19
+801150,523150,58.5,Low,Unusual transaction amount,2025-09-08 00:31:41
+801151,523175,51.35,Low,Velocity rule triggered,2025-04-22 05:07:56
+801152,523179,39.37,Low,Merchant risk indicator,2025-08-09 11:39:34
+801153,523191,58.35,Low,New device or channel,2025-08-02 17:14:52
+801154,523194,34.09,Low,Multiple rapid transactions,2025-04-06 08:56:55
+801155,523223,77.12,Medium,Velocity rule triggered,2025-12-25 20:19:36
+801156,523225,72.76,Medium,Unusual transaction amount,2025-09-02 07:51:33
+801157,523234,34.43,Low,Velocity rule triggered,2025-10-19 10:26:44
+801158,523241,78.86,Medium,Unusual transaction amount,2025-02-09 19:00:22
+801159,523267,68.34,Medium,New device or channel,2025-02-18 05:49:31
+801160,523278,70.49,Medium,Velocity rule triggered,2025-07-23 10:38:50
+801161,523280,43.45,Low,Multiple rapid transactions,2025-05-04 01:19:45
+801162,523296,39.97,Low,Unusual location,2025-11-09 01:58:55
+801163,523304,73.77,Medium,Velocity rule triggered,2025-12-30 08:01:50
+801164,523310,50.54,Low,Velocity rule triggered,2025-12-17 15:09:58
+801165,523321,72.26,Medium,Multiple rapid transactions,2025-05-08 14:27:05
+801166,523335,80.68,High,Multiple rapid transactions,2025-01-28 20:42:32
+801167,523343,97.27,High,Merchant risk indicator,2025-02-11 08:22:21
+801168,523362,72.56,Medium,Unusual transaction amount,2025-11-25 09:51:40
+801169,523385,40.34,Low,Unusual transaction amount,2025-11-10 15:08:28
+801170,523394,79.82,Medium,Unusual location,2025-07-09 06:12:57
+801171,523402,98.57,High,Unusual transaction amount,2025-05-13 10:48:59
+801172,523417,57.58,Low,Multiple rapid transactions,2025-10-28 08:51:57
+801173,523423,30.35,Low,Unusual location,2025-07-27 19:01:22
+801174,523469,78.01,Medium,Merchant risk indicator,2025-12-19 08:50:11
+801175,523516,44.25,Low,New device or channel,2025-07-02 21:13:25
+801176,523660,32.62,Low,Multiple rapid transactions,2025-02-04 15:15:31
+801177,523667,36.92,Low,Multiple rapid transactions,2025-05-22 01:02:30
+801178,523677,94.95,High,Merchant risk indicator,2025-10-31 08:53:08
+801179,523691,87.2,High,Velocity rule triggered,2025-07-15 20:49:27
+801180,523722,92.24,High,Unusual transaction amount,2025-08-01 10:04:53
+801181,523730,75.04,Medium,Velocity rule triggered,2025-10-30 14:07:52
+801182,523755,81.72,High,Unusual transaction amount,2025-03-01 21:18:27
+801183,523760,55.02,Low,Unusual transaction amount,2025-12-28 03:28:13
+801184,523771,59.8,Low,Multiple rapid transactions,2025-07-23 14:08:32
+801185,523784,99.87,High,New device or channel,2025-06-06 05:01:11
+801186,523785,74.2,Medium,Multiple rapid transactions,2025-11-11 22:04:49
+801187,523807,44.71,Low,Unusual transaction amount,2025-07-07 08:20:26
+801188,523811,67.71,Medium,Unusual transaction amount,2025-11-06 10:39:12
+801189,523863,59.42,Low,Unusual location,2025-03-05 19:46:05
+801190,523878,68.98,Medium,Unusual location,2025-09-29 02:53:43
+801191,523883,48.45,Low,Unusual transaction amount,2025-10-28 22:59:59
+801192,523917,93.79,High,Unusual transaction amount,2025-03-09 21:44:54
+801193,523919,32.88,Low,Merchant risk indicator,2025-03-07 00:46:50
+801194,523949,33.86,Low,Multiple rapid transactions,2025-12-23 14:29:12
+801195,523954,33.1,Low,Unusual transaction amount,2025-02-22 04:11:38
+801196,523956,63.18,Medium,Merchant risk indicator,2025-11-25 09:47:58
+801197,523982,41.59,Low,Velocity rule triggered,2025-07-30 06:42:32
+801198,523987,62.47,Medium,Unusual transaction amount,2025-12-20 18:30:38
+801199,523993,98.22,High,Unusual transaction amount,2025-05-26 01:47:56
+801200,524002,71.3,Medium,Unusual transaction amount,2025-05-01 01:49:50
+801201,524029,54.1,Low,Unusual transaction amount,2025-08-18 03:08:24
+801202,524053,65.92,Medium,New device or channel,2025-05-05 02:22:16
+801203,524068,40.42,Low,Unusual transaction amount,2025-11-07 19:58:55
+801204,524101,54.97,Low,Unusual transaction amount,2025-07-25 03:25:41
+801205,524105,48.33,Low,Unusual transaction amount,2025-03-23 16:06:24
+801206,524115,53.32,Low,Unusual transaction amount,2025-08-19 21:09:19
+801207,524138,56.05,Low,Unusual location,2025-03-05 08:55:38
+801208,524184,35.19,Low,New device or channel,2025-01-07 00:59:25
+801209,524195,49.31,Low,Unusual transaction amount,2025-07-24 14:16:41
+801210,524196,52.48,Low,Velocity rule triggered,2025-11-12 11:05:33
+801211,524226,58.88,Low,Velocity rule triggered,2025-06-05 19:08:09
+801212,524241,46.66,Low,New device or channel,2025-02-22 23:00:26
+801213,524243,50.74,Low,Multiple rapid transactions,2025-10-05 02:28:42
+801214,524279,56.17,Low,Unusual transaction amount,2025-07-18 22:14:58
+801215,524288,67.74,Medium,Multiple rapid transactions,2025-01-30 18:18:20
+801216,524291,32.04,Low,Merchant risk indicator,2025-03-17 06:55:23
+801217,524330,69.29,Medium,New device or channel,2025-12-21 21:47:57
+801218,524336,94.6,High,Velocity rule triggered,2025-09-30 06:40:22
+801219,524343,91.97,High,Unusual transaction amount,2025-05-21 17:55:34
+801220,524376,59.67,Low,Merchant risk indicator,2025-07-05 06:45:23
+801221,524410,74.47,Medium,Velocity rule triggered,2025-11-22 03:01:18
+801222,524431,38.21,Low,Velocity rule triggered,2025-08-14 19:32:35
+801223,524470,50.69,Low,Unusual transaction amount,2025-10-15 12:56:18
+801224,524567,47.61,Low,Unusual transaction amount,2025-11-08 11:08:55
+801225,524582,78.11,Medium,Multiple rapid transactions,2025-02-06 08:49:51
+801226,524697,95.43,High,Multiple rapid transactions,2025-04-22 15:46:08
+801227,524715,45.44,Low,Velocity rule triggered,2025-03-07 19:17:20
+801228,524730,32.88,Low,Unusual location,2025-06-23 20:08:21
+801229,524732,51.08,Low,New device or channel,2025-05-30 20:34:16
+801230,524743,74.5,Medium,Velocity rule triggered,2025-09-23 00:28:20
+801231,524749,86.98,High,Merchant risk indicator,2025-02-07 21:44:29
+801232,524752,85.46,High,Multiple rapid transactions,2025-06-21 18:08:44
+801233,524765,39.83,Low,Unusual location,2025-09-25 06:34:52
+801234,524768,41.06,Low,Unusual transaction amount,2025-06-07 23:57:46
+801235,524783,74.75,Medium,Unusual location,2025-05-31 02:20:04
+801236,524800,44.25,Low,Velocity rule triggered,2025-10-22 19:09:34
+801237,524804,63.03,Medium,Unusual transaction amount,2025-06-01 04:27:29
+801238,524812,63.9,Medium,Unusual transaction amount,2025-03-14 01:57:25
+801239,524815,83.4,High,New device or channel,2025-06-22 12:16:01
+801240,524820,97.63,High,Unusual transaction amount,2025-01-28 00:00:55
+801241,524852,53.69,Low,Velocity rule triggered,2025-10-07 04:29:16
+801242,524865,90.44,High,Unusual location,2025-03-02 19:59:13
+801243,524878,74.72,Medium,Merchant risk indicator,2025-11-01 05:17:11
+801244,524886,98.45,High,Unusual transaction amount,2025-07-18 18:00:08
+801245,524924,79.23,Medium,Multiple rapid transactions,2025-08-23 18:48:25
+801246,524931,41.61,Low,Velocity rule triggered,2025-02-09 13:46:34
+801247,524950,71.9,Medium,Multiple rapid transactions,2025-01-09 14:09:08
+801248,524967,93.1,High,Multiple rapid transactions,2025-04-21 00:49:46
+801249,524973,35.76,Low,Unusual transaction amount,2025-01-26 00:10:18
+801250,524982,30.43,Low,New device or channel,2025-08-14 10:52:49

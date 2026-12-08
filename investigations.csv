@@ -1,0 +1,1001 @@
+case_id,alert_id,assigned_team,investigation_status,outcome,fraud_amount,recovered_amount,opened_at,closed_at
+900001,800002,Digital Payments,Closed,False Positive,0.0,0.0,2025-04-19 11:57:14,2025-04-26 00:57:14
+900002,800003,Digital Payments,Closed,Confirmed Fraud,3388.95,1511.72,2025-03-12 08:11:57,2025-04-01 12:11:57
+900003,800004,Digital Payments,Closed,Confirmed Fraud,1830.62,1018.36,2025-03-31 13:57:12,2025-04-16 17:57:12
+900004,800006,Digital Payments,Closed,Confirmed Fraud,2153.32,2017.8,2025-01-17 14:27:23,2025-01-30 18:27:23
+900005,800008,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-14 11:02:27,
+900006,800009,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-28 15:06:23,
+900007,800011,Transaction Monitoring,Closed,Confirmed Fraud,368.01,110.06,2025-03-05 09:52:01,2025-03-22 17:52:01
+900008,800013,Account Security,Closed,False Positive,0.0,0.0,2025-05-31 15:58:48,2025-06-05 09:58:48
+900009,800014,Card Risk,Closed,False Positive,0.0,0.0,2025-09-18 12:32:05,2025-10-06 08:32:05
+900010,800015,Card Risk,In Progress,Under Review,0.0,0.0,2025-02-04 23:25:57,
+900011,800017,Account Security,Closed,False Positive,0.0,0.0,2025-08-06 08:49:39,2025-08-12 06:49:39
+900012,800018,Account Security,Pending,Under Review,0.0,0.0,2025-07-12 12:39:15,
+900013,800019,Account Security,Closed,Confirmed Fraud,4053.79,1018.4,2025-12-04 08:31:23,2025-12-24 19:31:23
+900014,800020,Account Security,Closed,False Positive,0.0,0.0,2025-12-14 01:33:35,2025-12-29 04:33:35
+900015,800021,Account Security,Pending,Under Review,0.0,0.0,2025-02-28 06:48:54,
+900016,800022,Account Security,Closed,False Positive,0.0,0.0,2025-08-21 09:57:49,2025-09-02 20:57:49
+900017,800023,Transaction Monitoring,Closed,Confirmed Fraud,1964.91,1211.37,2025-01-02 19:13:56,2025-01-14 13:13:56
+900018,800024,Account Security,Pending,Under Review,0.0,0.0,2025-07-03 22:20:12,
+900019,800025,Card Risk,Closed,Confirmed Fraud,262.09,243.93,2025-10-27 01:54:46,2025-11-16 08:54:46
+900020,800026,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-13 21:58:36,
+900021,800027,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-06-23 16:47:31,2025-06-22 20:47:31
+900022,800028,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-16 08:28:27,2025-10-01 14:28:27
+900023,800029,Transaction Monitoring,Closed,Confirmed Fraud,1064.79,312.5,2025-01-20 14:28:05,2025-02-07 19:28:05
+900024,800030,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-12-31 17:26:52,2026-01-02 09:26:52
+900025,800032,Transaction Monitoring,Closed,Confirmed Fraud,2628.06,2254.05,2025-04-22 21:36:15,2025-05-07 02:36:15
+900026,800035,Card Risk,Closed,Confirmed Fraud,943.29,153.5,2025-06-03 13:23:26,2025-06-20 02:23:26
+900027,800036,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-02-17 19:48:34,2025-03-05 18:48:34
+900028,800037,Account Security,In Progress,Under Review,0.0,0.0,2025-02-21 16:17:16,
+900029,800039,Card Risk,Closed,Confirmed Fraud,3563.59,1122.25,2025-09-26 05:53:14,2025-09-27 18:53:14
+900030,800042,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-11-25 19:07:21,2025-11-25 06:07:21
+900031,800044,Card Risk,In Progress,Under Review,0.0,0.0,2025-09-12 21:11:23,
+900032,800045,Account Security,In Progress,Under Review,0.0,0.0,2025-10-07 20:02:54,
+900033,800046,Digital Payments,Closed,Confirmed Fraud,950.56,587.45,2025-12-28 17:36:14,2026-01-09 06:36:14
+900034,800048,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-03-20 12:16:03,2025-03-30 05:16:03
+900035,800049,Card Risk,In Progress,Under Review,0.0,0.0,2025-08-16 06:37:40,
+900036,800052,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-08 03:28:09,2025-08-26 05:28:09
+900037,800053,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-04-14 05:50:34,2025-04-24 17:50:34
+900038,800054,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-08-03 09:33:02,
+900039,800055,Account Security,Closed,Confirmed Fraud,1421.43,463.52,2025-02-02 08:25:48,2025-02-10 03:25:48
+900040,800056,Account Security,Closed,Confirmed Fraud,755.12,348.54,2025-12-16 19:06:08,2026-01-06 18:06:08
+900041,800059,Card Risk,Pending,Under Review,0.0,0.0,2025-04-24 19:50:07,
+900042,800060,Digital Payments,Closed,Confirmed Fraud,1943.26,416.95,2025-03-22 21:54:35,2025-04-11 00:54:35
+900043,800061,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-08 17:34:25,2025-08-12 22:34:25
+900044,800062,Digital Payments,Closed,Confirmed Fraud,791.07,624.54,2025-07-04 21:55:37,2025-07-19 10:55:37
+900045,800063,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-04-14 10:13:24,2025-04-26 21:13:24
+900046,800064,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-05-16 18:03:55,2025-06-02 04:03:55
+900047,800065,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-09-14 17:04:05,2025-09-15 00:04:05
+900048,800066,Card Risk,Closed,False Positive,0.0,0.0,2025-08-06 18:32:17,2025-08-15 06:32:17
+900049,800068,Account Security,Closed,False Positive,0.0,0.0,2025-02-03 11:39:59,2025-02-16 00:39:59
+900050,800070,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-20 23:12:10,2025-12-05 11:12:10
+900051,800071,Account Security,In Progress,Under Review,0.0,0.0,2025-04-11 11:54:29,
+900052,800074,Card Risk,In Progress,Under Review,0.0,0.0,2025-12-16 06:18:41,
+900053,800075,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-08-19 12:19:02,2025-08-30 14:19:02
+900054,800076,Digital Payments,In Progress,Under Review,0.0,0.0,2025-11-17 15:43:31,
+900055,800078,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-02 20:15:22,2025-08-20 15:15:22
+900056,800079,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-12 02:11:37,
+900057,800080,Account Security,In Progress,Under Review,0.0,0.0,2025-03-30 11:18:44,
+900058,800081,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-02-03 18:22:37,
+900059,800082,Digital Payments,Pending,Under Review,0.0,0.0,2025-03-30 14:50:30,
+900060,800083,Digital Payments,Closed,Confirmed Fraud,831.42,669.28,2025-06-15 20:12:08,2025-06-17 00:12:08
+900061,800085,Transaction Monitoring,Closed,Confirmed Fraud,141.96,33.49,2025-01-19 10:22:11,2025-02-02 20:22:11
+900062,800086,Account Security,Pending,Under Review,0.0,0.0,2025-05-15 21:31:05,
+900063,800087,Digital Payments,In Progress,Under Review,0.0,0.0,2025-07-02 18:16:49,
+900064,800088,Account Security,Pending,Under Review,0.0,0.0,2025-12-08 03:32:19,
+900065,800089,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-08-15 14:26:47,2025-08-27 18:26:47
+900066,800090,Card Risk,Pending,Under Review,0.0,0.0,2025-12-22 07:37:04,
+900067,800091,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-01-24 07:11:15,2025-01-26 09:11:15
+900068,800093,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-04 04:36:26,2025-09-15 13:36:26
+900069,800096,Account Security,Closed,Confirmed Fraud,1377.36,1280.27,2025-10-19 01:10:37,2025-11-05 16:10:37
+900070,800098,Digital Payments,Pending,Under Review,0.0,0.0,2025-03-14 21:43:34,
+900071,800099,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-21 18:38:06,2025-08-04 19:38:06
+900072,800100,Transaction Monitoring,Closed,Confirmed Fraud,336.57,171.53,2025-02-23 04:04:57,2025-02-25 23:04:57
+900073,800103,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-07 04:37:03,2025-08-10 10:37:03
+900074,800104,Account Security,In Progress,Under Review,0.0,0.0,2025-12-01 02:24:43,
+900075,800106,Account Security,Closed,False Positive,0.0,0.0,2025-03-25 01:53:21,2025-04-10 08:53:21
+900076,800108,Card Risk,Closed,False Positive,0.0,0.0,2025-11-16 19:08:13,2025-11-22 22:08:13
+900077,800109,Card Risk,In Progress,Under Review,0.0,0.0,2025-02-23 18:23:17,
+900078,800110,Card Risk,Closed,Confirmed Fraud,1564.0,1155.35,2025-01-20 18:19:23,2025-01-31 10:19:23
+900079,800111,Account Security,Closed,Confirmed Fraud,2241.12,700.86,2025-06-07 16:23:59,2025-06-24 09:23:59
+900080,800112,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-01 14:20:58,2025-09-20 23:20:58
+900081,800113,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-04-09 20:57:14,2025-04-11 16:57:14
+900082,800118,Digital Payments,In Progress,Under Review,0.0,0.0,2025-02-04 17:25:56,
+900083,800119,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-11-13 03:35:58,2025-11-16 11:35:58
+900084,800120,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-12-13 12:47:29,2025-12-15 05:47:29
+900085,800121,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-02-25 06:20:51,2025-03-16 07:20:51
+900086,800122,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-04 16:47:35,2025-09-09 01:47:35
+900087,800123,Card Risk,Closed,Confirmed Fraud,466.89,247.21,2025-06-01 00:04:52,2025-06-14 17:04:52
+900088,800125,Digital Payments,Pending,Under Review,0.0,0.0,2025-07-15 01:42:22,
+900089,800126,Transaction Monitoring,Closed,Confirmed Fraud,9413.97,6349.2,2025-08-03 08:34:50,2025-08-22 05:34:50
+900090,800127,Account Security,Closed,False Positive,0.0,0.0,2025-07-29 01:18:02,2025-08-06 18:18:02
+900091,800128,Card Risk,Closed,False Positive,0.0,0.0,2025-09-21 03:26:10,2025-09-22 23:26:10
+900092,800129,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-03-27 04:24:11,2025-04-13 23:24:11
+900093,800130,Digital Payments,Closed,False Positive,0.0,0.0,2025-06-25 17:52:14,2025-06-29 08:52:14
+900094,800131,Digital Payments,Closed,False Positive,0.0,0.0,2025-10-06 18:33:19,2025-10-20 03:33:19
+900095,800133,Account Security,Closed,False Positive,0.0,0.0,2025-03-16 01:09:00,2025-03-22 03:09:00
+900096,800134,Digital Payments,Closed,Confirmed Fraud,1521.7,866.54,2025-05-30 14:20:50,2025-06-08 21:20:50
+900097,800135,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-04-04 23:18:57,2025-04-24 13:18:57
+900098,800136,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-01-04 18:57:59,2025-01-15 07:57:59
+900099,800137,Account Security,Closed,Confirmed Fraud,2022.87,1032.75,2025-08-16 08:12:09,2025-08-27 16:12:09
+900100,800139,Digital Payments,Pending,Under Review,0.0,0.0,2025-04-06 03:36:23,
+900101,800140,Card Risk,Pending,Under Review,0.0,0.0,2025-06-05 15:44:50,
+900102,800141,Transaction Monitoring,Closed,Confirmed Fraud,2299.34,1761.77,2025-04-30 04:27:22,2025-05-13 17:27:22
+900103,800142,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-08 08:34:35,2025-05-14 22:34:35
+900104,800143,Digital Payments,Closed,Confirmed Fraud,635.89,594.12,2025-06-23 20:06:03,2025-06-29 09:06:03
+900105,800145,Account Security,In Progress,Under Review,0.0,0.0,2025-07-27 19:06:02,
+900106,800147,Account Security,Pending,Under Review,0.0,0.0,2025-04-17 02:45:34,
+900107,800149,Account Security,Closed,False Positive,0.0,0.0,2025-09-22 19:01:45,2025-09-30 16:01:45
+900108,800151,Transaction Monitoring,Closed,Confirmed Fraud,8465.57,1757.68,2025-07-26 09:57:04,2025-07-29 14:57:04
+900109,800153,Account Security,In Progress,Under Review,0.0,0.0,2025-10-23 17:45:01,
+900110,800154,Account Security,In Progress,Under Review,0.0,0.0,2025-02-22 07:34:59,
+900111,800155,Transaction Monitoring,Closed,Confirmed Fraud,6661.74,3727.59,2025-04-05 13:32:36,2025-04-22 00:32:36
+900112,800156,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-08-26 07:56:28,2025-09-10 21:56:28
+900113,800158,Card Risk,Closed,False Positive,0.0,0.0,2025-07-28 23:07:17,2025-08-17 16:07:17
+900114,800160,Account Security,Pending,Under Review,0.0,0.0,2025-02-23 17:10:19,
+900115,800161,Card Risk,In Progress,Under Review,0.0,0.0,2025-07-03 05:40:02,
+900116,800162,Account Security,Closed,False Positive,0.0,0.0,2025-07-27 02:00:13,2025-08-14 12:00:13
+900117,800164,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-12 23:20:12,
+900118,800165,Account Security,In Progress,Under Review,0.0,0.0,2025-10-02 05:25:35,
+900119,800166,Digital Payments,Pending,Under Review,0.0,0.0,2025-07-05 03:49:00,
+900120,800167,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-04 07:50:02,2025-10-22 05:50:02
+900121,800168,Card Risk,Closed,False Positive,0.0,0.0,2025-08-06 10:51:48,2025-08-17 00:51:48
+900122,800169,Account Security,Pending,Under Review,0.0,0.0,2025-07-06 23:00:08,
+900123,800172,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-16 11:27:38,2025-03-18 01:27:38
+900124,800173,Card Risk,Closed,Confirmed Fraud,1654.15,1140.26,2025-02-26 09:39:39,2025-03-02 04:39:39
+900125,800174,Account Security,Closed,Confirmed Fraud,6527.81,4583.63,2025-12-19 03:12:13,2025-12-21 20:12:13
+900126,800175,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-12 05:11:13,2025-04-01 01:11:13
+900127,800178,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-03-23 14:04:57,2025-03-27 09:04:57
+900128,800179,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-06 11:08:50,2025-03-25 09:08:50
+900129,800180,Card Risk,Closed,Confirmed Fraud,527.21,447.11,2025-07-10 08:56:50,2025-07-14 13:56:50
+900130,800181,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-02-26 05:15:57,2025-02-26 13:15:57
+900131,800182,Account Security,Closed,Confirmed Fraud,2728.84,1140.57,2025-02-01 17:56:45,2025-02-02 09:56:45
+900132,800183,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-17 08:25:02,2025-09-26 17:25:02
+900133,800184,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-09-09 16:08:24,2025-09-29 00:08:24
+900134,800185,Digital Payments,Closed,Confirmed Fraud,3126.54,2798.01,2025-02-08 19:18:28,2025-02-22 01:18:28
+900135,800186,Transaction Monitoring,Closed,Confirmed Fraud,3498.84,1982.56,2025-12-18 21:24:07,2025-12-25 12:24:07
+900136,800187,Card Risk,Closed,Confirmed Fraud,1572.19,238.84,2025-03-09 02:16:47,2025-03-11 08:16:47
+900137,800188,Card Risk,Closed,False Positive,0.0,0.0,2025-01-30 11:13:07,2025-02-15 22:13:07
+900138,800190,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-02-12 15:59:09,2025-02-19 19:59:09
+900139,800191,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-08-18 06:17:20,
+900140,800192,Account Security,Pending,Under Review,0.0,0.0,2025-02-18 20:14:19,
+900141,800195,Account Security,Closed,Confirmed Fraud,1166.58,693.2,2025-04-21 14:03:37,2025-04-28 20:03:37
+900142,800197,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-21 07:49:35,2025-04-06 12:49:35
+900143,800198,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-10 12:37:10,
+900144,800199,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-11-13 19:33:53,2025-11-26 18:33:53
+900145,800200,Digital Payments,Closed,Confirmed Fraud,12948.32,11979.98,2025-08-22 21:49:11,2025-08-22 19:49:11
+900146,800201,Digital Payments,In Progress,Under Review,0.0,0.0,2025-07-16 15:40:46,
+900147,800202,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-02-13 12:21:27,2025-02-18 06:21:27
+900148,800203,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-04-05 11:01:29,
+900149,800205,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-12-17 03:31:36,
+900150,800206,Digital Payments,In Progress,Under Review,0.0,0.0,2025-10-03 09:58:39,
+900151,800208,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-09-18 23:04:04,
+900152,800209,Transaction Monitoring,Closed,Confirmed Fraud,2684.25,1332.16,2025-03-22 00:16:37,2025-03-25 18:16:37
+900153,800210,Account Security,In Progress,Under Review,0.0,0.0,2025-04-07 06:56:16,
+900154,800211,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-16 20:12:06,2025-07-29 01:12:06
+900155,800212,Card Risk,In Progress,Under Review,0.0,0.0,2025-05-13 22:40:25,
+900156,800213,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-28 19:01:12,2025-06-16 05:01:12
+900157,800215,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-20 09:58:03,2025-09-02 07:58:03
+900158,800217,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-03 13:54:58,2025-10-16 06:54:58
+900159,800218,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-08-11 00:49:31,
+900160,800219,Digital Payments,In Progress,Under Review,0.0,0.0,2025-08-22 05:42:20,
+900161,800220,Digital Payments,Closed,Confirmed Fraud,2097.36,1318.31,2025-02-08 19:36:59,2025-02-10 10:36:59
+900162,800221,Card Risk,Closed,False Positive,0.0,0.0,2025-08-24 03:11:42,2025-09-05 05:11:42
+900163,800222,Account Security,Closed,False Positive,0.0,0.0,2025-02-24 20:02:09,2025-03-15 16:02:09
+900164,800223,Account Security,In Progress,Under Review,0.0,0.0,2025-06-20 09:31:34,
+900165,800225,Card Risk,Closed,Confirmed Fraud,958.56,824.46,2025-12-19 19:30:42,2025-12-25 13:30:42
+900166,800226,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-06-20 03:09:47,2025-07-05 11:09:47
+900167,800227,Digital Payments,Pending,Under Review,0.0,0.0,2025-09-01 08:00:56,
+900168,800228,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-18 18:21:53,2025-03-22 10:21:53
+900169,800229,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-26 11:44:21,2025-06-06 09:44:21
+900170,800231,Account Security,Closed,Confirmed Fraud,1847.1,575.09,2025-06-01 17:19:18,2025-06-16 02:19:18
+900171,800232,Card Risk,Closed,Confirmed Fraud,680.82,446.54,2025-07-04 03:02:56,2025-07-05 12:02:56
+900172,800233,Digital Payments,Closed,False Positive,0.0,0.0,2025-04-13 09:25:52,2025-04-22 06:25:52
+900173,800234,Card Risk,Closed,Confirmed Fraud,1116.15,849.6,2025-12-10 10:49:24,2025-12-26 00:49:24
+900174,800235,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-01-24 15:10:34,2025-01-31 04:10:34
+900175,800236,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-07-29 00:59:24,
+900176,800237,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-06-15 14:33:05,
+900177,800238,Card Risk,In Progress,Under Review,0.0,0.0,2025-10-03 18:49:45,
+900178,800239,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-05-27 23:25:52,2025-06-06 03:25:52
+900179,800240,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-18 14:36:43,2025-05-05 22:36:43
+900180,800241,Card Risk,In Progress,Under Review,0.0,0.0,2025-10-19 23:42:14,
+900181,800243,Account Security,Closed,False Positive,0.0,0.0,2025-08-16 03:41:26,2025-08-21 15:41:26
+900182,800244,Account Security,Closed,False Positive,0.0,0.0,2025-05-03 14:36:17,2025-05-13 06:36:17
+900183,800245,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-22 20:29:11,
+900184,800247,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-24 22:39:40,2025-04-06 14:39:40
+900185,800248,Digital Payments,Closed,Confirmed Fraud,1083.27,907.44,2025-02-20 15:10:30,2025-03-02 01:10:30
+900186,800249,Card Risk,Closed,False Positive,0.0,0.0,2025-01-14 12:48:21,2025-01-23 08:48:21
+900187,800250,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-28 19:30:22,2025-04-06 00:30:22
+900188,800251,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-09-01 23:47:59,2025-09-20 16:47:59
+900189,800252,Account Security,Closed,False Positive,0.0,0.0,2025-12-19 18:49:16,2025-12-30 23:49:16
+900190,800253,Digital Payments,Closed,Confirmed Fraud,349.55,288.73,2025-09-03 15:30:06,2025-09-13 09:30:06
+900191,800254,Digital Payments,Closed,Confirmed Fraud,2648.58,1095.26,2025-06-28 19:47:13,2025-07-01 19:47:13
+900192,800255,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-06-07 04:13:01,2025-06-22 12:13:01
+900193,800256,Account Security,Pending,Under Review,0.0,0.0,2025-03-25 15:14:29,
+900194,800257,Card Risk,Closed,Confirmed Fraud,923.22,319.5,2025-05-08 04:58:12,2025-05-22 12:58:12
+900195,800258,Card Risk,Closed,False Positive,0.0,0.0,2025-11-07 11:47:17,2025-11-13 23:47:17
+900196,800259,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-12-04 19:14:53,2025-12-04 10:14:53
+900197,800260,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-01-07 12:07:27,2025-01-10 09:07:27
+900198,800261,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-06-18 14:27:14,2025-07-02 17:27:14
+900199,800262,Account Security,Closed,Confirmed Fraud,4403.08,2774.14,2025-12-17 00:01:44,2025-12-17 20:01:44
+900200,800263,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-07-24 17:31:06,
+900201,800264,Card Risk,Closed,Confirmed Fraud,1154.19,360.43,2025-12-26 21:23:43,2026-01-14 00:23:43
+900202,800265,Card Risk,Closed,Confirmed Fraud,12692.73,12039.34,2025-12-31 01:22:48,2026-01-19 17:22:48
+900203,800266,Digital Payments,Pending,Under Review,0.0,0.0,2025-03-08 09:57:58,
+900204,800267,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-01-10 23:31:31,
+900205,800268,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-01-23 22:06:25,
+900206,800269,Account Security,Closed,Confirmed Fraud,737.58,523.36,2025-12-01 17:13:20,2025-12-15 01:13:20
+900207,800270,Account Security,Closed,Confirmed Fraud,3943.08,1128.89,2025-04-02 17:14:03,2025-04-08 12:14:03
+900208,800271,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-23 16:01:10,
+900209,800272,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-05-06 03:07:30,
+900210,800273,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-11-04 00:00:38,2025-11-09 18:00:38
+900211,800274,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-05-29 13:59:24,2025-06-16 00:59:24
+900212,800278,Account Security,Closed,Confirmed Fraud,8404.84,6440.67,2025-03-30 06:52:38,2025-03-30 13:52:38
+900213,800280,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-06-02 12:18:54,
+900214,800281,Card Risk,Closed,Confirmed Fraud,2737.47,481.14,2025-10-08 14:58:05,2025-10-14 03:58:05
+900215,800282,Card Risk,In Progress,Under Review,0.0,0.0,2025-04-23 14:03:10,
+900216,800283,Account Security,Pending,Under Review,0.0,0.0,2025-11-25 19:40:35,
+900217,800284,Card Risk,Closed,False Positive,0.0,0.0,2025-05-16 04:45:28,2025-05-23 22:45:28
+900218,800286,Account Security,Pending,Under Review,0.0,0.0,2026-01-01 04:39:37,
+900219,800288,Digital Payments,In Progress,Under Review,0.0,0.0,2025-01-20 20:48:41,
+900220,800289,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-02-28 21:16:22,
+900221,800290,Digital Payments,Closed,Confirmed Fraud,2908.05,492.0,2025-06-25 21:23:21,2025-07-12 00:23:21
+900222,800292,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-24 17:08:30,
+900223,800293,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-12-26 14:05:30,2026-01-07 14:05:30
+900224,800295,Digital Payments,Pending,Under Review,0.0,0.0,2025-07-31 13:12:04,
+900225,800297,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-01-18 00:50:13,2025-02-04 18:50:13
+900226,800298,Account Security,Closed,False Positive,0.0,0.0,2025-06-28 09:54:34,2025-07-13 09:54:34
+900227,800299,Account Security,Closed,False Positive,0.0,0.0,2025-11-23 02:35:25,2025-12-11 03:35:25
+900228,800300,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-27 12:21:37,
+900229,800301,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-04 06:13:15,2025-04-09 11:13:15
+900230,800302,Card Risk,Closed,False Positive,0.0,0.0,2025-12-25 17:19:06,2025-12-26 07:19:06
+900231,800303,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-12-10 10:32:27,2025-12-14 04:32:27
+900232,800304,Digital Payments,Closed,False Positive,0.0,0.0,2025-08-11 04:20:44,2025-08-14 01:20:44
+900233,800305,Card Risk,Pending,Under Review,0.0,0.0,2025-05-18 11:03:07,
+900234,800306,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-01-19 12:51:33,2025-01-22 15:51:33
+900235,800307,Card Risk,Pending,Under Review,0.0,0.0,2025-05-11 03:50:15,
+900236,800308,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-11-30 14:01:01,2025-12-11 10:01:01
+900237,800309,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-12 12:58:07,2025-10-01 22:58:07
+900238,800310,Account Security,In Progress,Under Review,0.0,0.0,2025-03-30 04:40:20,
+900239,800311,Card Risk,Closed,False Positive,0.0,0.0,2025-10-19 15:29:49,2025-10-29 18:29:49
+900240,800313,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-08-26 03:44:12,2025-09-13 07:44:12
+900241,800314,Digital Payments,Closed,Confirmed Fraud,729.22,545.02,2025-10-14 19:46:30,2025-10-23 10:46:30
+900242,800316,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-21 21:23:25,
+900243,800317,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-28 18:11:31,
+900244,800319,Digital Payments,Pending,Under Review,0.0,0.0,2025-07-29 05:55:55,
+900245,800320,Account Security,Closed,Confirmed Fraud,3664.82,2045.9,2025-07-12 02:36:09,2025-07-23 17:36:09
+900246,800321,Account Security,Pending,Under Review,0.0,0.0,2025-11-02 04:29:31,
+900247,800322,Digital Payments,Pending,Under Review,0.0,0.0,2025-02-28 17:07:26,
+900248,800323,Account Security,Pending,Under Review,0.0,0.0,2025-09-06 19:57:27,
+900249,800324,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-06-23 11:24:49,
+900250,800325,Card Risk,Closed,False Positive,0.0,0.0,2025-06-15 11:07:03,2025-06-18 08:07:03
+900251,800326,Account Security,Closed,Confirmed Fraud,4622.89,846.22,2025-01-29 06:25:48,2025-02-04 13:25:48
+900252,800327,Account Security,Closed,False Positive,0.0,0.0,2025-01-25 03:47:48,2025-01-31 04:47:48
+900253,800328,Card Risk,In Progress,Under Review,0.0,0.0,2025-09-17 02:14:14,
+900254,800329,Account Security,Pending,Under Review,0.0,0.0,2025-08-17 00:14:52,
+900255,800330,Transaction Monitoring,Closed,Confirmed Fraud,4499.22,3434.48,2025-02-17 02:53:44,2025-03-02 14:53:44
+900256,800332,Card Risk,Closed,False Positive,0.0,0.0,2025-03-05 17:54:30,2025-03-07 18:54:30
+900257,800333,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-09 02:43:13,2025-01-21 07:43:13
+900258,800335,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-07-28 09:11:52,2025-08-11 22:11:52
+900259,800337,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-05-26 20:27:57,2025-05-29 18:27:57
+900260,800338,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-05 13:53:46,2025-07-10 17:53:46
+900261,800339,Account Security,Closed,Confirmed Fraud,311.25,271.08,2025-02-06 00:46:13,2025-02-14 16:46:13
+900262,800342,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-26 05:07:14,2025-04-27 19:07:14
+900263,800343,Card Risk,Closed,Confirmed Fraud,4395.39,3397.26,2025-05-25 19:16:14,2025-06-12 06:16:14
+900264,800345,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-09 00:24:59,2025-04-14 04:24:59
+900265,800346,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-04-06 17:12:51,
+900266,800347,Card Risk,Pending,Under Review,0.0,0.0,2025-12-01 06:39:04,
+900267,800348,Card Risk,Closed,False Positive,0.0,0.0,2025-06-29 23:08:32,2025-07-03 08:08:32
+900268,800349,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-01-10 02:52:08,2025-01-17 20:52:08
+900269,800350,Card Risk,Pending,Under Review,0.0,0.0,2025-11-20 01:40:05,
+900270,800351,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-05-11 04:06:04,
+900271,800352,Account Security,Closed,Confirmed Fraud,1759.58,1349.67,2025-03-24 21:57:08,2025-04-07 11:57:08
+900272,800353,Account Security,Closed,Confirmed Fraud,2288.4,1361.71,2025-04-21 22:15:43,2025-04-26 10:15:43
+900273,800354,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-03-30 13:35:28,2025-04-02 17:35:28
+900274,800356,Account Security,Closed,Confirmed Fraud,5680.74,2378.72,2025-11-13 01:13:59,2025-11-27 13:13:59
+900275,800357,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-24 17:46:34,
+900276,800358,Card Risk,Pending,Under Review,0.0,0.0,2025-11-11 20:27:46,
+900277,800359,Card Risk,Pending,Under Review,0.0,0.0,2025-07-06 08:27:07,
+900278,800361,Account Security,Closed,Confirmed Fraud,9637.69,8788.77,2025-08-06 06:04:24,2025-08-26 19:04:24
+900279,800363,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-11-16 03:29:17,2025-11-16 10:29:17
+900280,800364,Card Risk,Pending,Under Review,0.0,0.0,2025-12-04 20:26:45,
+900281,800365,Digital Payments,Closed,Confirmed Fraud,887.68,632.99,2025-04-20 19:04:20,2025-04-20 17:04:20
+900282,800366,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-10-06 13:47:28,2025-10-13 16:47:28
+900283,800368,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-03-05 02:39:33,
+900284,800370,Card Risk,Closed,False Positive,0.0,0.0,2025-08-28 03:48:35,2025-09-17 08:48:35
+900285,800371,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-09-04 01:11:44,2025-09-24 13:11:44
+900286,800372,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-09-29 13:59:49,2025-10-10 15:59:49
+900287,800373,Digital Payments,Closed,Confirmed Fraud,1859.37,1025.86,2025-10-30 22:44:47,2025-11-16 23:44:47
+900288,800374,Digital Payments,In Progress,Under Review,0.0,0.0,2025-09-28 10:10:08,
+900289,800376,Transaction Monitoring,Closed,Confirmed Fraud,3067.6,1454.39,2025-10-28 12:09:51,2025-11-05 23:09:51
+900290,800378,Card Risk,Pending,Under Review,0.0,0.0,2025-11-11 07:12:20,
+900291,800379,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-10-02 21:38:35,
+900292,800380,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-21 10:35:17,
+900293,800381,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-31 06:11:21,
+900294,800382,Card Risk,Closed,Confirmed Fraud,2150.43,1535.36,2025-09-26 17:59:49,2025-10-02 01:59:49
+900295,800384,Digital Payments,Pending,Under Review,0.0,0.0,2025-09-19 16:19:53,
+900296,800385,Digital Payments,In Progress,Under Review,0.0,0.0,2025-07-04 05:30:42,
+900297,800386,Account Security,Pending,Under Review,0.0,0.0,2025-12-30 07:23:16,
+900298,800387,Digital Payments,Closed,False Positive,0.0,0.0,2025-10-01 19:43:32,2025-10-18 20:43:32
+900299,800388,Account Security,In Progress,Under Review,0.0,0.0,2025-03-01 14:10:37,
+900300,800389,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-07-24 12:21:53,
+900301,800390,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-01-09 01:07:33,2025-01-23 19:07:33
+900302,800391,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-06 23:45:49,
+900303,800393,Account Security,Closed,False Positive,0.0,0.0,2025-11-14 11:15:14,2025-11-28 15:15:14
+900304,800395,Card Risk,Closed,False Positive,0.0,0.0,2025-01-26 14:24:35,2025-02-15 02:24:35
+900305,800396,Account Security,Closed,Confirmed Fraud,4913.83,4332.45,2025-02-15 10:20:33,2025-03-02 21:20:33
+900306,800397,Account Security,Closed,False Positive,0.0,0.0,2025-10-17 03:20:07,2025-10-24 14:20:07
+900307,800398,Card Risk,Pending,Under Review,0.0,0.0,2025-10-13 23:47:48,
+900308,800401,Digital Payments,Closed,False Positive,0.0,0.0,2025-01-25 13:16:24,2025-01-25 22:16:24
+900309,800404,Digital Payments,Closed,False Positive,0.0,0.0,2025-05-08 07:12:56,2025-05-10 18:12:56
+900310,800405,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-03 22:24:49,2025-05-18 22:24:49
+900311,800406,Account Security,Closed,Confirmed Fraud,756.06,439.22,2025-07-04 18:36:22,2025-07-09 19:36:22
+900312,800408,Transaction Monitoring,Closed,Confirmed Fraud,587.97,549.49,2025-12-04 11:43:45,2025-12-04 10:43:45
+900313,800409,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-02-23 17:31:28,
+900314,800410,Card Risk,In Progress,Under Review,0.0,0.0,2025-11-13 01:28:19,
+900315,800411,Digital Payments,In Progress,Under Review,0.0,0.0,2025-01-23 01:14:39,
+900316,800412,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-11-22 20:13:43,2025-12-09 02:13:43
+900317,800413,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-22 18:03:24,
+900318,800414,Account Security,Closed,Confirmed Fraud,2654.17,746.51,2025-04-15 18:02:45,2025-04-15 16:02:45
+900319,800416,Card Risk,Closed,Confirmed Fraud,1423.4,244.05,2025-11-09 23:08:17,2025-11-24 05:08:17
+900320,800417,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-04-03 14:02:21,2025-04-11 20:02:21
+900321,800418,Account Security,Closed,Confirmed Fraud,1849.71,1450.94,2025-11-13 11:18:34,2025-11-29 20:18:34
+900322,800419,Account Security,In Progress,Under Review,0.0,0.0,2025-01-09 07:14:28,
+900323,800420,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-02 00:00:19,
+900324,800421,Transaction Monitoring,Closed,Confirmed Fraud,1025.84,472.4,2025-03-03 03:35:30,2025-03-19 13:35:30
+900325,800422,Account Security,Closed,Confirmed Fraud,1892.75,1368.34,2025-01-20 17:00:00,2025-01-23 04:00:00
+900326,800425,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-01-09 23:55:30,2025-01-27 02:55:30
+900327,800427,Card Risk,Closed,Confirmed Fraud,406.67,112.36,2025-02-27 06:48:14,2025-02-26 07:48:14
+900328,800428,Account Security,Pending,Under Review,0.0,0.0,2025-06-18 05:35:08,
+900329,800429,Account Security,In Progress,Under Review,0.0,0.0,2025-10-27 14:58:31,
+900330,800430,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-04-07 17:31:23,2025-04-10 06:31:23
+900331,800431,Card Risk,Closed,False Positive,0.0,0.0,2025-08-29 19:09:33,2025-09-13 03:09:33
+900332,800432,Card Risk,In Progress,Under Review,0.0,0.0,2025-07-18 14:16:59,
+900333,800433,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-06-30 02:26:07,
+900334,800434,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-10-09 14:50:31,
+900335,800435,Account Security,Closed,Confirmed Fraud,550.12,476.54,2025-07-02 08:25:50,2025-07-11 19:25:50
+900336,800436,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-09 01:24:59,
+900337,800437,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2026-01-01 05:05:18,
+900338,800438,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-09-14 16:15:46,2025-09-18 10:15:46
+900339,800439,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-03-21 02:53:53,2025-04-04 00:53:53
+900340,800440,Account Security,In Progress,Under Review,0.0,0.0,2025-07-16 00:51:21,
+900341,800441,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-01-29 04:10:02,2025-02-13 18:10:02
+900342,800442,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-30 20:01:15,
+900343,800443,Account Security,Closed,False Positive,0.0,0.0,2025-02-13 08:02:46,2025-02-26 03:02:46
+900344,800445,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-09-05 23:53:57,2025-09-15 02:53:57
+900345,800446,Transaction Monitoring,Closed,Confirmed Fraud,6943.8,6508.35,2025-10-23 23:06:45,2025-11-11 20:06:45
+900346,800447,Account Security,In Progress,Under Review,0.0,0.0,2025-04-30 10:11:35,
+900347,800448,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-06 10:44:45,
+900348,800449,Card Risk,Closed,Confirmed Fraud,820.93,481.72,2025-04-30 00:22:22,2025-05-17 01:22:22
+900349,800450,Account Security,Closed,False Positive,0.0,0.0,2025-02-23 19:14:25,2025-03-10 21:14:25
+900350,800451,Account Security,In Progress,Under Review,0.0,0.0,2025-07-10 17:11:25,
+900351,800453,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-12-08 09:55:20,2025-12-23 05:55:20
+900352,800454,Card Risk,Pending,Under Review,0.0,0.0,2025-03-10 12:26:34,
+900353,800455,Account Security,In Progress,Under Review,0.0,0.0,2025-12-27 08:56:53,
+900354,800457,Card Risk,Pending,Under Review,0.0,0.0,2025-02-22 21:39:37,
+900355,800458,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-11 03:39:35,2025-01-22 21:39:35
+900356,800459,Account Security,Closed,Confirmed Fraud,1703.75,290.01,2025-07-14 06:03:24,2025-08-01 09:03:24
+900357,800460,Digital Payments,Closed,Confirmed Fraud,4182.81,2656.85,2025-01-15 22:50:30,2025-01-22 04:50:30
+900358,800461,Digital Payments,Closed,Confirmed Fraud,4999.7,725.38,2025-03-29 09:04:06,2025-04-12 04:04:06
+900359,800463,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-02-02 00:51:17,2025-02-06 09:51:17
+900360,800464,Digital Payments,In Progress,Under Review,0.0,0.0,2025-02-16 11:51:12,
+900361,800466,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-31 14:05:44,
+900362,800467,Account Security,Pending,Under Review,0.0,0.0,2025-12-07 09:14:01,
+900363,800468,Digital Payments,Closed,False Positive,0.0,0.0,2025-04-27 15:38:25,2025-05-10 01:38:25
+900364,800469,Account Security,In Progress,Under Review,0.0,0.0,2025-07-05 13:03:00,
+900365,800470,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-02-12 20:06:21,2025-02-19 07:06:21
+900366,800471,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-03-27 01:16:03,
+900367,800472,Card Risk,Closed,False Positive,0.0,0.0,2025-04-01 04:13:18,2025-04-07 02:13:18
+900368,800473,Transaction Monitoring,Closed,Confirmed Fraud,824.85,442.27,2025-03-12 17:14:12,2025-03-12 22:14:12
+900369,800474,Account Security,Closed,False Positive,0.0,0.0,2025-06-20 05:49:37,2025-06-24 15:49:37
+900370,800475,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-09 14:04:35,2025-09-13 17:04:35
+900371,800476,Card Risk,Closed,Confirmed Fraud,1760.74,1232.11,2025-05-30 21:57:54,2025-06-14 10:57:54
+900372,800477,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-12-09 01:05:21,2025-12-26 19:05:21
+900373,800478,Digital Payments,Closed,Confirmed Fraud,729.3,105.95,2025-12-14 06:09:09,2025-12-18 15:09:09
+900374,800479,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-12-26 15:13:53,2026-01-15 01:13:53
+900375,800481,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-18 20:19:20,2025-10-05 16:19:20
+900376,800482,Account Security,In Progress,Under Review,0.0,0.0,2025-09-25 15:20:08,
+900377,800483,Account Security,Closed,False Positive,0.0,0.0,2025-07-02 06:16:26,2025-07-17 00:16:26
+900378,800484,Account Security,Pending,Under Review,0.0,0.0,2025-05-17 12:43:05,
+900379,800485,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-06-13 00:18:51,2025-06-27 10:18:51
+900380,800486,Account Security,In Progress,Under Review,0.0,0.0,2025-11-08 07:48:21,
+900381,800487,Card Risk,In Progress,Under Review,0.0,0.0,2025-11-12 15:04:34,
+900382,800488,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-01-01 15:27:34,
+900383,800489,Digital Payments,In Progress,Under Review,0.0,0.0,2025-07-17 02:28:53,
+900384,800490,Card Risk,Closed,Confirmed Fraud,338.77,117.26,2025-06-01 11:13:03,2025-06-10 19:13:03
+900385,800491,Account Security,Closed,False Positive,0.0,0.0,2025-02-17 12:47:40,2025-03-07 03:47:40
+900386,800492,Card Risk,Closed,False Positive,0.0,0.0,2025-10-28 04:56:19,2025-11-09 02:56:19
+900387,800493,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-01-09 12:37:36,
+900388,800494,Card Risk,Pending,Under Review,0.0,0.0,2025-04-09 06:17:48,
+900389,800495,Card Risk,Pending,Under Review,0.0,0.0,2025-09-25 06:45:39,
+900390,800497,Digital Payments,In Progress,Under Review,0.0,0.0,2025-04-21 15:59:49,
+900391,800498,Digital Payments,Pending,Under Review,0.0,0.0,2025-03-30 17:50:15,
+900392,800499,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-04-02 08:09:13,2025-04-08 05:09:13
+900393,800500,Account Security,In Progress,Under Review,0.0,0.0,2025-05-14 08:09:06,
+900394,800501,Digital Payments,Closed,Confirmed Fraud,6180.95,723.39,2025-02-11 08:33:41,2025-02-16 04:33:41
+900395,800503,Card Risk,Closed,Confirmed Fraud,996.49,351.8,2025-12-23 03:39:59,2026-01-03 02:39:59
+900396,800504,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-04-01 02:50:03,2025-04-17 12:50:03
+900397,800505,Transaction Monitoring,Closed,Confirmed Fraud,4597.12,1308.2,2025-03-23 14:08:34,2025-04-04 13:08:34
+900398,800508,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-13 08:52:35,2025-08-21 14:52:35
+900399,800509,Card Risk,Closed,False Positive,0.0,0.0,2025-02-02 20:50:04,2025-02-06 23:50:04
+900400,800511,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-11 16:35:43,2025-10-01 07:35:43
+900401,800512,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-10-05 19:55:49,
+900402,800513,Account Security,Closed,Confirmed Fraud,1220.13,620.78,2025-07-24 23:07:30,2025-07-27 07:07:30
+900403,800515,Digital Payments,Closed,Confirmed Fraud,594.95,387.69,2025-11-21 20:35:13,2025-12-10 23:35:13
+900404,800516,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-04 06:38:02,
+900405,800517,Digital Payments,Closed,Confirmed Fraud,3130.07,2202.18,2025-07-14 22:25:52,2025-07-16 00:25:52
+900406,800518,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-10-31 15:12:01,
+900407,800519,Card Risk,Closed,Confirmed Fraud,1476.72,401.92,2025-05-12 02:31:16,2025-05-22 06:31:16
+900408,800520,Account Security,In Progress,Under Review,0.0,0.0,2025-12-12 16:40:51,
+900409,800522,Account Security,Closed,False Positive,0.0,0.0,2025-05-20 15:03:22,2025-05-29 18:03:22
+900410,800523,Card Risk,Closed,Confirmed Fraud,887.0,776.96,2025-12-14 02:45:14,2025-12-22 03:45:14
+900411,800524,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-11-18 21:58:46,2025-11-27 20:58:46
+900412,800526,Account Security,Closed,False Positive,0.0,0.0,2025-08-23 05:42:41,2025-08-29 10:42:41
+900413,800527,Digital Payments,Closed,Confirmed Fraud,3101.06,1349.74,2025-06-25 21:40:44,2025-07-03 00:40:44
+900414,800529,Account Security,In Progress,Under Review,0.0,0.0,2025-05-11 05:44:10,
+900415,800530,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-10 15:09:22,2025-07-10 04:09:22
+900416,800531,Transaction Monitoring,Closed,Confirmed Fraud,934.57,357.72,2025-03-10 04:11:13,2025-03-26 01:11:13
+900417,800532,Card Risk,Pending,Under Review,0.0,0.0,2025-10-11 20:08:29,
+900418,800535,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-03 16:27:17,
+900419,800536,Account Security,Closed,False Positive,0.0,0.0,2025-06-08 03:19:27,2025-06-21 17:19:27
+900420,800537,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-08-31 13:11:45,2025-09-15 05:11:45
+900421,800538,Account Security,Closed,False Positive,0.0,0.0,2025-03-01 07:27:08,2025-03-05 03:27:08
+900422,800539,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-07-11 08:15:42,2025-07-17 16:15:42
+900423,800540,Transaction Monitoring,Closed,Confirmed Fraud,308.65,158.57,2025-06-19 22:04:40,2025-06-28 08:04:40
+900424,800542,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-08-24 02:45:56,2025-09-07 05:45:56
+900425,800543,Account Security,Closed,Confirmed Fraud,1830.66,1347.63,2025-04-26 00:33:31,2025-05-14 11:33:31
+900426,800544,Card Risk,In Progress,Under Review,0.0,0.0,2025-09-04 15:26:16,
+900427,800545,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-08-14 20:26:21,
+900428,800547,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-03 05:10:21,
+900429,800548,Digital Payments,Closed,Confirmed Fraud,376.08,55.0,2025-06-25 12:16:16,2025-07-06 20:16:16
+900430,800549,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-20 12:05:32,2025-05-07 17:05:32
+900431,800550,Card Risk,In Progress,Under Review,0.0,0.0,2025-04-22 08:08:24,
+900432,800551,Transaction Monitoring,Closed,Confirmed Fraud,2602.71,1924.88,2025-03-03 14:35:43,2025-03-12 18:35:43
+900433,800552,Digital Payments,Closed,Confirmed Fraud,1062.37,790.57,2025-12-08 06:12:40,2025-12-27 05:12:40
+900434,800554,Card Risk,Closed,Confirmed Fraud,5748.63,2291.42,2025-05-04 19:34:05,2025-05-16 20:34:05
+900435,800555,Digital Payments,Pending,Under Review,0.0,0.0,2025-06-19 05:55:10,
+900436,800556,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-06-30 11:15:09,2025-07-10 22:15:09
+900437,800557,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-08 13:05:58,
+900438,800558,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-27 21:35:31,2025-04-16 03:35:31
+900439,800561,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-30 17:23:30,
+900440,800562,Transaction Monitoring,Closed,Confirmed Fraud,3982.43,1297.44,2025-04-05 18:36:13,2025-04-11 23:36:13
+900441,800563,Transaction Monitoring,Closed,Confirmed Fraud,1513.03,997.0,2025-07-19 07:17:27,2025-08-01 11:17:27
+900442,800564,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-01 13:26:43,2025-10-06 12:26:43
+900443,800565,Account Security,Closed,Confirmed Fraud,690.98,174.25,2025-06-27 09:37:47,2025-07-10 22:37:47
+900444,800566,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-24 13:12:45,
+900445,800567,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-11-23 19:19:18,2025-12-11 17:19:18
+900446,800568,Account Security,Closed,False Positive,0.0,0.0,2025-05-03 23:44:20,2025-05-14 06:44:20
+900447,800569,Digital Payments,Closed,Confirmed Fraud,8969.63,8196.86,2025-01-13 07:24:18,2025-01-29 13:24:18
+900448,800570,Digital Payments,In Progress,Under Review,0.0,0.0,2025-11-08 13:17:24,
+900449,800571,Digital Payments,Pending,Under Review,0.0,0.0,2025-08-28 16:43:21,
+900450,800572,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-06-18 05:43:02,2025-06-27 02:43:02
+900451,800573,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-25 08:38:17,2025-09-29 23:38:17
+900452,800575,Card Risk,Closed,False Positive,0.0,0.0,2025-06-24 15:10:11,2025-07-12 21:10:11
+900453,800576,Account Security,Closed,False Positive,0.0,0.0,2025-03-17 01:40:43,2025-04-05 19:40:43
+900454,800577,Transaction Monitoring,Closed,Confirmed Fraud,3378.27,2545.97,2025-10-20 09:46:49,2025-11-04 06:46:49
+900455,800578,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-12-14 16:07:01,2025-12-17 10:07:01
+900456,800579,Account Security,Closed,False Positive,0.0,0.0,2025-08-25 18:02:48,2025-09-11 07:02:48
+900457,800580,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-11-10 15:15:51,2025-11-14 23:15:51
+900458,800581,Digital Payments,Pending,Under Review,0.0,0.0,2025-04-11 22:17:29,
+900459,800582,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-03 20:09:35,
+900460,800583,Digital Payments,Closed,Confirmed Fraud,6951.97,2180.52,2025-09-08 18:32:59,2025-09-17 11:32:59
+900461,800584,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-30 01:45:12,2025-10-30 16:45:12
+900462,800585,Digital Payments,Pending,Under Review,0.0,0.0,2025-12-29 09:01:39,
+900463,800586,Digital Payments,Pending,Under Review,0.0,0.0,2025-01-13 19:22:58,
+900464,800587,Card Risk,Closed,Confirmed Fraud,1731.39,631.32,2025-08-24 01:12:33,2025-08-26 12:12:33
+900465,800588,Card Risk,Closed,Confirmed Fraud,903.86,728.92,2025-02-25 06:13:33,2025-03-16 23:13:33
+900466,800589,Card Risk,Closed,Confirmed Fraud,544.87,404.27,2025-12-26 10:34:16,2025-12-31 23:34:16
+900467,800590,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-02-26 19:40:13,2025-03-17 04:40:13
+900468,800592,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-11-29 19:41:41,2025-12-06 19:41:41
+900469,800593,Digital Payments,Closed,Confirmed Fraud,318.26,70.94,2025-12-13 08:22:41,2025-12-24 01:22:41
+900470,800594,Card Risk,Closed,False Positive,0.0,0.0,2025-11-05 22:54:10,2025-11-23 23:54:10
+900471,800595,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-05-06 03:04:07,
+900472,800596,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-03 05:51:58,
+900473,800597,Digital Payments,Closed,Confirmed Fraud,3447.75,1433.56,2025-06-06 22:57:35,2025-06-08 06:57:35
+900474,800600,Card Risk,Closed,False Positive,0.0,0.0,2025-04-20 06:57:56,2025-04-23 23:57:56
+900475,800601,Digital Payments,Closed,Confirmed Fraud,3264.05,2498.79,2025-06-28 15:11:38,2025-07-03 22:11:38
+900476,800602,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-03-09 08:55:55,
+900477,800603,Account Security,Pending,Under Review,0.0,0.0,2025-02-09 18:09:31,
+900478,800605,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-12-30 12:09:46,2026-01-13 09:09:46
+900479,800606,Card Risk,Closed,Confirmed Fraud,497.85,307.87,2025-02-08 07:31:35,2025-02-15 13:31:35
+900480,800608,Account Security,Closed,False Positive,0.0,0.0,2025-12-29 11:22:46,2026-01-09 00:22:46
+900481,800610,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-04-08 20:24:48,2025-04-29 06:24:48
+900482,800611,Account Security,Closed,Confirmed Fraud,3594.1,2569.13,2025-05-01 21:49:57,2025-05-18 13:49:57
+900483,800612,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-30 10:25:29,
+900484,800614,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-10 22:07:12,
+900485,800615,Digital Payments,Pending,Under Review,0.0,0.0,2025-01-21 09:29:44,
+900486,800617,Card Risk,Closed,Confirmed Fraud,4469.36,2804.84,2025-03-16 12:36:11,2025-03-17 17:36:11
+900487,800618,Card Risk,Closed,Confirmed Fraud,1904.13,552.03,2025-04-09 09:05:33,2025-04-12 21:05:33
+900488,800619,Digital Payments,In Progress,Under Review,0.0,0.0,2025-11-16 00:25:41,
+900489,800621,Digital Payments,Pending,Under Review,0.0,0.0,2025-10-31 12:02:45,
+900490,800622,Digital Payments,Closed,Confirmed Fraud,1235.15,953.75,2025-03-18 08:42:48,2025-04-01 12:42:48
+900491,800623,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-07-30 22:29:30,2025-08-15 05:29:30
+900492,800625,Card Risk,Closed,False Positive,0.0,0.0,2025-11-08 02:19:00,2025-11-16 17:19:00
+900493,800626,Digital Payments,Closed,Confirmed Fraud,4181.62,3451.44,2025-03-27 04:18:21,2025-04-04 14:18:21
+900494,800629,Transaction Monitoring,Closed,Confirmed Fraud,1039.83,678.54,2025-09-27 11:53:44,2025-10-10 14:53:44
+900495,800630,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-03 05:05:17,2025-09-06 04:05:17
+900496,800631,Digital Payments,Pending,Under Review,0.0,0.0,2025-09-07 00:56:54,
+900497,800632,Account Security,Closed,False Positive,0.0,0.0,2025-04-12 12:42:04,2025-04-20 05:42:04
+900498,800633,Account Security,Pending,Under Review,0.0,0.0,2025-10-26 03:13:17,
+900499,800634,Card Risk,Closed,Confirmed Fraud,6610.65,716.96,2025-06-04 06:58:01,2025-06-21 21:58:01
+900500,800635,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-11 03:07:19,
+900501,800636,Account Security,Closed,False Positive,0.0,0.0,2025-05-14 01:26:56,2025-05-26 16:26:56
+900502,800638,Account Security,Closed,False Positive,0.0,0.0,2025-08-08 11:30:23,2025-08-14 21:30:23
+900503,800639,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-08-10 01:53:14,
+900504,800640,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-04-10 11:04:30,2025-04-18 08:04:30
+900505,800641,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-05 17:38:06,
+900506,800642,Card Risk,Closed,Confirmed Fraud,653.41,551.12,2025-10-28 23:02:04,2025-11-04 15:02:04
+900507,800645,Digital Payments,Closed,False Positive,0.0,0.0,2025-08-25 16:43:57,2025-09-07 21:43:57
+900508,800646,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-08-23 22:47:30,2025-08-27 12:47:30
+900509,800647,Transaction Monitoring,Closed,Confirmed Fraud,3662.41,1940.28,2025-10-05 09:47:40,2025-10-26 00:47:40
+900510,800648,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-08 18:08:13,2025-10-23 14:08:13
+900511,800649,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-07 01:16:51,2025-01-19 13:16:51
+900512,800651,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-12 17:39:48,2025-09-13 04:39:48
+900513,800652,Digital Payments,Closed,Confirmed Fraud,937.39,520.57,2025-12-24 17:32:53,2026-01-01 23:32:53
+900514,800653,Account Security,Closed,Confirmed Fraud,1518.79,491.48,2025-09-17 14:18:33,2025-10-01 12:18:33
+900515,800655,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-12-04 16:14:31,2025-12-24 09:14:31
+900516,800656,Card Risk,Closed,False Positive,0.0,0.0,2025-06-21 22:17:30,2025-06-23 19:17:30
+900517,800657,Digital Payments,Closed,Confirmed Fraud,1187.21,1019.14,2025-07-01 20:42:26,2025-07-10 03:42:26
+900518,800658,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-01 09:39:54,2025-10-05 00:39:54
+900519,800659,Transaction Monitoring,Closed,Confirmed Fraud,3191.65,1121.18,2025-01-06 20:04:20,2025-01-17 03:04:20
+900520,800660,Account Security,Closed,False Positive,0.0,0.0,2025-10-26 09:28:07,2025-11-03 03:28:07
+900521,800661,Account Security,Closed,Confirmed Fraud,617.55,240.65,2025-04-07 06:22:32,2025-04-19 19:22:32
+900522,800662,Card Risk,Closed,Confirmed Fraud,1014.68,336.39,2025-04-11 19:29:28,2025-04-24 15:29:28
+900523,800663,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-04-10 19:12:11,2025-04-15 10:12:11
+900524,800664,Account Security,Closed,False Positive,0.0,0.0,2025-04-09 13:29:52,2025-04-24 00:29:52
+900525,800665,Digital Payments,Closed,False Positive,0.0,0.0,2025-05-24 18:38:08,2025-06-13 02:38:08
+900526,800667,Digital Payments,In Progress,Under Review,0.0,0.0,2025-09-05 12:02:23,
+900527,800668,Digital Payments,Closed,Confirmed Fraud,1857.46,218.82,2025-12-10 06:59:55,2025-12-27 08:59:55
+900528,800669,Card Risk,Closed,False Positive,0.0,0.0,2025-02-01 07:28:15,2025-02-13 20:28:15
+900529,800670,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-07-05 00:04:44,
+900530,800671,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-27 15:02:18,
+900531,800672,Account Security,Closed,False Positive,0.0,0.0,2025-11-09 00:18:17,2025-11-10 00:18:17
+900532,800673,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-03-09 19:50:00,2025-03-19 21:50:00
+900533,800674,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-10-08 15:27:51,
+900534,800675,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-05-23 01:26:01,2025-05-25 11:26:01
+900535,800676,Account Security,Closed,False Positive,0.0,0.0,2025-06-23 08:36:23,2025-06-25 08:36:23
+900536,800677,Card Risk,Closed,False Positive,0.0,0.0,2025-04-17 23:38:59,2025-05-07 23:38:59
+900537,800678,Card Risk,Closed,Confirmed Fraud,6959.11,6126.85,2025-02-26 02:49:46,2025-03-08 14:49:46
+900538,800679,Account Security,Closed,False Positive,0.0,0.0,2025-02-12 10:49:11,2025-02-17 00:49:11
+900539,800681,Digital Payments,Closed,Confirmed Fraud,1791.31,915.36,2025-08-24 08:13:37,2025-09-10 22:13:37
+900540,800682,Account Security,In Progress,Under Review,0.0,0.0,2025-02-18 07:25:47,
+900541,800684,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-03-09 13:30:44,
+900542,800686,Account Security,Closed,False Positive,0.0,0.0,2025-05-05 14:20:26,2025-05-10 04:20:26
+900543,800687,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-11-15 00:05:30,2025-11-20 20:05:30
+900544,800688,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-03-31 05:53:27,
+900545,800689,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-16 13:11:59,
+900546,800691,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-24 01:53:28,2025-09-26 04:53:28
+900547,800692,Card Risk,In Progress,Under Review,0.0,0.0,2025-08-26 03:43:08,
+900548,800693,Account Security,In Progress,Under Review,0.0,0.0,2025-05-25 06:12:28,
+900549,800694,Account Security,Closed,Confirmed Fraud,2106.92,897.01,2025-12-01 14:56:46,2025-12-19 06:56:46
+900550,800695,Card Risk,Closed,Confirmed Fraud,1621.59,343.04,2025-08-11 03:55:56,2025-08-25 13:55:56
+900551,800696,Card Risk,Closed,Confirmed Fraud,4656.75,2706.15,2025-03-01 19:24:02,2025-03-02 13:24:02
+900552,800697,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-01-13 06:25:40,
+900553,800700,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-02-07 22:50:41,2025-02-21 08:50:41
+900554,800701,Account Security,Closed,False Positive,0.0,0.0,2025-08-18 19:19:19,2025-08-30 20:19:19
+900555,800702,Account Security,Closed,Confirmed Fraud,736.95,258.0,2025-01-26 23:41:04,2025-02-01 03:41:04
+900556,800704,Account Security,Pending,Under Review,0.0,0.0,2025-03-19 18:17:03,
+900557,800705,Account Security,Closed,Confirmed Fraud,704.89,603.74,2025-10-13 16:48:22,2025-10-21 17:48:22
+900558,800706,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-01 20:43:06,2025-04-16 09:43:06
+900559,800707,Account Security,Closed,False Positive,0.0,0.0,2025-01-01 11:29:58,2025-01-08 01:29:58
+900560,800708,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-07 03:32:39,
+900561,800709,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-19 20:55:30,2025-08-22 12:55:30
+900562,800710,Digital Payments,Closed,False Positive,0.0,0.0,2025-01-04 16:27:14,2025-01-06 05:27:14
+900563,800712,Digital Payments,In Progress,Under Review,0.0,0.0,2025-07-21 03:05:39,
+900564,800714,Digital Payments,Closed,Confirmed Fraud,19814.96,2172.64,2025-02-24 22:13:38,2025-02-27 11:13:38
+900565,800715,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-06 03:57:37,2025-04-11 22:57:37
+900566,800717,Digital Payments,Closed,Confirmed Fraud,6494.64,4344.42,2025-05-16 08:28:01,2025-05-28 08:28:01
+900567,800718,Card Risk,Closed,False Positive,0.0,0.0,2025-03-20 03:16:16,2025-03-21 18:16:16
+900568,800719,Transaction Monitoring,Closed,Confirmed Fraud,6630.63,3396.13,2025-01-06 15:12:11,2025-01-17 03:12:11
+900569,800720,Account Security,Closed,False Positive,0.0,0.0,2025-10-14 18:50:17,2025-11-03 01:50:17
+900570,800721,Digital Payments,Closed,False Positive,0.0,0.0,2025-01-28 15:15:45,2025-02-07 11:15:45
+900571,800723,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-19 06:03:21,2025-01-21 18:03:21
+900572,800724,Card Risk,Closed,False Positive,0.0,0.0,2025-07-17 15:29:26,2025-07-19 05:29:26
+900573,800725,Card Risk,Closed,Confirmed Fraud,1970.67,216.98,2025-12-17 22:39:01,2026-01-04 08:39:01
+900574,800727,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-04-24 22:08:04,2025-05-08 17:08:04
+900575,800728,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-17 21:27:05,
+900576,800729,Digital Payments,Closed,False Positive,0.0,0.0,2025-02-21 17:14:01,2025-02-28 02:14:01
+900577,800730,Digital Payments,Closed,False Positive,0.0,0.0,2025-08-20 13:20:21,2025-08-28 21:20:21
+900578,800731,Card Risk,Pending,Under Review,0.0,0.0,2025-06-13 20:23:52,
+900579,800733,Account Security,Closed,Confirmed Fraud,2502.8,325.21,2025-10-11 10:39:03,2025-10-21 00:39:03
+900580,800735,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-27 02:48:16,2025-12-15 19:48:16
+900581,800736,Card Risk,Closed,False Positive,0.0,0.0,2025-06-13 02:36:23,2025-06-14 03:36:23
+900582,800738,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-06-18 00:05:39,2025-06-19 12:05:39
+900583,800739,Card Risk,Pending,Under Review,0.0,0.0,2025-10-26 10:22:21,
+900584,800741,Card Risk,In Progress,Under Review,0.0,0.0,2025-11-03 04:51:37,
+900585,800743,Card Risk,Closed,False Positive,0.0,0.0,2025-04-13 21:02:34,2025-04-22 20:02:34
+900586,800744,Card Risk,In Progress,Under Review,0.0,0.0,2025-01-24 09:40:43,
+900587,800745,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-24 17:48:17,
+900588,800746,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-17 05:04:40,2025-07-24 03:04:40
+900589,800748,Card Risk,Closed,Confirmed Fraud,595.96,92.61,2025-04-18 16:08:44,2025-04-26 18:08:44
+900590,800749,Account Security,Closed,Confirmed Fraud,1107.14,309.48,2025-08-11 11:16:37,2025-08-12 15:16:37
+900591,800750,Card Risk,Closed,False Positive,0.0,0.0,2025-01-03 04:21:44,2025-01-23 02:21:44
+900592,800751,Card Risk,In Progress,Under Review,0.0,0.0,2025-09-26 05:41:49,
+900593,800752,Card Risk,Pending,Under Review,0.0,0.0,2025-09-28 18:22:46,
+900594,800753,Card Risk,Closed,False Positive,0.0,0.0,2025-06-06 05:33:23,2025-06-05 06:33:23
+900595,800755,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-07-25 07:17:24,2025-08-02 12:17:24
+900596,800757,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-31 00:20:25,
+900597,800759,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-01-04 14:01:59,
+900598,800760,Account Security,Closed,False Positive,0.0,0.0,2025-10-01 04:26:06,2025-10-15 09:26:06
+900599,800761,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-07 02:28:52,2025-01-18 16:28:52
+900600,800763,Card Risk,Pending,Under Review,0.0,0.0,2025-12-24 05:27:53,
+900601,800764,Digital Payments,Pending,Under Review,0.0,0.0,2025-03-01 21:09:53,
+900602,800765,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-21 01:57:21,2025-04-28 00:57:21
+900603,800766,Account Security,In Progress,Under Review,0.0,0.0,2025-05-23 07:34:05,
+900604,800767,Account Security,Pending,Under Review,0.0,0.0,2026-01-01 03:20:25,
+900605,800768,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-11-10 10:12:12,
+900606,800769,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-07-25 09:21:11,2025-08-08 11:21:11
+900607,800771,Card Risk,In Progress,Under Review,0.0,0.0,2025-09-17 17:51:17,
+900608,800772,Digital Payments,Closed,False Positive,0.0,0.0,2025-01-31 09:34:15,2025-02-06 03:34:15
+900609,800773,Card Risk,Closed,Confirmed Fraud,970.55,717.07,2025-07-09 02:58:53,2025-07-22 00:58:53
+900610,800774,Card Risk,Closed,Confirmed Fraud,2456.64,469.54,2025-08-04 23:09:24,2025-08-16 18:09:24
+900611,800776,Account Security,In Progress,Under Review,0.0,0.0,2025-12-01 23:34:27,
+900612,800778,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-05-27 09:18:50,2025-06-01 04:18:50
+900613,800779,Account Security,Closed,False Positive,0.0,0.0,2025-12-30 06:26:27,2026-01-07 16:26:27
+900614,800780,Card Risk,In Progress,Under Review,0.0,0.0,2025-05-19 17:39:52,
+900615,800781,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-04 04:50:25,
+900616,800783,Account Security,Closed,False Positive,0.0,0.0,2025-02-09 11:27:26,2025-02-21 17:27:26
+900617,800784,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-02-13 06:29:29,2025-02-28 07:29:29
+900618,800785,Card Risk,Closed,Confirmed Fraud,281.52,196.43,2025-06-24 12:08:38,2025-07-07 17:08:38
+900619,800786,Card Risk,Closed,Confirmed Fraud,2547.9,1653.88,2025-08-07 20:08:26,2025-08-19 21:08:26
+900620,800787,Card Risk,In Progress,Under Review,0.0,0.0,2025-10-25 02:44:26,
+900621,800788,Account Security,In Progress,Under Review,0.0,0.0,2025-09-15 18:40:05,
+900622,800790,Account Security,Closed,False Positive,0.0,0.0,2025-04-23 08:23:24,2025-05-02 14:23:24
+900623,800791,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-05-25 13:56:10,2025-06-03 21:56:10
+900624,800792,Account Security,Closed,False Positive,0.0,0.0,2025-12-26 10:46:19,2026-01-01 12:46:19
+900625,800793,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-11 22:55:44,2025-04-24 00:55:44
+900626,800794,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-08 08:37:22,2025-08-28 20:37:22
+900627,800795,Card Risk,Closed,Confirmed Fraud,983.3,429.48,2025-03-25 06:44:01,2025-04-11 11:44:01
+900628,800796,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-06-28 08:55:33,2025-07-11 09:55:33
+900629,800797,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-19 11:35:46,2025-08-01 10:35:46
+900630,800798,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-09-30 22:48:02,
+900631,800799,Account Security,In Progress,Under Review,0.0,0.0,2025-09-24 04:12:17,
+900632,800802,Account Security,Closed,False Positive,0.0,0.0,2025-12-14 12:31:52,2026-01-01 19:31:52
+900633,800804,Card Risk,Closed,False Positive,0.0,0.0,2025-04-26 17:43:44,2025-05-10 08:43:44
+900634,800805,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-15 05:00:18,
+900635,800806,Account Security,Closed,Confirmed Fraud,4530.51,888.55,2025-06-14 22:50:46,2025-06-17 12:50:46
+900636,800807,Transaction Monitoring,Closed,Confirmed Fraud,300.72,257.65,2025-10-26 10:16:22,2025-10-27 06:16:22
+900637,800808,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-08 12:28:40,2025-07-18 21:28:40
+900638,800809,Card Risk,Closed,Confirmed Fraud,1423.84,1113.97,2025-06-09 01:18:27,2025-06-12 03:18:27
+900639,800810,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-03-15 05:52:56,2025-03-20 12:52:56
+900640,800811,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-24 09:39:23,2025-11-13 02:39:23
+900641,800812,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-27 03:53:16,2025-10-12 10:53:16
+900642,800813,Account Security,Pending,Under Review,0.0,0.0,2025-08-05 16:04:33,
+900643,800814,Account Security,Closed,False Positive,0.0,0.0,2025-01-14 14:36:33,2025-01-13 23:36:33
+900644,800815,Account Security,Closed,False Positive,0.0,0.0,2025-05-27 04:21:07,2025-06-11 10:21:07
+900645,800816,Account Security,Pending,Under Review,0.0,0.0,2025-08-12 19:54:29,
+900646,800817,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-05-24 04:29:51,2025-05-28 20:29:51
+900647,800818,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-03-12 12:05:22,2025-03-14 09:05:22
+900648,800819,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-19 05:42:23,2025-10-31 11:42:23
+900649,800820,Account Security,Pending,Under Review,0.0,0.0,2025-10-03 17:20:37,
+900650,800821,Digital Payments,Pending,Under Review,0.0,0.0,2025-08-20 22:04:50,
+900651,800822,Card Risk,Closed,False Positive,0.0,0.0,2025-02-10 15:16:07,2025-02-27 09:16:07
+900652,800823,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-16 08:46:32,
+900653,800824,Digital Payments,Closed,Confirmed Fraud,3514.36,2024.69,2025-10-21 16:47:09,2025-10-29 14:47:09
+900654,800825,Account Security,In Progress,Under Review,0.0,0.0,2025-09-27 05:48:51,
+900655,800826,Transaction Monitoring,Closed,Confirmed Fraud,2026.42,1693.92,2025-07-16 13:23:09,2025-07-16 13:23:09
+900656,800827,Transaction Monitoring,Closed,Confirmed Fraud,4847.06,3917.43,2025-06-28 00:58:36,2025-07-03 07:58:36
+900657,800828,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-06-27 17:24:51,
+900658,800829,Card Risk,Pending,Under Review,0.0,0.0,2025-10-10 12:32:18,
+900659,800830,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-11 20:47:59,2025-11-26 11:47:59
+900660,800832,Transaction Monitoring,Closed,Confirmed Fraud,1032.78,664.95,2025-03-27 05:38:22,2025-04-06 19:38:22
+900661,800834,Transaction Monitoring,Closed,Confirmed Fraud,5821.72,3726.69,2025-07-02 10:45:40,2025-07-02 17:45:40
+900662,800836,Account Security,Closed,False Positive,0.0,0.0,2025-04-05 00:05:29,2025-04-10 07:05:29
+900663,800837,Account Security,In Progress,Under Review,0.0,0.0,2025-07-30 16:07:32,
+900664,800838,Card Risk,Closed,Confirmed Fraud,1709.62,1558.29,2025-06-23 21:13:46,2025-06-28 18:13:46
+900665,800839,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-27 20:16:59,2025-05-15 00:16:59
+900666,800841,Card Risk,Closed,False Positive,0.0,0.0,2025-04-26 16:32:01,2025-05-04 05:32:01
+900667,800842,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-11-07 07:30:01,2025-11-17 00:30:01
+900668,800843,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-21 17:45:37,2025-11-28 21:45:37
+900669,800844,Card Risk,Closed,False Positive,0.0,0.0,2025-04-10 22:32:01,2025-04-18 13:32:01
+900670,800845,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-08 11:39:49,
+900671,800846,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-11-03 06:10:36,2025-11-06 19:10:36
+900672,800847,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-05-03 10:55:02,
+900673,800848,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-09-30 03:18:04,2025-10-14 21:18:04
+900674,800851,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-10-14 13:12:41,
+900675,800852,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-11 05:33:32,2025-01-13 09:33:32
+900676,800853,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-11-07 10:29:17,2025-11-24 22:29:17
+900677,800854,Transaction Monitoring,Closed,Confirmed Fraud,3393.78,444.75,2025-03-26 10:49:08,2025-04-07 01:49:08
+900678,800855,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-07 23:53:24,2025-03-19 07:53:24
+900679,800856,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-08-04 20:20:36,
+900680,800857,Card Risk,Closed,False Positive,0.0,0.0,2025-08-26 01:54:47,2025-09-09 10:54:47
+900681,800858,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-07 04:02:45,
+900682,800859,Transaction Monitoring,Closed,Confirmed Fraud,705.39,609.16,2025-05-01 19:35:16,2025-05-04 05:35:16
+900683,800860,Account Security,Closed,Confirmed Fraud,5705.24,4306.35,2025-08-04 14:10:49,2025-08-20 03:10:49
+900684,800861,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-31 14:54:02,2025-11-04 08:54:02
+900685,800862,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-28 18:20:57,
+900686,800863,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-11 22:15:48,
+900687,800864,Card Risk,Closed,False Positive,0.0,0.0,2025-03-21 01:08:59,2025-04-05 20:08:59
+900688,800865,Account Security,Closed,False Positive,0.0,0.0,2025-07-29 15:36:08,2025-08-04 15:36:08
+900689,800866,Transaction Monitoring,Closed,Confirmed Fraud,1724.34,271.24,2025-10-09 16:56:07,2025-10-12 15:56:07
+900690,800867,Card Risk,Closed,False Positive,0.0,0.0,2025-08-05 16:48:26,2025-08-18 21:48:26
+900691,800869,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-09-25 18:06:47,2025-10-07 17:06:47
+900692,800870,Digital Payments,Closed,Confirmed Fraud,2837.42,1461.21,2025-04-26 23:30:30,2025-05-07 16:30:30
+900693,800871,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-25 14:50:26,
+900694,800872,Digital Payments,Closed,Confirmed Fraud,11942.39,9026.25,2025-10-25 18:25:29,2025-11-06 08:25:29
+900695,800873,Account Security,Pending,Under Review,0.0,0.0,2025-07-27 04:56:07,
+900696,800875,Card Risk,In Progress,Under Review,0.0,0.0,2025-11-01 20:29:04,
+900697,800876,Card Risk,Closed,False Positive,0.0,0.0,2025-01-11 08:29:21,2025-01-31 18:29:21
+900698,800877,Card Risk,Closed,False Positive,0.0,0.0,2025-05-23 07:41:33,2025-05-23 01:41:33
+900699,800878,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-07-21 21:13:21,2025-08-05 11:13:21
+900700,800879,Digital Payments,Pending,Under Review,0.0,0.0,2025-04-11 09:33:30,
+900701,800880,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-11-28 05:11:06,2025-12-06 22:11:06
+900702,800881,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-10-22 22:35:20,
+900703,800882,Card Risk,Closed,False Positive,0.0,0.0,2025-01-17 11:39:15,2025-01-22 00:39:15
+900704,800883,Card Risk,Pending,Under Review,0.0,0.0,2025-11-01 07:22:08,
+900705,800885,Card Risk,Closed,Confirmed Fraud,626.83,270.69,2025-05-11 13:51:14,2025-05-20 14:51:14
+900706,800886,Account Security,Closed,Confirmed Fraud,1487.22,1111.49,2025-06-03 06:39:47,2025-06-15 11:39:47
+900707,800887,Transaction Monitoring,Closed,Confirmed Fraud,5034.23,3212.04,2025-01-05 18:02:33,2025-01-24 23:02:33
+900708,800888,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-04 11:29:59,
+900709,800889,Card Risk,Pending,Under Review,0.0,0.0,2025-05-25 13:13:37,
+900710,800890,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-02-20 18:59:19,
+900711,800891,Card Risk,In Progress,Under Review,0.0,0.0,2025-02-13 16:52:12,
+900712,800892,Card Risk,Closed,Confirmed Fraud,218.51,28.61,2025-10-31 14:45:49,2025-11-10 15:45:49
+900713,800893,Card Risk,In Progress,Under Review,0.0,0.0,2025-02-25 14:41:30,
+900714,800894,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-07-31 19:36:22,2025-08-16 21:36:22
+900715,800895,Account Security,In Progress,Under Review,0.0,0.0,2025-01-26 21:24:51,
+900716,800896,Account Security,Closed,False Positive,0.0,0.0,2025-04-26 23:44:26,2025-05-13 11:44:26
+900717,800897,Account Security,Closed,Confirmed Fraud,790.13,232.36,2025-08-19 17:29:51,2025-09-01 08:29:51
+900718,800898,Transaction Monitoring,Closed,Confirmed Fraud,334.39,97.75,2025-08-14 18:02:01,2025-08-18 18:02:01
+900719,800901,Digital Payments,Closed,False Positive,0.0,0.0,2025-02-23 23:52:23,2025-03-07 08:52:23
+900720,800902,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-12-11 07:58:18,
+900721,800903,Account Security,Closed,False Positive,0.0,0.0,2025-08-02 08:14:04,2025-08-09 12:14:04
+900722,800904,Digital Payments,Pending,Under Review,0.0,0.0,2025-01-22 02:18:22,
+900723,800905,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-15 07:05:37,2025-09-20 08:05:37
+900724,800906,Transaction Monitoring,Closed,Confirmed Fraud,1621.88,237.88,2025-11-11 21:18:03,2025-11-16 17:18:03
+900725,800907,Card Risk,Closed,False Positive,0.0,0.0,2025-12-15 06:26:52,2025-12-21 12:26:52
+900726,800908,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-10-18 06:03:22,2025-11-03 05:03:22
+900727,800909,Card Risk,Pending,Under Review,0.0,0.0,2025-02-28 18:39:14,
+900728,800910,Account Security,Closed,False Positive,0.0,0.0,2025-10-25 15:12:33,2025-10-25 04:12:33
+900729,800911,Card Risk,Closed,Confirmed Fraud,4313.07,2503.53,2025-10-14 01:23:09,2025-11-01 04:23:09
+900730,800912,Account Security,Closed,False Positive,0.0,0.0,2025-10-07 09:58:27,2025-10-22 05:58:27
+900731,800913,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-07 23:55:12,2025-09-18 16:55:12
+900732,800914,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-10-30 09:03:38,2025-11-18 18:03:38
+900733,800916,Digital Payments,Closed,Confirmed Fraud,1672.44,906.55,2025-01-14 07:20:22,2025-02-01 20:20:22
+900734,800919,Account Security,In Progress,Under Review,0.0,0.0,2025-01-02 09:12:54,
+900735,800920,Digital Payments,Closed,Confirmed Fraud,7205.06,1067.83,2025-01-15 07:48:03,2025-01-17 22:48:03
+900736,800922,Digital Payments,Closed,Confirmed Fraud,7830.45,5287.75,2025-07-31 17:09:42,2025-08-07 12:09:42
+900737,800923,Card Risk,Pending,Under Review,0.0,0.0,2025-09-04 10:33:31,
+900738,800924,Account Security,Closed,False Positive,0.0,0.0,2025-06-14 00:18:56,2025-07-03 06:18:56
+900739,800926,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-05-26 16:16:38,
+900740,800927,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-07-25 02:33:40,2025-07-31 15:33:40
+900741,800928,Digital Payments,Closed,Confirmed Fraud,419.03,171.57,2025-04-07 21:42:55,2025-04-19 10:42:55
+900742,800930,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-09 01:40:16,2025-10-12 14:40:16
+900743,800931,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-07-17 10:25:34,2025-08-03 20:25:34
+900744,800932,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-13 03:27:29,
+900745,800933,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-05 09:15:38,2025-04-17 17:15:38
+900746,800934,Card Risk,In Progress,Under Review,0.0,0.0,2025-01-03 11:15:38,
+900747,800935,Digital Payments,Closed,False Positive,0.0,0.0,2025-04-10 22:09:38,2025-04-30 10:09:38
+900748,800936,Card Risk,Closed,Confirmed Fraud,2626.31,887.89,2025-02-24 02:24:36,2025-02-24 05:24:36
+900749,800937,Account Security,Closed,False Positive,0.0,0.0,2025-12-15 16:47:40,2025-12-26 23:47:40
+900750,800939,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-02-19 14:52:12,
+900751,800940,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-10-12 02:21:28,2025-10-18 06:21:28
+900752,800941,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-08-15 13:55:00,2025-08-19 18:55:00
+900753,800944,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-02-15 18:48:13,
+900754,800945,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-14 15:30:23,2025-04-01 13:30:23
+900755,800946,Account Security,Closed,False Positive,0.0,0.0,2025-07-04 11:58:50,2025-07-13 12:58:50
+900756,800947,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-01 13:46:38,2025-07-11 01:46:38
+900757,800948,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-02 15:23:41,
+900758,800949,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-01-25 00:38:09,2025-02-04 09:38:09
+900759,800950,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-22 19:39:40,2025-08-26 20:39:40
+900760,800951,Card Risk,Closed,False Positive,0.0,0.0,2025-03-28 07:42:04,2025-03-28 01:42:04
+900761,800952,Card Risk,In Progress,Under Review,0.0,0.0,2025-02-13 07:21:20,
+900762,800953,Transaction Monitoring,Closed,Confirmed Fraud,1593.92,630.4,2025-06-07 13:21:08,2025-06-26 09:21:08
+900763,800954,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-04 23:32:05,2025-07-24 04:32:05
+900764,800955,Account Security,Closed,False Positive,0.0,0.0,2025-10-10 02:30:50,2025-10-14 10:30:50
+900765,800956,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-11-13 04:47:12,2025-11-20 15:47:12
+900766,800957,Account Security,Closed,False Positive,0.0,0.0,2025-06-12 06:49:31,2025-06-21 02:49:31
+900767,800958,Card Risk,Pending,Under Review,0.0,0.0,2025-10-25 02:26:02,
+900768,800959,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-11-11 02:45:06,2025-11-26 01:45:06
+900769,800960,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-03-04 08:37:22,2025-03-12 00:37:22
+900770,800962,Account Security,Closed,Confirmed Fraud,5620.21,1515.94,2025-12-24 04:43:41,2025-12-29 02:43:41
+900771,800964,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-12-01 15:14:19,
+900772,800965,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-13 19:34:06,2025-05-30 02:34:06
+900773,800966,Digital Payments,In Progress,Under Review,0.0,0.0,2025-01-19 09:49:32,
+900774,800967,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-06-17 18:36:31,2025-06-25 10:36:31
+900775,800968,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-02-12 14:53:55,2025-02-25 15:53:55
+900776,800969,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-01-30 10:08:25,2025-02-09 23:08:25
+900777,800970,Card Risk,In Progress,Under Review,0.0,0.0,2025-08-31 13:08:19,
+900778,800971,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-17 02:27:56,2025-05-17 08:27:56
+900779,800972,Account Security,Closed,False Positive,0.0,0.0,2025-09-17 07:53:02,2025-09-24 05:53:02
+900780,800973,Card Risk,In Progress,Under Review,0.0,0.0,2025-01-26 07:54:00,
+900781,800974,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-03-23 04:37:20,2025-03-30 03:37:20
+900782,800976,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-01-07 09:03:00,2025-01-12 16:03:00
+900783,800977,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-09-18 20:44:44,2025-09-20 05:44:44
+900784,800978,Account Security,Pending,Under Review,0.0,0.0,2025-04-24 10:56:07,
+900785,800979,Card Risk,Closed,Confirmed Fraud,1961.73,1158.78,2025-10-31 23:48:52,2025-11-02 19:48:52
+900786,800980,Digital Payments,Closed,Confirmed Fraud,1244.54,645.77,2025-07-17 10:49:37,2025-07-18 02:49:37
+900787,800981,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-08-07 01:20:55,
+900788,800983,Card Risk,Closed,False Positive,0.0,0.0,2025-04-08 10:08:41,2025-04-19 21:08:41
+900789,800985,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-04 01:07:27,2025-05-05 13:07:27
+900790,800986,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-04-12 14:17:26,
+900791,800987,Digital Payments,Closed,False Positive,0.0,0.0,2025-08-08 21:20:49,2025-08-28 01:20:49
+900792,800988,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-05-13 09:03:05,2025-05-29 14:03:05
+900793,800989,Account Security,Pending,Under Review,0.0,0.0,2025-03-24 18:35:39,
+900794,800991,Digital Payments,Closed,False Positive,0.0,0.0,2025-05-08 13:05:57,2025-05-14 00:05:57
+900795,800993,Account Security,Closed,Confirmed Fraud,2221.89,1408.09,2025-12-10 19:16:27,2025-12-24 15:16:27
+900796,800994,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-18 00:48:53,2025-04-07 07:48:53
+900797,800995,Card Risk,Closed,Confirmed Fraud,1127.34,528.91,2025-10-03 21:04:22,2025-10-05 14:04:22
+900798,800996,Card Risk,Closed,Confirmed Fraud,16155.0,10129.09,2025-12-01 13:40:53,2025-12-11 04:40:53
+900799,800999,Digital Payments,Pending,Under Review,0.0,0.0,2025-08-31 01:07:41,
+900800,801000,Digital Payments,Closed,False Positive,0.0,0.0,2025-01-06 21:57:19,2025-01-19 14:57:19
+900801,801001,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-07-21 21:09:32,
+900802,801002,Digital Payments,Closed,False Positive,0.0,0.0,2025-03-12 17:08:30,2025-03-21 01:08:30
+900803,801003,Account Security,Closed,Confirmed Fraud,5258.11,2891.01,2025-12-12 17:55:23,2025-12-17 20:55:23
+900804,801004,Transaction Monitoring,Closed,Confirmed Fraud,2945.08,821.35,2025-02-18 14:03:31,2025-03-07 08:03:31
+900805,801005,Digital Payments,Closed,False Positive,0.0,0.0,2025-10-03 23:07:21,2025-10-06 14:07:21
+900806,801006,Digital Payments,In Progress,Under Review,0.0,0.0,2025-06-24 03:32:27,
+900807,801007,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-09-20 12:02:47,2025-10-01 04:02:47
+900808,801008,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-10-05 23:40:40,2025-10-07 05:40:40
+900809,801012,Transaction Monitoring,Closed,Confirmed Fraud,4130.01,2542.03,2025-02-12 03:01:03,2025-02-18 15:01:03
+900810,801014,Account Security,Closed,False Positive,0.0,0.0,2025-07-05 16:15:58,2025-07-16 15:15:58
+900811,801015,Account Security,In Progress,Under Review,0.0,0.0,2025-10-09 14:42:30,
+900812,801016,Account Security,Closed,Confirmed Fraud,1284.02,614.68,2025-03-21 15:46:34,2025-04-03 18:46:34
+900813,801017,Transaction Monitoring,Closed,Confirmed Fraud,791.51,282.83,2025-04-22 21:31:16,2025-05-02 00:31:16
+900814,801018,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-03-13 21:13:19,2025-03-15 15:13:19
+900815,801019,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-05-14 14:48:01,2025-06-03 04:48:01
+900816,801020,Account Security,Closed,Confirmed Fraud,860.7,459.04,2025-10-19 14:28:53,2025-10-26 15:28:53
+900817,801021,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-04 09:39:32,
+900818,801022,Card Risk,Closed,False Positive,0.0,0.0,2025-04-17 22:58:44,2025-04-24 19:58:44
+900819,801023,Account Security,Closed,Confirmed Fraud,1162.52,379.31,2025-10-30 11:17:41,2025-10-30 04:17:41
+900820,801024,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-05-24 15:20:20,2025-05-29 04:20:20
+900821,801026,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-05 18:25:31,2025-11-05 02:25:31
+900822,801027,Account Security,Closed,Confirmed Fraud,1045.13,355.87,2025-05-15 16:20:36,2025-05-25 18:20:36
+900823,801028,Card Risk,Closed,False Positive,0.0,0.0,2025-03-30 19:57:40,2025-04-11 03:57:40
+900824,801030,Account Security,Closed,False Positive,0.0,0.0,2025-08-08 06:13:31,2025-08-11 00:13:31
+900825,801031,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-12-18 20:26:00,2026-01-05 22:26:00
+900826,801032,Digital Payments,Pending,Under Review,0.0,0.0,2025-04-01 11:15:38,
+900827,801033,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-24 08:30:29,2025-09-07 16:30:29
+900828,801034,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-06-17 05:57:51,2025-07-01 02:57:51
+900829,801035,Account Security,Pending,Under Review,0.0,0.0,2025-05-26 14:56:00,
+900830,801036,Digital Payments,Pending,Under Review,0.0,0.0,2025-11-28 21:38:07,
+900831,801037,Account Security,Pending,Under Review,0.0,0.0,2025-09-21 01:37:46,
+900832,801038,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-07-11 02:27:56,
+900833,801039,Account Security,Closed,False Positive,0.0,0.0,2025-09-21 03:34:11,2025-10-04 01:34:11
+900834,801040,Digital Payments,Closed,Confirmed Fraud,355.68,87.99,2025-11-04 09:42:08,2025-11-17 10:42:08
+900835,801041,Card Risk,Closed,False Positive,0.0,0.0,2025-02-01 10:40:54,2025-02-04 19:40:54
+900836,801042,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-13 07:17:00,2025-10-17 19:17:00
+900837,801043,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-02-11 05:51:56,2025-02-17 02:51:56
+900838,801044,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-05-07 16:27:54,
+900839,801047,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-10-19 15:35:14,2025-10-30 12:35:14
+900840,801048,Digital Payments,Closed,False Positive,0.0,0.0,2025-09-15 01:06:20,2025-09-29 04:06:20
+900841,801049,Digital Payments,Pending,Under Review,0.0,0.0,2025-10-09 22:50:02,
+900842,801051,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-01 16:50:05,
+900843,801052,Transaction Monitoring,Closed,Confirmed Fraud,1378.53,1082.97,2025-03-17 08:16:46,2025-03-19 16:16:46
+900844,801053,Digital Payments,Closed,False Positive,0.0,0.0,2025-02-11 08:54:52,2025-03-03 03:54:52
+900845,801055,Account Security,Closed,Confirmed Fraud,1420.23,1177.31,2025-04-13 11:17:53,2025-04-22 09:17:53
+900846,801056,Account Security,Closed,False Positive,0.0,0.0,2025-05-27 09:11:14,2025-06-16 07:11:14
+900847,801057,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-10-26 21:17:18,2025-10-30 14:17:18
+900848,801059,Digital Payments,In Progress,Under Review,0.0,0.0,2025-11-19 00:30:47,
+900849,801060,Card Risk,Closed,False Positive,0.0,0.0,2025-05-28 06:44:32,2025-06-13 07:44:32
+900850,801061,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-06-09 16:30:59,
+900851,801062,Digital Payments,In Progress,Under Review,0.0,0.0,2025-04-07 23:41:27,
+900852,801063,Card Risk,In Progress,Under Review,0.0,0.0,2025-03-14 13:58:50,
+900853,801065,Card Risk,Closed,Confirmed Fraud,232.49,124.37,2025-01-04 06:43:07,2025-01-06 09:43:07
+900854,801067,Card Risk,Pending,Under Review,0.0,0.0,2025-03-28 05:34:36,
+900855,801069,Digital Payments,Closed,Confirmed Fraud,2221.85,699.33,2025-07-06 03:42:54,2025-07-09 19:42:54
+900856,801070,Card Risk,In Progress,Under Review,0.0,0.0,2025-07-16 23:30:31,
+900857,801071,Digital Payments,Closed,Confirmed Fraud,7033.12,5792.32,2025-06-14 15:43:35,2025-07-04 20:43:35
+900858,801072,Digital Payments,Closed,Confirmed Fraud,992.14,672.7,2025-07-10 05:03:59,2025-07-17 13:03:59
+900859,801073,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-07-04 10:43:07,2025-07-08 21:43:07
+900860,801074,Account Security,Closed,False Positive,0.0,0.0,2025-01-22 01:44:23,2025-02-02 14:44:23
+900861,801075,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-16 19:21:08,
+900862,801076,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-16 06:13:26,2025-09-03 12:13:26
+900863,801077,Card Risk,Closed,False Positive,0.0,0.0,2025-03-16 16:47:10,2025-03-28 00:47:10
+900864,801078,Card Risk,In Progress,Under Review,0.0,0.0,2025-06-05 05:37:31,
+900865,801079,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-07 09:42:58,2025-11-13 18:42:58
+900866,801081,Digital Payments,In Progress,Under Review,0.0,0.0,2025-10-16 03:21:35,
+900867,801082,Card Risk,Closed,Confirmed Fraud,928.39,483.03,2025-04-12 00:34:36,2025-04-14 02:34:36
+900868,801083,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-10-12 18:20:54,2025-10-17 15:20:54
+900869,801084,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-05-14 03:03:29,2025-05-25 04:03:29
+900870,801085,Card Risk,Pending,Under Review,0.0,0.0,2025-06-04 04:31:06,
+900871,801089,Digital Payments,Closed,Confirmed Fraud,3400.12,1959.6,2025-05-12 07:11:32,2025-05-24 13:11:32
+900872,801090,Digital Payments,Closed,Confirmed Fraud,1611.35,427.69,2025-05-03 01:18:49,2025-05-15 20:18:49
+900873,801091,Card Risk,Pending,Under Review,0.0,0.0,2025-07-13 14:55:01,
+900874,801092,Transaction Monitoring,Closed,Confirmed Fraud,1634.96,1505.47,2025-09-19 10:53:57,2025-09-21 04:53:57
+900875,801093,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-08-28 19:32:39,2025-09-05 02:32:39
+900876,801094,Transaction Monitoring,Closed,Confirmed Fraud,3362.09,2942.89,2025-11-07 10:34:50,2025-11-19 19:34:50
+900877,801095,Card Risk,Closed,False Positive,0.0,0.0,2025-05-26 07:02:15,2025-06-11 23:02:15
+900878,801096,Digital Payments,Closed,Confirmed Fraud,2480.22,1658.67,2025-03-02 09:24:57,2025-03-10 22:24:57
+900879,801097,Transaction Monitoring,Closed,Confirmed Fraud,1228.3,840.04,2025-09-05 17:41:35,2025-09-26 10:41:35
+900880,801098,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-11-16 11:07:00,2025-12-01 03:07:00
+900881,801100,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-21 06:36:17,
+900882,801101,Card Risk,Pending,Under Review,0.0,0.0,2025-09-29 16:30:58,
+900883,801103,Account Security,In Progress,Under Review,0.0,0.0,2025-09-28 11:37:39,
+900884,801104,Account Security,In Progress,Under Review,0.0,0.0,2025-02-12 20:44:08,
+900885,801105,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-02-07 22:25:50,
+900886,801106,Account Security,Closed,Confirmed Fraud,467.88,362.48,2025-08-25 16:18:47,2025-08-31 23:18:47
+900887,801107,Account Security,Pending,Under Review,0.0,0.0,2025-11-02 07:19:19,
+900888,801108,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-05 02:39:23,2025-04-24 07:39:23
+900889,801110,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-04-28 18:17:29,2025-05-12 14:17:29
+900890,801111,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-19 21:27:10,2025-05-08 13:27:10
+900891,801113,Card Risk,Closed,Confirmed Fraud,1903.91,1464.48,2025-03-24 13:10:07,2025-04-06 15:10:07
+900892,801114,Digital Payments,Closed,Confirmed Fraud,113.72,70.45,2025-10-24 22:11:49,2025-11-13 14:11:49
+900893,801115,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-04-01 08:12:23,
+900894,801116,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-03-02 17:17:20,2025-03-08 21:17:20
+900895,801117,Card Risk,Closed,Confirmed Fraud,905.37,797.7,2025-04-25 12:26:22,2025-05-10 04:26:22
+900896,801118,Card Risk,Closed,Confirmed Fraud,6780.73,3627.08,2025-12-24 07:04:18,2026-01-03 02:04:18
+900897,801119,Card Risk,Closed,Confirmed Fraud,2386.89,579.3,2025-03-26 15:52:47,2025-04-09 16:52:47
+900898,801120,Digital Payments,Closed,Confirmed Fraud,2044.36,216.87,2025-09-24 14:39:51,2025-10-11 10:39:51
+900899,801121,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-09 02:39:00,2025-11-14 00:39:00
+900900,801124,Digital Payments,In Progress,Under Review,0.0,0.0,2025-10-09 01:20:47,
+900901,801125,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-07-24 17:05:41,
+900902,801126,Card Risk,Pending,Under Review,0.0,0.0,2025-01-14 18:09:14,
+900903,801129,Transaction Monitoring,Closed,Confirmed Fraud,366.78,223.59,2025-12-10 11:17:49,2025-12-15 07:17:49
+900904,801130,Account Security,Closed,Confirmed Fraud,283.26,84.12,2025-08-15 15:52:23,2025-08-23 22:52:23
+900905,801131,Account Security,Pending,Under Review,0.0,0.0,2025-02-09 04:42:38,
+900906,801132,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-17 07:42:48,2025-05-27 19:42:48
+900907,801133,Account Security,Closed,False Positive,0.0,0.0,2025-05-29 18:27:01,2025-05-30 19:27:01
+900908,801135,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-30 23:03:54,2025-08-10 18:03:54
+900909,801136,Digital Payments,In Progress,Under Review,0.0,0.0,2025-05-06 19:27:59,
+900910,801138,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-17 01:57:33,2025-10-27 06:57:33
+900911,801139,Account Security,Closed,False Positive,0.0,0.0,2025-05-11 22:18:44,2025-05-18 11:18:44
+900912,801140,Digital Payments,Closed,Confirmed Fraud,1777.7,1477.86,2025-10-01 09:51:45,2025-10-09 01:51:45
+900913,801141,Account Security,Pending,Under Review,0.0,0.0,2025-06-05 11:38:16,
+900914,801143,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-08-05 10:23:11,2025-08-24 21:23:11
+900915,801144,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-08-29 17:33:39,2025-09-06 14:33:39
+900916,801145,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-04-21 04:15:05,2025-04-30 01:15:05
+900917,801146,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-07-12 04:48:05,2025-07-12 12:48:05
+900918,801147,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-10-01 08:09:59,2025-10-07 13:09:59
+900919,801149,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-04-24 20:57:19,2025-05-13 18:57:19
+900920,801150,Card Risk,Closed,Confirmed Fraud,5531.41,4425.23,2025-09-09 07:31:41,2025-09-11 00:31:41
+900921,801151,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-04-22 21:07:56,
+900922,801152,Account Security,Closed,False Positive,0.0,0.0,2025-08-09 17:39:34,2025-08-16 11:39:34
+900923,801153,Digital Payments,Closed,Confirmed Fraud,1673.93,1327.23,2025-08-03 18:14:52,2025-08-03 17:14:52
+900924,801154,Account Security,Closed,False Positive,0.0,0.0,2025-04-07 11:56:55,2025-04-26 08:56:55
+900925,801155,Digital Payments,In Progress,Under Review,0.0,0.0,2025-12-26 03:19:36,
+900926,801156,Card Risk,Closed,False Positive,0.0,0.0,2025-09-03 08:51:33,2025-09-06 07:51:33
+900927,801157,Card Risk,In Progress,Under Review,0.0,0.0,2025-10-21 00:26:44,
+900928,801158,Digital Payments,In Progress,Under Review,0.0,0.0,2025-02-10 12:00:22,
+900929,801159,Digital Payments,Closed,False Positive,0.0,0.0,2025-02-19 01:49:31,2025-03-08 05:49:31
+900930,801160,Transaction Monitoring,Closed,Confirmed Fraud,1142.71,384.72,2025-07-23 16:38:50,2025-08-10 10:38:50
+900931,801161,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-05-04 14:19:45,2025-05-06 01:19:45
+900932,801162,Card Risk,In Progress,Under Review,0.0,0.0,2025-11-10 05:58:55,
+900933,801163,Digital Payments,Closed,Confirmed Fraud,942.59,718.72,2025-12-31 13:01:50,2026-01-13 08:01:50
+900934,801164,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-12-19 13:09:58,2025-12-25 15:09:58
+900935,801166,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-01-29 22:42:32,
+900936,801168,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-11-27 08:51:40,
+900937,801169,Digital Payments,In Progress,Under Review,0.0,0.0,2025-11-11 19:08:28,
+900938,801170,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-10 21:12:57,2025-07-25 06:12:57
+900939,801171,Digital Payments,In Progress,Under Review,0.0,0.0,2025-05-13 22:48:59,
+900940,801173,Account Security,Closed,Confirmed Fraud,3016.84,1831.98,2025-07-29 14:01:22,2025-08-15 19:01:22
+900941,801174,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-12-20 02:50:11,2025-12-25 08:50:11
+900942,801176,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-02-06 04:15:31,2025-02-07 15:15:31
+900943,801177,Account Security,Pending,Under Review,0.0,0.0,2025-05-22 16:02:30,
+900944,801178,Card Risk,Closed,False Positive,0.0,0.0,2025-11-02 05:53:08,2025-11-21 08:53:08
+900945,801179,Transaction Monitoring,Closed,Confirmed Fraud,2120.34,478.19,2025-07-16 07:49:27,2025-07-23 20:49:27
+900946,801180,Account Security,Closed,Confirmed Fraud,266.53,216.13,2025-08-02 17:04:53,2025-08-11 10:04:53
+900947,801181,Account Security,Closed,False Positive,0.0,0.0,2025-10-30 23:07:52,2025-11-10 14:07:52
+900948,801183,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-12-28 09:28:13,
+900949,801184,Digital Payments,Closed,Confirmed Fraud,808.44,143.86,2025-07-23 16:08:32,2025-08-13 14:08:32
+900950,801185,Card Risk,Closed,Confirmed Fraud,537.11,150.72,2025-06-06 20:01:11,2025-06-19 05:01:11
+900951,801186,Transaction Monitoring,Closed,Confirmed Fraud,370.09,247.24,2025-11-12 05:04:49,2025-11-20 22:04:49
+900952,801187,Digital Payments,Closed,False Positive,0.0,0.0,2025-07-08 21:20:26,2025-07-24 08:20:26
+900953,801189,Account Security,In Progress,Under Review,0.0,0.0,2025-03-07 15:46:05,
+900954,801190,Account Security,Pending,Under Review,0.0,0.0,2025-09-30 14:53:43,
+900955,801191,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-10-30 20:59:59,2025-11-02 22:59:59
+900956,801192,Card Risk,Closed,False Positive,0.0,0.0,2025-03-10 07:44:54,2025-03-10 21:44:54
+900957,801193,Account Security,Closed,False Positive,0.0,0.0,2025-03-08 07:46:50,2025-03-17 00:46:50
+900958,801194,Digital Payments,Pending,Under Review,0.0,0.0,2025-12-25 05:29:12,
+900959,801195,Account Security,In Progress,Under Review,0.0,0.0,2025-02-24 02:11:38,
+900960,801197,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-07-31 18:42:32,2025-08-14 06:42:32
+900961,801198,Card Risk,Closed,Confirmed Fraud,2698.9,659.33,2025-12-21 07:30:38,2026-01-02 18:30:38
+900962,801200,Card Risk,Closed,False Positive,0.0,0.0,2025-05-01 11:49:50,2025-05-06 01:49:50
+900963,801201,Account Security,Closed,False Positive,0.0,0.0,2025-08-19 20:08:24,2025-09-01 03:08:24
+900964,801203,Digital Payments,Closed,False Positive,0.0,0.0,2025-11-08 17:58:55,2025-11-23 19:58:55
+900965,801204,Card Risk,In Progress,Under Review,0.0,0.0,2025-07-26 15:25:41,
+900966,801205,Digital Payments,Closed,Confirmed Fraud,1629.13,745.89,2025-03-24 05:06:24,2025-03-27 16:06:24
+900967,801208,Transaction Monitoring,Closed,No Fraud Detected,0.0,0.0,2025-01-07 09:59:25,2025-01-10 00:59:25
+900968,801209,Transaction Monitoring,Closed,Confirmed Fraud,4162.25,3687.6,2025-07-25 04:16:41,2025-08-06 14:16:41
+900969,801210,Account Security,In Progress,Under Review,0.0,0.0,2025-11-12 23:05:33,
+900970,801212,Card Risk,Pending,Under Review,0.0,0.0,2025-02-23 23:00:26,
+900971,801214,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-07-19 11:14:58,
+900972,801216,Digital Payments,In Progress,Under Review,0.0,0.0,2025-03-18 16:55:23,
+900973,801217,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-12-23 17:47:57,2025-12-25 21:47:57
+900974,801218,Card Risk,Closed,Confirmed Fraud,581.75,355.46,2025-10-02 01:40:22,2025-10-17 06:40:22
+900975,801220,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-07-06 03:45:23,2025-07-24 06:45:23
+900976,801221,Account Security,Closed,False Positive,0.0,0.0,2025-11-23 14:01:18,2025-12-06 03:01:18
+900977,801222,Transaction Monitoring,Pending,Under Review,0.0,0.0,2025-08-16 14:32:35,
+900978,801223,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-10-16 20:56:18,
+900979,801225,Card Risk,Closed,False Positive,0.0,0.0,2025-02-06 13:49:51,2025-02-07 08:49:51
+900980,801226,Digital Payments,Closed,False Positive,0.0,0.0,2025-04-23 11:46:08,2025-04-28 15:46:08
+900981,801228,Digital Payments,Pending,Under Review,0.0,0.0,2025-06-24 14:08:21,
+900982,801229,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-05-30 23:34:16,2025-06-13 20:34:16
+900983,801230,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-09-23 09:28:20,
+900984,801232,Card Risk,Closed,No Fraud Detected,0.0,0.0,2025-06-23 00:08:44,2025-07-12 18:08:44
+900985,801233,Card Risk,Closed,Confirmed Fraud,1616.32,212.18,2025-09-25 09:34:52,2025-09-27 06:34:52
+900986,801234,Card Risk,Closed,False Positive,0.0,0.0,2025-06-09 13:57:46,2025-06-22 23:57:46
+900987,801235,Account Security,Closed,False Positive,0.0,0.0,2025-06-01 00:20:04,2025-06-15 02:20:04
+900988,801236,Digital Payments,Closed,False Positive,0.0,0.0,2025-10-23 08:09:34,2025-11-11 19:09:34
+900989,801237,Digital Payments,Closed,False Positive,0.0,0.0,2025-06-02 05:27:29,2025-06-13 04:27:29
+900990,801238,Card Risk,Pending,Under Review,0.0,0.0,2025-03-15 10:57:25,
+900991,801240,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-01-29 09:00:55,2025-02-09 00:00:55
+900992,801241,Digital Payments,Closed,No Fraud Detected,0.0,0.0,2025-10-08 17:29:16,2025-10-19 04:29:16
+900993,801242,Transaction Monitoring,In Progress,Under Review,0.0,0.0,2025-03-03 15:59:13,
+900994,801243,Account Security,Closed,No Fraud Detected,0.0,0.0,2025-11-02 05:17:11,2025-11-15 05:17:11
+900995,801244,Card Risk,Closed,False Positive,0.0,0.0,2025-07-20 08:00:08,2025-07-31 18:00:08
+900996,801245,Card Risk,In Progress,Under Review,0.0,0.0,2025-08-25 13:48:25,
+900997,801246,Account Security,Pending,Under Review,0.0,0.0,2025-02-10 23:46:34,
+900998,801247,Card Risk,Pending,Under Review,0.0,0.0,2025-01-10 22:09:08,
+900999,801249,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-01-27 21:10:18,2025-02-03 00:10:18
+901000,801250,Transaction Monitoring,Closed,False Positive,0.0,0.0,2025-08-16 03:52:49,2025-08-25 10:52:49
